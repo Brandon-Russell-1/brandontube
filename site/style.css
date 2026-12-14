@@ -205,7 +205,10 @@ main { padding: 18px var(--gutter) 80px; outline: 0; }
 }
 .card:hover .title { color: var(--amber); }
 .card .meta { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
-.card .why { margin: 5px 0 0; color: var(--muted); font-size: 13px; line-height: 1.35; }
+.card .why {
+  margin: 5px 0 0; color: var(--muted); font-size: 13px; line-height: 1.35;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
 
 /* ── Messages ───────────────────────────────────────────────────────────── */
 
