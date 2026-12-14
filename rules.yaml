@@ -294,4 +294,4 @@ max_pool_size: 4000
 
 # The address of the search Worker (see README, "Live search"). Leave it empty
 # and the site searches only the videos already screened.
-worker_url: ""
+worker_url: "https://brandontube-search.oliverblox-ai.workers.dev"
