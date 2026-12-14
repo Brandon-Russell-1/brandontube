@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-12-14T00:14:39Z",
+  "repo": "Brandon-Russell-1/brandontube",
+  "worker_url": "https://brandontube-search.oliverblox-ai.workers.dev",
+  "topics": [
+    {
+      "name": "hacking",
+      "emoji": "💀",
+      "weight": 3.0,
+      "match": [
+        "hacking",
+        "exploit",
+        "reverse engineering",
+        "pentest",
+        "ctf",
+        "malware",
+        "ghidra",
+        "security",
+        "red team"
+      ]
+    },
+    {
+      "name": "brewing",
+      "emoji": "🍺",
+      "weight": 3.0,
+      "match": [
+        "brewing",
+        "homebrew",
+        "beer",
+        "brew day",
+        "fermentation",
+        "mead",
+        "hops",
+        "all grain"
+      ]
+    },
+    {
+      "name": "computer science",
+      "emoji": "🖥️",
+      "weight": 3.0,
+      "match": [
+        "computer science",
+        "algorithm",
+        "operating system",
+        "compiler",
+        "data structure",
+        "cs50",
+        "assembly",
+        "kernel"
+      ]
+    },
+    {
+      "name": "coding",
+      "emoji": "⌨️",
+      "weight": 2.0,
+      "match": [
+        "coding",
+        "programming",
+        "python",
+        "rust",
+        "c++",
+        "javascript",
+        "software engineering",
+        "godot",
+        "game dev"
+      ]
+    },
+    {
+      "name": "ai",
+      "emoji": "🧠",
+      "weight": 2.0,
+      "match": [
+        "ai",
+        "machine learning",
+        "llm",
+        "neural network",
+        "transformer",
+        "deep learning",
+        "local llm"
+      ]
+    },
+    {
+      "name": "math",
+      "emoji": "∑",
+      "weight": 3.0,
+      "match": [
+        "math",
+        "mathematics",
+        "probability",
+        "statistics",
+        "linear algebra",
+        "calculus",
+        "discrete math"
+      ]
+    },
+    {
+      "name": "physics",
+      "emoji": "⚛️",
+      "weight": 3.0,
+      "match": [
+        "physics",
+        "quantum",
+        "relativity",
+        "astronomy",
+        "space",
+        "particle",
+        "thermodynamics"
+      ]
+    },
+    {
+      "name": "engineering",
+      "emoji": "⚙️",
+      "weight": 3.0,
+      "match": [
+        "engineering",
+        "mechanical",
+        "electrical",
+        "aerospace",
+        "matlab",
+        "simulink",
+        "circuit",
+        "rf",
+        "control systems"
+      ]
+    },
+    {
+      "name": "makers",
+      "emoji": "🛠️",
+      "weight": 2.0,
+      "match": [
+        "makers",
+        "3d printing",
+        "3d print",
+        "cad",
+        "fusion 360",
+        "electronics",
+        "arduino",
+        "esp32",
+        "woodworking"
+      ]
+    },
+    {
+      "name": "homelab",
+      "emoji": "🗄️",
+      "weight": 2.0,
+      "match": [
+        "homelab",
+        "home lab",
+        "proxmox",
+        "raspberry pi",
+        "server",
+        "self hosted",
+        "networking",
+        "mini pc",
+        "linux"
+      ]
+    }
+  ],
+  "interests_brief": "What he wants to watch, in his own words: I study offensive security and I am always learning. I want exploit development and reverse engineering (Ghidra, IDA, gdb, assembly, buffer overflows, binary exploitation), penetration testing, CTF walkthroughs, red team tooling, and material that helps with certifications like GXPN, OSEP and GREM. I like radio and hardware hacking: software defined radio, HackRF, ADS-B, ESP32, Raspberry Pi. I want real computer science: operating systems, compilers, algorithms, C and C++, how computers work underneath, and university lectures such as CS50, MIT and Stanford courses. I want to understand how LLMs and neural networks work, build them from scratch, and run them locally on my own hardware. I want math taught properly: probability, statistics, linear algebra, discrete math, calculus. I want physics and engineering explained in depth, MATLAB and Simulink, and how machines and systems are designed. I enjoy makers, 3D printing, CAD in Fusion, electronics projects, home lab servers and Proxmox, and game development in Godot. I brew beer at home and want all-grain brew days, recipes, fermentation science, equipment builds, and experiments that test brewing methods. I do not want hype (\"X is dead\", \"this changes everything\"), reaction videos, drama, sponsored product showcases, news recaps that explain nothing, or AI news with no technical content.\nHis topics, with a priority from 1 (some) to 3 (a lot): hacking (priority 3), brewing (priority 3), computer science (priority 3), coding (priority 2), ai (priority 2), math (priority 3), physics (priority 3), engineering (priority 3), makers (priority 2), homelab (priority 2)\nTopics he does not want: crypto price talk, stock tips, celebrity news, reaction videos, politics",
+  "min_score": 6
+}

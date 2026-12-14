@@ -1,0 +1,605 @@
+{
+  "updated": "2026-12-14T00:14:39Z",
+  "channels": {
+    "UC-UOS-9xBYblxMy8G6lSVFA": {
+      "title": "Dev Oskii",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_mJjStngG-FCGrnLs2lxAvHjV7mtXRuvPjouWm0q7ST4xM=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC0ArlFuFYMpEewyRBzdLHiw": {
+      "title": "The Cyber Mentors",
+      "icon": "https://yt3.ggpht.com/FfDH-lJK10r0THgONwUYVGICaVujqFIFjz6JIeaISI2wGClclU28nyKETbNP49ga1kOpuhnOQA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC2OYnh5nKWUnzj5D1Xt9Kdw": {
+      "title": "Sayaka's Digital Attic",
+      "icon": "https://yt3.ggpht.com/Ey0D07tx7HBYoQCgvX9g35cZsWdAds908pS4ODEfgworCVwu-nWXrpo2LqCai8o6Yy66gxnm3zI=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC2UXDak6o7rBm23k3Vv5dww": {
+      "title": "Tina Huang",
+      "icon": "https://yt3.ggpht.com/5Eyvt8Lqdea_DD_YRQoZ1EPrROHQuhbqfZmBfiiXrqYBv1PGU2cHAWGR0QzXKp3O9NVxTtOd=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC3AZigNkQD-7GQugXoH3xzA": {
+      "title": "sn0ren",
+      "icon": "https://yt3.ggpht.com/YgT9gagDWFATXQzB1USBEQcMnDznQFnfgHq6pChTQj0dip4GA-oXEwZzW3uIvcfjx7cWScpJVw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC3VDCeZYZH7mCihtMVHqppw": {
+      "title": "Matt Brown",
+      "icon": "https://yt3.ggpht.com/rHU_BUsfGNvSwBjwL_40XwNTQ38PrGZZtsLpesRMHCNZpqgIh2Pm1FZor2cjPN6GDX_rRJuMAP8=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC3tRZmTxRX33EnTbZJG4jUw": {
+      "title": "TREX LABS",
+      "icon": "https://yt3.ggpht.com/XTorF9FvsJbMPk558faxteHgEoGItucRJ_9ZbAHThfkpxtOreBaddjlR07DEjdoiBsWqwYX92Q=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC52kszkc08-acFOuogFl5jw": {
+      "title": "Tibees",
+      "icon": "https://yt3.ggpht.com/O6L-TLhDogT9E3ZqZ1JLL26KpD4nMnc5_uhBlAIAIQX3A1ZdDZk-p_5IoFJ5BbNDxI_l5_Wt=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC5_6ZD6s8klmMu9TXEB_1IA": {
+      "title": "CodeEmporium",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_my8kakvGevhYbca7tZuoQo8CGxYuKbn3_5JrYetg9evQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC5_R3sfYMc4ETML4Lc4iPDA": {
+      "title": "Genus Brewing",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_nKlJH60sJpMe7E9LqXHbt_2rHLxhkNMtsIIX2376vzWyw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC5mEvNHnfRNuDivuXiCPiZA": {
+      "title": "ByteByteAI",
+      "icon": "https://yt3.ggpht.com/e6xBfZCkbwbzsfnwCZGxNWDJKTZIXtifyGIg6SPPYU2guB2mN63OkeFSCnFv2h1iOlioMex-=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC6AVa0vSrCpuskzGDDKz_EQ": {
+      "title": "zedstatistics",
+      "icon": "https://yt3.ggpht.com/7EhoJciW3-vkO-YGvHYJu8kSHv0e9R9iYdgMeG0Cj4yM2qTnVoSKr1Fi1a33zcmCqqufCWJ9Hw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC6biysICWOJ-C3P4Tyeggzg": {
+      "title": "Low Level",
+      "icon": "https://yt3.ggpht.com/npUuy7Y37eUqanNoISokGb5a5rk1wotnx0Yzs1kfdOzYgnlwYnV82izSKmaoYpObYewKOAacs8o=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC7hgvxOCLAFZRhDRbUSjAsw": {
+      "title": "Daniel Lowrie",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_mbTEGM-7ccghEchbDCRGcl-1PmeKnl2hiXIZyAO_wB-w=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC86PeCToS5yrXOftBh4ye7A": {
+      "title": "Natasha Jaques",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_n2eTRcRPUyU7eJKK0evmhRojrEPELRLsULz-h9Pjn7MiM0=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC89jvxWXDZ3apnfaBt8cxAg": {
+      "title": "TheApartmentBrewer",
+      "icon": "https://yt3.ggpht.com/DEX_KchcSBI3r5VgiRo71E27E5Qx0wuGVIOYyFDt85drohHlnjOU8A9cqtVIs4PmGKCf9K2D=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC8butISFwT-Wl7EV0hUK0BQ": {
+      "title": "freeCodeCamp.org",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC8uT9cgJorJPWu7ITLGo9Ww": {
+      "title": "The 8-Bit Guy",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_ma0xZl6WHX8K8JMgouwszg4u35ihWe52TwNSlSnOyQ2No=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC9-y-6csu5WGm29I7JiwpnA": {
+      "title": "Computerphile",
+      "icon": "https://yt3.ggpht.com/ebHMyRfch3u2UTZN1WQJDp9J5U7o38T_WnGkd2QhAIQwBgvozdaOCOnfDMtngtoHWutJvLl4i0c=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC9a8Z6Sp6eb2s3O79pX5Zvg": {
+      "title": "Tech Minds",
+      "icon": "https://yt3.ggpht.com/0_B1YGVWn4znfMysMjeZNglsF7MAacQvqihWmDNimZ-C-HkFQJASO5txQQxwC2W6J-WxEQ_ncg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC9lbQ5Kkad4yI338WcdQ1SQ": {
+      "title": "Geoffrey Messier",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_mfG4dbAaWLseWLPXsSSCQoh4R8w89nLd_QehaD8E7gvCc=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC9o6nWNu38SRdBYPlPcdTpA": {
+      "title": "HackMakeMod",
+      "icon": "https://yt3.ggpht.com/E6mIrXw8fr5fnlbMK1mkRhIcfmUl7QP0tPgQGm0dix_CSDfsFRUa0PuaO987svrcxG_aEGaDmQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC9x0AN7BWHpCDHSm9NiJFJQ": {
+      "title": "NetworkChuck",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_k01-_GpvVZW8w4ULtaQaa55ls8aMf2a5dXhIe56pjMvG0=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCA5yXa0rDsGaJFOuj6pxw1w": {
+      "title": "Back to Engineering",
+      "icon": "https://yt3.ggpht.com/kg7jGwm-sNm8XwgoETOrQhI3io3pgZYjrjtDsgDXeSvY7wwBQhPNLdiYPoXWjGUXh2dEwumr=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCA9U63HFmpI2eyXNqyTia-g": {
+      "title": "Muhammed Mustaqim",
+      "icon": "https://yt3.ggpht.com/c8HozEIIBd192hvVVH86xDxZa8YY_eoXM9b1zrh4AusQQB835zYPt1vtB7VVd-x7BwFRtokRizk=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCAex5phuGsXlnsaXs4SAnqg": {
+      "title": "The Brülosophy Show",
+      "icon": "https://yt3.ggpht.com/DRd9UYdqxIeyZFm2j3b3MsVOFCqFOyUPdmFRScE8Ev8M5BNbcDVSXI2g_LBBzzxRzf-jDpUCMA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCBa5G_ESCn8Yd4vw5U-gIcg": {
+      "title": "Stanford Online",
+      "icon": "https://yt3.ggpht.com/UE4m1O9zmzlEViC33IbGBU0idM-rbGzN1NWag8xMt6JHBG5SmuWmJdF1_uQhhGKLjLiUXvOTwA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCBaWwFw7KmCN8YlfX4ERYKg": {
+      "title": "pwn.college",
+      "icon": "https://yt3.ggpht.com/2ZnQYBuHMfoFeRfYwu7g1THY1JiELyH7wfvMHF3o8jSFbDGsnsSBf-dyVlzyaiQp-qXRZuBCsg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCBciYThS5hOiuQ4aOxw4hHg": {
+      "title": "Inkbox",
+      "icon": "https://yt3.ggpht.com/_Yjh97HT8P2j3fPE8WSzMXEABdFM7JgBvxqcknWHNjP2pWKP4aOIsWND23O2s-34QHgpqtgkBg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCD4EOyXKjfDUhCI6jlOZZYQ": {
+      "title": "Eli the Computer Guy",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_lM5W3wqm6h4nVB3fSfM3Y0Uj6TQnd2d98R31RmozcC9AM=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCD9YPXuAA3L-Ogo-NGBRYVA": {
+      "title": "The probability channel [Professor Lanchier]",
+      "icon": "https://yt3.ggpht.com/h1sPw_RUuiIkaVppU8PDxI1h2AbPfVivigkD7QwTxyxA-b8jwmPOGoAzLm3DgMcWBo0KQkqgNPI=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCDiKw3GnFIwyNJBzhCoRI-Q": {
+      "title": "Framework",
+      "icon": "https://yt3.ggpht.com/eB4jmfB8S2JAvN7s81sBDeP5xvyZfhkctGSP-c-sqOIRMuKwSFeDMR9poHEVv01Id0LqEKnYoA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCEBb1b_L6zDS3xTUrIALZOw": {
+      "title": "MIT OpenCourseWare",
+      "icon": "https://yt3.ggpht.com/swNtJDBP8xHP_zwrbL4tCUQt02B-7Mr8XggFMBjANHn_Q5aUtPmxPs8f8Ag3wO2O-rJpsQQGpA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCELHcNI5hYHy5iz54WUsndQ": {
+      "title": "Hack the Clown",
+      "icon": "https://yt3.ggpht.com/iJ-swBCJeDfMxWhJgD1a5RdtE5dLpzOVO1RiNeslSl1oqxGLmWeNlGpfNgnKr4pZSEd5WfGIzw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCEWpbFLzoYGPfuWUMFPSaoA": {
+      "title": "The Organic Chemistry Tutor",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_lOQikQsmqQS3dG9VBvbJ03Eqqw7NshUvDNorj5UAZL6M0=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCGKEMK3s-ZPbjVOIuAV8clQ": {
+      "title": "Core Dumped",
+      "icon": "https://yt3.ggpht.com/jfFx60eD6-93bOmWb20Ia6ehdTyiObRpSIzyK1S981LD78uGh8-jbENVajIYOPQCTDMiFfWjzg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCHlNU7kIZhRgSbhHvFoy72w": {
+      "title": "Hugging Face",
+      "icon": "https://yt3.ggpht.com/QhCZTykZ0f6tD2LkKU03ksOjALRXViIO25ZqU0Otncr8BE7bmk8Rzfzh6ojWfN52fvA03TNvCQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCHnyfMqiRRG1u-2MsSQLbXA": {
+      "title": "Veritasium",
+      "icon": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCJ6q9Ie29ajGqKApbLqfBOg": {
+      "title": "Black Hat",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_mwQESLMp5tK6oTmV2NHuMpu3jnw2292wfNcPJPDnijqNg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCJXa3_WNNmIpewOtCHf3B0g": {
+      "title": "LaurieWired",
+      "icon": "https://yt3.ggpht.com/kZdtzwtGEkHXUw7uaB7JltcEuiuI0Z7PfFsKr6s0suipVxLmn1tKRKeqa40eK6b_EmwZScdU4w=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCKnlyAJAfPfJ4nGh-2ocpAQ": {
+      "title": "101 Things",
+      "icon": "https://yt3.ggpht.com/acj0w0urePnLAGYSWAuJxckETeG6GsT4gSLAxxzzST1WzZig28hJmJZgrid1TG4fUSNGrS7C0Q=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCLKPca3kwwd-B59HNr-_lvA": {
+      "title": "AI Engineer",
+      "icon": "https://yt3.ggpht.com/ajVemEB89DAOemsbfuMY6ZOWXJAACx3cbty9z21jeqRKODaVkDBSRun1b1xfQJljEsziOWS_Mg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCLnGGRG__uGSPLBLzyhg8dQ": {
+      "title": "Oxford Mathematics",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_n3XALjf1mmV6t2Ev4K97tnP4gO8gyMHpvi2PiLesmfOQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCLogfDDXANmHOoX0wVBoh8w": {
+      "title": "Paul Lutus",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_nXzLIVDeyaj2G4ekYg0MVkjZIwBVPAo2tFxfVGHcBKhg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCNyoJQcV6NCHiRCeqcCxJag": {
+      "title": "Samson Zhang",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_kCYozvhRNQjmOKLRdjB3WF6_XSLkSTkVx_jn9ae4kvS7gR=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCNzszbnvQeFzObW0ghk0Ckw": {
+      "title": "Dave's Garage",
+      "icon": "https://yt3.ggpht.com/pTIhLCFKZp121BcuKmBEe_MZE-YjTX8sr3ibRfxZPO50svq0ifQYmDExW-i0lRNZvC5GNr3Y=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCOk-gHyjcWZNj3Br4oxwh0A": {
+      "title": "Techno Tim",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_nGJyJb61DqT1C0fQ1CkRoalHuH3Nu8CIQbfqaflvaoUyU=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCP7WmQ_U4GB3K51Od9QvM0w": {
+      "title": "David Bombal",
+      "icon": "https://yt3.ggpht.com/BHBUxrUCPIYlg0k0m80ik0B72cSvovty6pLH6oQaBW3YsIigZrivjzK9J08BhNff5_xJkS2feQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCP7jMXSY2xbc3KCAE0MHQ-A": {
+      "title": "Google DeepMind",
+      "icon": "https://yt3.ggpht.com/xofhdRNoyqgAB_YpJgAQeasGtE6gTEXpR2v1vyMmtqlRCmoEUIsTGJcavUORLhhKQk3b9UeUFw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCR-DXc1voovS8nhAvccRZhg": {
+      "title": "Jeff Geerling",
+      "icon": "https://yt3.ggpht.com/RndiKipuEK9TRHOw-ORouGfXDHI_-PedjdwEMYpnGNct46LMa2cnoV4b2Y_shD6kc0Dhi8kG_Q=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCR1IuLEqb6UEA_zQ81kwXfg": {
+      "title": "Real Engineering",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_mzOoa3L9W_0hApabWg66Ryujuw7FGmLt23dOpIoO5mVNaC=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCRGXV1QlxZ8aucmE45tRx8w": {
+      "title": "NancyPi",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_lhuevX5Bm4fn3a2WqJEo4KkzPT72pHBcRODJtUlpFbdA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCRjSO-juFtngAeJGJRMdIZw": {
+      "title": "Gary Explains",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_moL7QsJ-_NV0UtiWsMLFL6f7oTqt7u3AwZ9QmfxwsLmPI=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCRnWD3BsY5Co2MMETB7lHQw": {
+      "title": "TryHackMe",
+      "icon": "https://yt3.ggpht.com/b1rO9bEjwBaSkWbM2d1c3Fh15ib0HQYGr8O8xf3fDLVj7zVIYjpH07OrGreiTN9vY67Z8xGo=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCSuHzQ3GrHSzoBbwrIq3LLA": {
+      "title": "Naomi Brockwell TV",
+      "icon": "https://yt3.ggpht.com/I7OWajXDNxnOtQ_5oNA-sY7L4HYVv_p4KE7vTYxCOHiIb-XWp2cqVopxQ8aidlfvl9Eo5N1zLg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCTROtIF7bDJc5klVGRzsMQw": {
+      "title": "polymatt",
+      "icon": "https://yt3.ggpht.com/ozDjTphPaMFDP4ufWItQRiWUarZW1i1YXBqaBttRyRfD49vqZs3pFX1NzucbKnEyJ9VITEFN9Q=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCUzQJ3JBuQ9w-po4TXRJHiA": {
+      "title": "jdh",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_mRPbtaQfB4UkhYHvxjwNXZlVzdcjoACP9NbKjzl-7rVBg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCVMu_hv7V77PGt0tGF46nNw": {
+      "title": "Marcin Plaza",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_kB-JwjQbuR19VkcMTpyzFZ3loiIZHZV9b8DOSMxDOj7ZDM=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCVeW9qkBjo3zosnqUbG7CFw": {
+      "title": "John Hammond",
+      "icon": "https://yt3.ggpht.com/z4IRMWHxCA23E2Xb9z5-Aob4Wt1I6StDTUFUoGADbedjRWT3ycbdWJBI2uRFwVEyzgcftrF7eFk=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCW1EWrDxPXRx_PnwPmz1YXg": {
+      "title": "Kyser Clark - Cybersecurity",
+      "icon": "https://yt3.ggpht.com/PE6hMBcHbLG_HCNmVh6aF1RKjJsHPVO1i7ilNkgdTQGo-debugHluRiYuuvqRp9LnQcjR_l2_g=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCWvq4kcdNI1r1jZKFw9TiUA": {
+      "title": "ScienceClic English",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_npe9hjG5LPQM0AR98D3fQmho_yLDA6piPpfnRFjeyW0g=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCXAS_Ekkq0iFJ9dSUIkcAkw": {
+      "title": "The Efficient Engineer",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_kVURGdwSc6h5PfaHvRSUBPheWIqspFLKs_MJywBKtLkpQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCXR5PCyUI2pG_a3ydnCIS-g": {
+      "title": "NesHacker",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_k18vZDcnXLSDmxNi506YetGd7tHSpCJXW9qXr-4uJdSw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCXUPKJO5MZQN11PqgIvyuvQ": {
+      "title": "Andrej Karpathy",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_nDvyq2NoPL626bk1IbxQ94SfQsD-B0qgZchghtQNkLWoEz=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCXZCJLdBC09xxGZ6gcdrc6A": {
+      "title": "OpenAI",
+      "icon": "https://yt3.ggpht.com/MopgmVAFV9BqlzOJ-UINtmutvEPcNe5IbKMmP_4vZZo3vnJXcZGtybUBsXaEVxkmxKyGqX9R=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCYO_jab_esuFRV4b17AJtAw": {
+      "title": "3Blue1Brown",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_nFzZFPLxPZRHcE3SSwzdrbuWqfoWYwLAu0_2iO6blQYAU=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCYbK_tjZ2OrIZFBvU6CCMiA": {
+      "title": "Brackeys",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_mtZcOqYceTTKJehGYh1QFEn0zBqRCig4MRz0TE3tmdXJ8=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCYnULfNsUNOrh69WmKBImKQ": {
+      "title": "Clawhammer Supply",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_ltBW3eD8nbAQWT9PHqAYjMs-6EuvX90R2raJYACMAOdwg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCZgHOeJBfMKOZ5PMlZysy8Q": {
+      "title": "Harvard Mathematics Department",
+      "icon": "https://yt3.ggpht.com/epdaKgvBdIj-Kape6UjDYnAAudWT8nAh19kNXdFCTEacOYXChT9_Ljw_euyGFIlvgix4q_5YcA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCZgt6AzoyjslHTC9dz0UoTw": {
+      "title": "ByteByteGo",
+      "icon": "https://yt3.ggpht.com/ZDRUyBUwc2WXZzvNKP9VS9myI6Mg2puQLaWyp4hibRu-owlsasZ3DVNGSQJwzO1IU-tqoMiGgdc=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC_4YBM08hcpJqLl3vvgTqXg": {
+      "title": "Emily The Engineer",
+      "icon": "https://yt3.ggpht.com/5MrNjgDutrEo9D9Ecf8kSbpt66RbM5W9m-e0gvafQVA-DMK0Kwp5RTkuOsWVlbml9pw5jcyHYiM=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UC_x5XG1OV2P6uZZ5FSM9Ttw": {
+      "title": "Google for Developers",
+      "icon": "https://yt3.ggpht.com/r99eRlOesQkJe7pOzDY4JazAlhidoVp-0syxBnYjfeHdmUXGa5zOxcozaxKF2oPHg3RkglecZQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCacth3foPsjqgV4wW4kuDDw": {
+      "title": "The Tech Prepper",
+      "icon": "https://yt3.ggpht.com/Svq8oRLZoziNP8JKzVijf2yP1vlSgWklb4RmTX2rDc3H5PqxbLIYnr9EO6lVSue4WNndVrgDh_k=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCaixkLsW_TWWe_0yZNmvPaw": {
+      "title": "The Neural Maze",
+      "icon": "https://yt3.ggpht.com/GUD_CF0f90rndC9waaQZlVEG3emBYOlvjslyJmZV3rIDwU5zIAwaxRrX5N-PRTMlqd2hO6hM=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCajiMK_CY9icRhLepS8_3ug": {
+      "title": "Alex Ziskind",
+      "icon": "https://yt3.ggpht.com/zm4iOyMJvuuW5Yl52kNTkAq9BcKzuPYP0iqWpNRose4jx4KsXvKrGlRwz6PeSod06luOskFo=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCb0r6qlLu-6bCY6skJ5jNpQ": {
+      "title": "Concept Bytes",
+      "icon": "https://yt3.ggpht.com/JR_244CSAMfv7epISq5BICli37kLb_y75CsdzJ-zraadyCz87Tjxq76muDdcBjYixV_ejcSE=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCbfYPyITQ-7l4upoX8nvctg": {
+      "title": "Two Minute Papers",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_ljAkSpv16cJNUsE_rI1X-Kz9s78w1WNojUga-aZ1uVzEQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCbgBDBrwsikmtoLqtpc59Bw": {
+      "title": "Teaching Tech",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_kRtIOW7AUMB72XCkUCJwdrWnF3C8bNoXIHOJFqizwI60g=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCc8gr33-DyCZ6gAmqdcyzgA": {
+      "title": "Off By One Security",
+      "icon": "https://yt3.ggpht.com/UU6g5JfVe25TIePomHsRGw0PmS8DaVu50jEbSk0xSiBbOCNgJxHusjltWhv_vbmHA8jOwmbrG3c=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCcA-9WYwGaUrWiZaEDo84ng": {
+      "title": "MIT HAN Lab",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_lY5693vjIzjDyi744pX5OorNLT41rom2AX0cyN0UvsR14=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCcabW7890RKJzL968QWEykA": {
+      "title": "CS50",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_m7MWMBm4PynPndRMCxUEfNcU9Eufkk5ZkYI5RNjPchQ_c=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCdhDOlwIuY0yR-KxlblnsxQ": {
+      "title": "Robonyx",
+      "icon": "https://yt3.ggpht.com/OL1sU9HF-jCpGi7zqmFAznAk___iCmsSyZWljWH4oPK7913mOErst1XXUn8xP7vu6GW7kXUpdA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCdp4_l1vPmpN-gDbUwhaRUQ": {
+      "title": "Branch Education",
+      "icon": "https://yt3.ggpht.com/3NA84SrZjBn4mqokZwGCNLeqAldLRdGZihlfXcTg_thd20VxdXvE69aswDmEOydcEitGC2DEQlY=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCg70DWh6Cu7NuRaILAUC1mw": {
+      "title": "Learn Everything About Design",
+      "icon": "https://yt3.ggpht.com/wqqBVkZMHv8jyateF99_O-6z0XLpsL5XX5a3VTa0bSTiRPw3Cbdjm8Y_Uab5Do_cVejLmZlv3w=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCgdHSFcXvkN6O3NXvif0-pA": {
+      "title": "MATLAB",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_khah8cD6xdfb2fuq-qYJ7glkIgYblCZkodTuJdixMRroc=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCgdTVe88YVSrOZ9qKumhULQ": {
+      "title": "Hardware Haven",
+      "icon": "https://yt3.ggpht.com/jy4MP-krEoywG-EE8VrSdC3OcU92KZutV8VJeSh0NLK22StRcaV3VNM-Fwf40PMpD3votNDojQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCggHsHce2n3vvbJf_8YKrMA": {
+      "title": "Nerdforge",
+      "icon": "https://yt3.ggpht.com/nvaYpZA8ePSNfJJ8QFLtpq42WSZcWUhaj8LyPFPS6X_-rQQbZjIIbxz9IKoBNjecjEu-37dqAQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCi67lRCd5qpaHwSXNJisuRQ": {
+      "title": "Hack The Box",
+      "icon": "https://yt3.ggpht.com/2Tq9apgiHSV7NrCKzgRMbm-AABWJJXuyWMY_7MpQlVdvemqJRWcGegVq0G4e9xHCl8HcbQs_Ag=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCiDJtJKMICpb9B1qf7qjEOA": {
+      "title": "Adam Savage’s Tested",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_lJNRS5W3nnMhU5L_V3Nl2zqoJTh1POU3hrHSYYIzLCycE=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCiMwMz3RMbW5mbx0iDcRQ2g": {
+      "title": "Autodesk Fusion",
+      "icon": "https://yt3.ggpht.com/JrDTlOWo64cBOYIK7zbZX4k0cls-Q9XdUNIAAdpIIkBp7LnN6JElETQN45liMykJSKV7yZg_tQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCjHz5SVHeMT0AViCYZvsGDA": {
+      "title": "NOVA PBS Official",
+      "icon": "https://yt3.ggpht.com/yx6flJI75s--RAq27RgNOD-BQ_u_H4UNoQZlma1j1Txb0iSPZO5RoUW4sROUvP0g2-aClkjruO8=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCkrpqR5G_WYi0_fESJbWkJA": {
+      "title": "Brew Dudes",
+      "icon": "https://yt3.ggpht.com/iKqZ-q707_iIwkd9DfkovBkvi8ixR6jQsNESBjb5azzBsxNafxzSvx1ABWIjmcNDaATKUQa9Qtc=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCl0dAq1S5Pv3cw53nFo_aWg": {
+      "title": "StuckAtPrototype",
+      "icon": "https://yt3.ggpht.com/R-YAdP7tKEQE9_YbzNyDI9Ypxt1OHPbh7YEWX_Qfe_da3xWClfoNAlQvFxjnyxREFAphaI_p=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UClBNq7mCMf5xm8baE_VMl3A": {
+      "title": "Qiskit",
+      "icon": "https://yt3.ggpht.com/YQnuzB3TXutCUHZvEdkWgc-Vtkyiy480S8ba_uwN4koTHmddv2G3iJuWGx0mNkJR552Z6-bdE9w=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UClGTZDyz3CSl92TgDqIr0nw": {
+      "title": "caltech",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_nrc78JSxQwK6kpYzDdmqtFf4OJR-n-9PISGopDSTlH-ME=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UClcE-kVhqyiHCcjYwcpfj9w": {
+      "title": "LiveOverflow",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_kBtDJJEl5_NzLvYTlkuAS8q0uPsCj8pUP4IVFJN5wIBTQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCnZeeKO8qVdtkrA4-uKhtTw": {
+      "title": "Animagraffs",
+      "icon": "https://yt3.ggpht.com/uSnUfWRQFLrGvHoBzwIkxzRhUZfBpWqUz8zwS38nqZ68-o699cTBpOFd3K_Fxl0jsObuaJpY=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCnxrdFPXJMeHru_b4Q_vTPQ": {
+      "title": "Simply Explained",
+      "icon": "https://yt3.ggpht.com/FjRAXULxJkJ6dhfWVBqlrbZ6rkj_dkAFMAhEbBFMhUcA9WS3kiR_X0GXyKyrVldqwEv2UANs=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UConVfxXodg78Tzh5nNu85Ew": {
+      "title": "Welch Labs",
+      "icon": "https://yt3.ggpht.com/2iLVDebIe8qFdyAjY48p8XVZYmIA4umizNlZNmURd7q2OOWJLDBD5qQjlLZTUnkehcMIqEHfDw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCp6NUFV9mSEK6RxUiEVymVg": {
+      "title": "Red Hat",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_l4dDvTDEGy2LQ8E-jC-fg-_sbvBOWmw9fAPqnvd8bGkWo=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCpMcsdZf2KkAnfmxiq2MfMQ": {
+      "title": "Arvin Ash",
+      "icon": "https://yt3.ggpht.com/UPVJotCWnTmM32HM8Pam2sc8TKWnId89jPD9bB8oq4wnC5MM8QLdPcRpgVdtLZkdKUsTXJ9I=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCp_5PO66faM4dBFbFFBdPSQ": {
+      "title": "bitluni",
+      "icon": "https://yt3.ggpht.com/mTdwCVPGoL7k3oTSBGsPuFN-fK6ZEnWvEUmoAg_jkL0HwGQK95H_f5001B-kyVynrfAEtDA7aQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCpswKDFtT06x3ETkoosdirA": {
+      "title": "Indian Rocket Girl",
+      "icon": "https://yt3.ggpht.com/Xfb6mMl0IZa7IcKSJchm4PLgaWa7A-rwoP-fQez6MM1hoz4HzwISUL1IB1LBidY9OYpJ1Mcs=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCqgnJOZ4ity3nQL_xe_hGYg": {
+      "title": "City Steading Brews",
+      "icon": "https://yt3.ggpht.com/2datVnGeFpTi5_ZXurUw6WG8ReNsCP8gbPbegpZqdpPofiqYJbKiyqzjLkP4BzepUuSTO2b3=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCqoAEDirJPjEUFcF2FklnBA": {
+      "title": "StarTalk",
+      "icon": "https://yt3.ggpht.com/sNq0LBC4OUPILg92nylUf13m1gIBXVr7gztHxeGvWppXxh58R452G07Tfe6Aq02y-_2-hiz3aw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCqxM9T6ksiOVKIkb88S2r7Q": {
+      "title": "Zac Builds",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_nKUeVBaWz84qcDKWflaWF9eW2TBWLF5pm1f3ukfBY3ysk=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCrDwWp7EBBv4NwvScIpBDOA": {
+      "title": "Anthropic",
+      "icon": "https://yt3.ggpht.com/ux-GXUpB4PkI-qXVOpj9gGEiCkytT0Q78ka4srlxOm_Y3m1gEh5qy8Vu6vTjGSDztMT0NybtC7I=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCrMjUYBsnWIbkXfaaLgDQKA": {
+      "title": "CodeSource",
+      "icon": "https://yt3.ggpht.com/SKxRqahAOn29xoluHiQrFGcLh6HDNXLzMOojlZhhRKNz07HGal7qaNdM3zXahEnDyMtzOdqG0A=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCs5Y5_7XK8HLDX0SLNwkd3w": {
+      "title": "Visual Studio Code",
+      "icon": "https://yt3.ggpht.com/SrR4yedn6iaf431Y8ciCu6m_NTu0xqPyAYTps0WV0QgQO9NA2JUZDdJMg4435wI-wR8peEW59A=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCs6sf4iRhhE875T1QjG3wPQ": {
+      "title": "CppNuts",
+      "icon": "https://yt3.ggpht.com/46nJ4bC4cNf9ogupxDoGXYP4PqjtjRdxzidyUy_1QbLU5b5asfnuB_PfZeIyc5p63Y38tUmf=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCsxpEPfEgqyXC6jaFKQSKVQ": {
+      "title": "Wicked Makers",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_mEQo2mzjVJHg2RiLwZblJq12c_t7v6V6CG52loTMZhfR8=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCtYLUTtgS3k1Fg4y5tAhLbw": {
+      "title": "StatQuest with Josh Starmer",
+      "icon": "https://yt3.ggpht.com/Lzc9YzCKTkcA1My5A5pbsqaEtOoGc0ncWpCJiOQs2-0win3Tjf5XxmDFEYUiVM9jOTuhMjGs=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCtbLA0YM6EpwUQhFUyPQU9Q": {
+      "title": "Driver61",
+      "icon": "https://yt3.ggpht.com/C0wM377kRnigT8R33RO2fCWJeGm4u9zQonSYav9iQx6zW_E56DfotGgMmCjDMp2YfNUDJLbL=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCtslD4DGH6PKyG_1gFAX7sg": {
+      "title": "Alexander Amini",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_k517G0Dt8QgsF86GKzYkG3Rs8jSGCiYGJw04lx4_1KXQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCu7_D0o48KbfhpEohoP7YSQ": {
+      "title": "Andreas Spiess",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_ngbZOnFmYRWSMLGw0_CvKpC2zRn2pXvxJnFJaduLJew4k=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCvQECJukTDE2i6aCoMnS-Vg": {
+      "title": "Big Think",
+      "icon": "https://yt3.ggpht.com/QWMOoT-7-bivHzD5AvaxHtC2aDl6tUjzAlsKsMo98EmOYfUUFpZGkKaDbA555fNqjqklJHeSjGc=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCvfTzrGE1VhDpxYnvqGQWQQ": {
+      "title": "Doctor Volt",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_k7dC6qxMZPA7P5fiWgVxrcUclxshTqjuv6XoGv8qscdg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCxQbYGpbdrh-b2ND-AfIybg": {
+      "title": "Maker's Muse",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_kmQ8LEMA74i3vrUn2JajOz5NQ2yTK9zREX9eNOpGtf8nY=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCxqAWLTk1CmBvZFPzeZMd9A": {
+      "title": "Domain of Science",
+      "icon": "https://yt3.ggpht.com/3sOowQ7g4_puL9plz9LRwFDH0Ne6Rh17qZlU57oR1nw7gjBJVVfVJCkDoV4Kf7uChMfcdKEFaw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    },
+    "UCyU5wkjgQYGRB0hIHMwm2Sg": {
+      "title": "Syntax",
+      "icon": "https://yt3.ggpht.com/gvvHQOWCRiNehiIKqDNS59DapvDsXsZugPnNqWumcp9OYCZPdmPTQw0AGaFEOb0uUKEg7VNpkA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-13"
+    }
+  }
+}
