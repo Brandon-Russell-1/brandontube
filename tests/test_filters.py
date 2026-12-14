@@ -70,6 +70,11 @@ def test_duration_limits_are_inclusive():
     assert hard_filter(make_video(duration_seconds=20 * 60), RULES)[0]
 
 
+def test_no_upper_length_limit_unless_one_is_set():
+    rules = parse_rules({"min_video_minutes": 3})
+    assert hard_filter(make_video(duration_seconds=11 * 3600), rules)[0]
+
+
 def test_blocked_channel_rejected_before_anything_else():
     video = make_video(channel_id="UC_bad", embeddable=False)
     assert hard_filter(video, RULES, {"UC_bad"})[1] == "channel_blocked"

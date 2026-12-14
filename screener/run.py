@@ -188,7 +188,8 @@ class Run:
                 minutes = entry.get("duration_seconds", 0) / 60
                 still_fails = {
                     "too_short": minutes < self.rules["min_video_minutes"],
-                    "too_long": minutes > self.rules["max_video_minutes"],
+                    "too_long": self.rules["max_video_minutes"] is not None
+                                and minutes > self.rules["max_video_minutes"],
                     "channel_blocked": entry.get("channel_id") in self.blocked_ids,
                 }[entry["code"]]
                 if not still_fails:

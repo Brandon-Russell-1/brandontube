@@ -19,7 +19,7 @@ DEFAULTS = {
     "search_terms": [],
     "min_score": 6,
     "min_video_minutes": 3,
-    "max_video_minutes": 240,
+    "max_video_minutes": None,   # None means no upper limit
     "max_videos_screened_per_run": 300,
     "max_pool_size": 4000,
     "worker_url": "",
@@ -120,9 +120,11 @@ def parse_rules(raw: dict | None) -> dict:
         rules[field] = _string_list(rules[field], field)
     rules["min_score"] = min(_number(rules["min_score"], "min_score", 1, integer=True), 10)
     rules["min_video_minutes"] = _number(rules["min_video_minutes"], "min_video_minutes", 0)
-    rules["max_video_minutes"] = _number(rules["max_video_minutes"], "max_video_minutes", 0)
-    if rules["max_video_minutes"] < rules["min_video_minutes"]:
-        raise RulesError("max_video_minutes must not be smaller than min_video_minutes")
+    if rules["max_video_minutes"] is not None:
+        rules["max_video_minutes"] = _number(rules["max_video_minutes"], "max_video_minutes", 0)
+        if rules["max_video_minutes"] < rules["min_video_minutes"]:
+            raise RulesError(
+                "max_video_minutes must not be smaller than min_video_minutes")
     screened = _number(
         rules["max_videos_screened_per_run"], "max_videos_screened_per_run", 1, integer=True)
     rules["max_videos_screened_per_run"] = min(screened, config.MAX_SCREENED_PER_RUN_CEILING)

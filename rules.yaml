@@ -281,9 +281,9 @@ search_terms:
 # Raise it for a pickier feed, lower it for a fuller one.
 min_score: 6
 
-# Length limits, in minutes. Shorts are always left out.
+# Shortest video allowed, in minutes. Shorts are always left out. There is no
+# upper limit; add a "max_video_minutes: 240" line to set one.
 min_video_minutes: 3
-max_video_minutes: 240
 
 # How many new videos the AI looks at per run. This is the main cost control:
 # 100 videos cost about 3 cents. Anything left over waits for the next run.

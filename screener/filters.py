@@ -104,7 +104,7 @@ def hard_filter(
             "too_short",
             f"Video is {minutes:.1f} min; the minimum is {rules['min_video_minutes']:g} min.",
         )
-    if minutes > rules["max_video_minutes"]:
+    if rules["max_video_minutes"] is not None and minutes > rules["max_video_minutes"]:
         return (
             False,
             "too_long",

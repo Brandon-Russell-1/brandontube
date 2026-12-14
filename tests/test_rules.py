@@ -6,7 +6,7 @@ from screener.rules import RulesError, load_rules, parse_rules
 
 def test_defaults():
     r = parse_rules({})
-    assert (r["min_score"], r["min_video_minutes"], r["max_video_minutes"]) == (6, 3, 240)
+    assert (r["min_score"], r["min_video_minutes"], r["max_video_minutes"]) == (6, 3, None)
     assert (r["max_videos_screened_per_run"], r["max_pool_size"]) == (300, 4000)
     assert r["topics"] == [] and r["channels"] == [] and r["worker_url"] == ""
 
