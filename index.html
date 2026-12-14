@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BrandonTube</title>
+  <meta name="description" content="A personal, AI-screened YouTube feed.">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101a24" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#eef0e7" media="(prefers-color-scheme: light)">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="site/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="site/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to videos</a>
+
+  <header class="top">
+    <a class="wordmark" href="#/" aria-label="BrandonTube home">Brandon<span>Tube</span></a>
+    <form class="search" id="search-form" role="search">
+      <label class="visually-hidden" for="search-input">Search videos</label>
+      <input id="search-input" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Search your videos, or press Enter to search YouTube">
+      <button type="submit">Search</button>
+    </form>
+    <nav class="top-links" aria-label="Your lists">
+      <a href="#/saved">Saved</a>
+      <button type="button" id="settings-open">Settings</button>
+    </nav>
+  </header>
+
+  <nav class="topics" id="topics" aria-label="Topics"></nav>
+  <nav class="channels" id="channels" aria-label="Channels"></nav>
+
+  <main id="main" tabindex="-1"></main>
+
+  <dialog id="settings" aria-labelledby="settings-title">
+    <form method="dialog" id="settings-form">
+      <h2 id="settings-title">Settings</h2>
+
+      <label for="code-input">Search passcode</label>
+      <input id="code-input" type="password" autocomplete="off">
+      <p class="hint">Needed for live YouTube search. Saved in this browser only.</p>
+
+      <label class="check">
+        <input id="hide-watched" type="checkbox">
+        Hide videos I have watched
+      </label>
+
+      <p class="hint" id="pool-stats"></p>
+      <p><a id="rules-link" href="#" target="_blank" rel="noopener">Edit topics and channels on GitHub</a></p>
+
+      <div class="dialog-actions">
+        <button type="submit" value="save" class="primary">Save settings</button>
+        <button type="submit" value="cancel">Cancel</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="site/app.js"></script>
+</body>
+</html>

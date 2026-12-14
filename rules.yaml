@@ -1,0 +1,297 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# BrandonTube settings
+#
+# This is the only file you need to edit. Changes take effect on the next
+# screening run (nightly, or run it by hand: Actions tab → "Screen videos" →
+# "Run workflow"). Live search picks up changes to "interests" and "topics"
+# within an hour of that run.
+#
+# YAML tips: keep the indentation, use spaces not tabs, and put quotes around
+# anything that starts with @.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Your local timezone, used for the date on each run's summary.
+timezone: America/Chicago
+
+# What you want to watch, in your own words. The AI reads this for every
+# video, and live search reads it too. Say what you want and what you don't;
+# plain sentences work best.
+interests: >
+  I study offensive security and I am always learning. I want exploit
+  development and reverse engineering (Ghidra, IDA, gdb, assembly, buffer
+  overflows, binary exploitation), penetration testing, CTF walkthroughs, red
+  team tooling, and material that helps with certifications like GXPN, OSEP
+  and GREM. I like radio and hardware hacking: software defined radio, HackRF,
+  ADS-B, ESP32, Raspberry Pi. I want real computer science: operating systems,
+  compilers, algorithms, C and C++, how computers work underneath, and
+  university lectures such as CS50, MIT and Stanford courses. I want to
+  understand how LLMs and neural networks work, build them from scratch, and
+  run them locally on my own hardware. I want math taught properly:
+  probability, statistics, linear algebra, discrete math, calculus. I want
+  physics and engineering explained in depth, MATLAB and Simulink, and how
+  machines and systems are designed. I enjoy makers, 3D printing, CAD in
+  Fusion, electronics projects, home lab servers and Proxmox, and game
+  development in Godot. I brew beer at home and want all-grain brew days,
+  recipes, fermentation science, equipment builds, and experiments that test
+  brewing methods. I do not want hype ("X is dead", "this changes
+  everything"), reaction videos, drama, sponsored product showcases, news
+  recaps that explain nothing, or AI news with no technical content.
+
+# Your topics. Each one becomes a button on the site, and the AI labels every
+# video with the names here. weight says how much you want of it (3 = a lot,
+# 1 = a little). A button finds videos whose title, channel or labels contain
+# the topic's name or one of its match words ("exploit" also finds
+# "exploits"). Add, remove or reorder them freely.
+topics:
+  - name: hacking
+    emoji: "💀"
+    weight: 3
+    match: [exploit, reverse engineering, pentest, ctf, malware, ghidra, security, red team]
+  - name: brewing
+    emoji: "🍺"
+    weight: 3
+    match: [homebrew, beer, brew day, fermentation, mead, hops, all grain]
+  - name: computer science
+    emoji: "🖥️"
+    weight: 3
+    match: [algorithm, operating system, compiler, data structure, cs50, assembly, kernel]
+  - name: coding
+    emoji: "⌨️"
+    weight: 2
+    match: [programming, python, rust, c++, javascript, software engineering, godot, game dev]
+  - name: ai
+    emoji: "🧠"
+    weight: 2
+    match: [machine learning, llm, neural network, transformer, deep learning, local llm]
+  - name: math
+    emoji: "∑"
+    weight: 3
+    match: [mathematics, probability, statistics, linear algebra, calculus, discrete math]
+  - name: physics
+    emoji: "⚛️"
+    weight: 3
+    match: [quantum, relativity, astronomy, space, particle, thermodynamics]
+  - name: engineering
+    emoji: "⚙️"
+    weight: 3
+    match: [mechanical, electrical, aerospace, matlab, simulink, circuit, rf, control systems]
+  - name: makers
+    emoji: "🛠️"
+    weight: 2
+    match: [3d printing, 3d print, cad, fusion 360, electronics, arduino, esp32, woodworking]
+  - name: homelab
+    emoji: "🗄️"
+    weight: 2
+    match: [home lab, proxmox, raspberry pi, server, self hosted, networking, mini pc, linux]
+
+# A video mainly about one of these is turned down.
+topics_unwanted:
+  - crypto price talk
+  - stock tips
+  - celebrity news
+  - reaction videos
+  - politics
+
+# The main source of videos. The job reads each channel's recent uploads, which
+# costs almost no YouTube API quota. Channels are listed by ID ("UC..."),
+# because an ID never changes hands. A handle ("@Computerphile") or a channel
+# URL works too; a handle pointing at a channel with fewer than 10,000
+# subscribers is skipped with a warning, in case a copycat took the name.
+#
+# To add a channel: open it on YouTube, copy its handle or URL, and add a line.
+# A channel that can't be found is skipped with a warning; it never fails the run.
+channels:
+  # Hacking and security
+  - "UC0ArlFuFYMpEewyRBzdLHiw"   # The Cyber Mentors
+  - "UCVeW9qkBjo3zosnqUbG7CFw"   # John Hammond
+  - "UCP7WmQ_U4GB3K51Od9QvM0w"   # David Bombal
+  - "UC9x0AN7BWHpCDHSm9NiJFJQ"   # NetworkChuck
+  - "UClcE-kVhqyiHCcjYwcpfj9w"   # LiveOverflow
+  - "UCVPjtOVcnKaSRI8IO3KSetA"   # zSecurity
+  - "UCc8gr33-DyCZ6gAmqdcyzgA"   # Off By One Security
+  - "UC6biysICWOJ-C3P4Tyeggzg"   # Low Level
+  - "UCJXa3_WNNmIpewOtCHf3B0g"   # LaurieWired
+  - "UCELHcNI5hYHy5iz54WUsndQ"   # Hack the Clown
+  - "UCgd5-BWtbgOw5Hx2wP3qxzg"   # Cyb3rMaddy
+  - "UC7hgvxOCLAFZRhDRbUSjAsw"   # Daniel Lowrie
+  - "UCJ6q9Ie29ajGqKApbLqfBOg"   # Black Hat
+  - "UCBaWwFw7KmCN8YlfX4ERYKg"   # pwn.college
+  - "UCRnWD3BsY5Co2MMETB7lHQw"   # TryHackMe
+  - "UCi67lRCd5qpaHwSXNJisuRQ"   # Hack The Box
+  - "UCYzwGkfOqrevO-4TuTjPLwQ"   # RSAC Cybersecurity
+  - "UCNofX8wmSJh7NTklvMqueOA"   # Shannon Morse
+  - "UCA5yXa0rDsGaJFOuj6pxw1w"   # Back to Engineering
+  - "UCXR5PCyUI2pG_a3ydnCIS-g"   # NesHacker
+  - "UC3VDCeZYZH7mCihtMVHqppw"   # Matt Brown
+  - "UC9o6nWNu38SRdBYPlPcdTpA"   # HackMakeMod
+  - "UC42VsoDtra5hMiXZSsD6eGg"   # The Modern Rogue
+  - "UCXfnaN5jl0RPR1dirFTOZ3A"   # National Security Agency
+  - "UCSuHzQ3GrHSzoBbwrIq3LLA"   # Naomi Brockwell TV
+  - "UCW1EWrDxPXRx_PnwPmz1YXg"   # Kyser Clark - Cybersecurity
+  # Computer science and coding
+  - "UCcabW7890RKJzL968QWEykA"   # CS50
+  - "UC8butISFwT-Wl7EV0hUK0BQ"   # freeCodeCamp.org
+  - "UCsBjURrPoezykLs9EqgamOA"   # Fireship
+  - "UC9-y-6csu5WGm29I7JiwpnA"   # Computerphile
+  - "UCGKEMK3s-ZPbjVOIuAV8clQ"   # Core Dumped
+  - "UCNzszbnvQeFzObW0ghk0Ckw"   # Dave's Garage
+  - "UCyU5wkjgQYGRB0hIHMwm2Sg"   # Syntax
+  - "UCW5YeuERMmlnqo4oq8vwUpg"   # Net Ninja
+  - "UCZgt6AzoyjslHTC9dz0UoTw"   # ByteByteGo
+  - "UCxVPH8W2ayMey1-b0SY8rBQ"   # The Coding Sloth
+  - "UCs6sf4iRhhE875T1QjG3wPQ"   # CppNuts
+  - "UCrMjUYBsnWIbkXfaaLgDQKA"   # CodeSource
+  - "UCUzQJ3JBuQ9w-po4TXRJHiA"   # jdh
+  - "UCs5Y5_7XK8HLDX0SLNwkd3w"   # Visual Studio Code
+  - "UCYbK_tjZ2OrIZFBvU6CCMiA"   # Brackeys
+  - "UChzRJQ-MbpcIxFT5YLW1R9w"   # Juniper Dev
+  - "UC-UOS-9xBYblxMy8G6lSVFA"   # Dev Oskii
+  - "UCNyoJQcV6NCHiRCeqcCxJag"   # Samson Zhang
+  - "UCRjSO-juFtngAeJGJRMdIZw"   # Gary Explains
+  - "UCD4EOyXKjfDUhCI6jlOZZYQ"   # Eli the Computer Guy
+  - "UCBciYThS5hOiuQ4aOxw4hHg"   # Inkbox
+  - "UCp6NUFV9mSEK6RxUiEVymVg"   # Red Hat
+  - "UC_x5XG1OV2P6uZZ5FSM9Ttw"   # Google for Developers
+  - "UC2UXDak6o7rBm23k3Vv5dww"   # Tina Huang
+  - "UCuU9jE4MHHEIyYMbDfUPSew"   # Caleb Writes Code
+  # AI and machine learning
+  - "UCXUPKJO5MZQN11PqgIvyuvQ"   # Andrej Karpathy
+  - "UCtslD4DGH6PKyG_1gFAX7sg"   # Alexander Amini
+  - "UCtYLUTtgS3k1Fg4y5tAhLbw"   # StatQuest with Josh Starmer
+  - "UC5_6ZD6s8klmMu9TXEB_1IA"   # CodeEmporium
+  - "UCbfYPyITQ-7l4upoX8nvctg"   # Two Minute Papers
+  - "UConVfxXodg78Tzh5nNu85Ew"   # Welch Labs
+  - "UCHlNU7kIZhRgSbhHvFoy72w"   # Hugging Face
+  - "UCrDwWp7EBBv4NwvScIpBDOA"   # Anthropic
+  - "UCXZCJLdBC09xxGZ6gcdrc6A"   # OpenAI
+  - "UCP7jMXSY2xbc3KCAE0MHQ-A"   # Google DeepMind
+  - "UCLKPca3kwwd-B59HNr-_lvA"   # AI Engineer
+  - "UCKWaEZ-_VweaEx1j62do_vQ"   # IBM Technology
+  - "UCcA-9WYwGaUrWiZaEDo84ng"   # MIT HAN Lab
+  - "UCaixkLsW_TWWe_0yZNmvPaw"   # The Neural Maze
+  - "UC5mEvNHnfRNuDivuXiCPiZA"   # ByteByteAI
+  - "UC86PeCToS5yrXOftBh4ye7A"   # Natasha Jaques
+  - "UCajiMK_CY9icRhLepS8_3ug"   # Alex Ziskind
+  - "UCiaQzXI5528Il6r2NNkrkJA"   # Digital Spaceport
+  - "UC0C-17n9iuUQPylguM1d-lQ"   # AI News & Strategy Daily | Nate B Jones
+  - "UC2WmuBuFq6gL08QYG-JjXKw"   # WorldofAI
+  - "UCwicfou4Ewu-koikmga-bEg"   # AI In Context
+  - "UCBa5G_ESCn8Yd4vw5U-gIcg"   # Stanford Online
+  - "UCEBb1b_L6zDS3xTUrIALZOw"   # MIT OpenCourseWare
+  # Math
+  - "UCYO_jab_esuFRV4b17AJtAw"   # 3Blue1Brown
+  - "UCLnGGRG__uGSPLBLzyhg8dQ"   # Oxford Mathematics
+  - "UCZgHOeJBfMKOZ5PMlZysy8Q"   # Harvard Mathematics Department
+  - "UC6AVa0vSrCpuskzGDDKz_EQ"   # zedstatistics
+  - "UC52kszkc08-acFOuogFl5jw"   # Tibees
+  - "UCEWpbFLzoYGPfuWUMFPSaoA"   # The Organic Chemistry Tutor
+  - "UCRGXV1QlxZ8aucmE45tRx8w"   # NancyPi
+  - "UCxqAWLTk1CmBvZFPzeZMd9A"   # Domain of Science
+  - "UCD9YPXuAA3L-Ogo-NGBRYVA"   # The probability channel [Professor Lanchier]
+  # Physics and science
+  - "UCHnyfMqiRRG1u-2MsSQLbXA"   # Veritasium
+  - "UCWvq4kcdNI1r1jZKFw9TiUA"   # ScienceClic English
+  - "UCpMcsdZf2KkAnfmxiq2MfMQ"   # Arvin Ash
+  - "UCqoAEDirJPjEUFcF2FklnBA"   # StarTalk
+  - "UCjHz5SVHeMT0AViCYZvsGDA"   # NOVA PBS Official
+  - "UC415bOPUcGSamy543abLmRA"   # Cleo Abram
+  - "UClBNq7mCMf5xm8baE_VMl3A"   # Qiskit
+  - "UClGTZDyz3CSl92TgDqIr0nw"   # caltech
+  - "UCORX3Cl7ByidjEgzSCgv9Yw"   # Anastasi In Tech
+  - "UCvQECJukTDE2i6aCoMnS-Vg"   # Big Think
+  # Engineering
+  - "UCR1IuLEqb6UEA_zQ81kwXfg"   # Real Engineering
+  - "UCXAS_Ekkq0iFJ9dSUIkcAkw"   # The Efficient Engineer
+  - "UCdp4_l1vPmpN-gDbUwhaRUQ"   # Branch Education
+  - "UCnZeeKO8qVdtkrA4-uKhtTw"   # Animagraffs
+  - "UCgdHSFcXvkN6O3NXvif0-pA"   # MATLAB
+  - "UCnxrdFPXJMeHru_b4Q_vTPQ"   # Simply Explained
+  - "UCtbLA0YM6EpwUQhFUyPQU9Q"   # Driver61
+  - "UC2rzsm1Qi6N1X-wuOg_p0Ng"   # Project Farm
+  - "UC9lbQ5Kkad4yI338WcdQ1SQ"   # Geoffrey Messier
+  # Makers and 3D printing
+  - "UCEn3fRj2e0mpqYsijxnzayg"   # Xyla Foxlin
+  - "UCiDJtJKMICpb9B1qf7qjEOA"   # Adam Savage's Tested
+  - "UCl0dAq1S5Pv3cw53nFo_aWg"   # StuckAtPrototype
+  - "UCp_5PO66faM4dBFbFFBdPSQ"   # bitluni
+  - "UCU5adS8d-YX7GbJcnH0x6uA"   # SuperfastMatt
+  - "UC_4YBM08hcpJqLl3vvgTqXg"   # Emily The Engineer
+  - "UCqxM9T6ksiOVKIkb88S2r7Q"   # Zac Builds
+  - "UCUuMYw2l2UeWyTGYixYfRCA"   # Evan and Katelyn
+  - "UCxQbYGpbdrh-b2ND-AfIybg"   # Maker's Muse
+  - "UCbgBDBrwsikmtoLqtpc59Bw"   # Teaching Tech
+  - "UC6QNjBn6KMq5-pe3OE11zZg"   # Slant 3D
+  - "UCiMwMz3RMbW5mbx0iDcRQ2g"   # Autodesk Fusion
+  - "UCg70DWh6Cu7NuRaILAUC1mw"   # Learn Everything About Design
+  - "UCUpmmT1Gm_raVpqSvQYyd2Q"   # Arduino
+  - "UCVMu_hv7V77PGt0tGF46nNw"   # Marcin Plaza
+  - "UCTROtIF7bDJc5klVGRzsMQw"   # polymatt
+  - "UCbtEd1MuY6gd2RpdWqkzXFw"   # Morley Kert
+  - "UCb0r6qlLu-6bCY6skJ5jNpQ"   # Concept Bytes
+  - "UCHGjaBYQs1OFspIJs6Gkz-w"   # DeLorean Labs
+  - "UCdhDOlwIuY0yR-KxlblnsxQ"   # Robonyx
+  - "UCsxpEPfEgqyXC6jaFKQSKVQ"   # Wicked Makers
+  - "UCggHsHce2n3vvbJf_8YKrMA"   # Nerdforge
+  - "UCfCKUsN2HmXfjiOJc7z7xBw"   # JohnnyQ90
+  - "UCKRK-1Us5GI_EgXrZpVeiBA"   # Macy Makes 3d
+  # Home lab and hardware
+  - "UCR-DXc1voovS8nhAvccRZhg"   # Jeff Geerling
+  - "UCgdTVe88YVSrOZ9qKumhULQ"   # Hardware Haven
+  - "UCOk-gHyjcWZNj3Br4oxwh0A"   # Techno Tim
+  - "UCXuqSBlHAE6Xw-yeJA0Tunw"   # Linus Tech Tips
+  - "UCdBK94H6oZT2Q7l0-b0xmMg"   # ShortCircuit
+  - "UCDiKw3GnFIwyNJBzhCoRI-Q"   # Framework
+  - "UC_0CVCfC_3iuHqmyClu59Uw"   # ETA PRIME
+  - "UC8uT9cgJorJPWu7ITLGo9Ww"   # The 8-Bit Guy
+  - "UC2OYnh5nKWUnzj5D1Xt9Kdw"   # Sayaka's Digital Attic
+  - "UCwOBG77Tm8cE24FPxHb_abw"   # Smart Home Solver
+  - "UCCDU1fsmgvWljcW2aodfJsA"   # Ars Technica
+  # Homebrewing
+  - "UCYnULfNsUNOrh69WmKBImKQ"   # Clawhammer Supply
+  - "UC89jvxWXDZ3apnfaBt8cxAg"   # The Apartment Brewer
+  - "UCAex5phuGsXlnsaXs4SAnqg"   # The Brülosophy Show
+  - "UCb3HYxTpCaVDeulH1mZGW1Q"   # David Heath Homebrew
+  - "UC5_R3sfYMc4ETML4Lc4iPDA"   # Genus Brewing
+  - "UCkrpqR5G_WYi0_fESJbWkJA"   # Brew Dudes
+  - "UCwR7R8Y6cE-CqfnaoCqAG_g"   # TheBruSho
+  - "UCqgnJOZ4ity3nQL_xe_hGYg"   # City Steading Brews
+  - "UCXnyK-TfLyZ8O6aXXFk76jg"   # The Craft Beer Channel
+
+# Never show videos from these channels, wherever they turn up. Same formats.
+blocked_channels: []
+
+# Extra discovery. Each night the job runs ONE of these as a YouTube search, a
+# different one each night, and screens what it finds more strictly than
+# videos from your channels. Each search costs 100 quota units.
+search_terms:
+  - exploit development tutorial
+  - reverse engineering ghidra
+  - ctf walkthrough binary exploitation
+  - all grain homebrew brew day
+  - software defined radio project
+  - build a local llm server
+  - linear algebra lecture
+  - probability theory lecture
+  - physics explained in depth
+  - operating systems lecture
+
+# The AI scores every video from 1 to 10 for how well it fits your interests
+# and how much substance it has. Only videos at or above this score are kept.
+# Raise it for a pickier feed, lower it for a fuller one.
+min_score: 6
+
+# Length limits, in minutes. Shorts are always left out.
+min_video_minutes: 3
+max_video_minutes: 240
+
+# How many new videos the AI looks at per run. This is the main cost control:
+# 100 videos cost about 3 cents. Anything left over waits for the next run.
+max_videos_screened_per_run: 300
+
+# The most approved videos to keep. When the pool is full, the ones published
+# longest ago are dropped to make room.
+max_pool_size: 4000
+
+# The address of the search Worker (see README, "Live search"). Leave it empty
+# and the site searches only the videos already screened.
+worker_url: ""

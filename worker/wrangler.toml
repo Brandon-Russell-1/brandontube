@@ -1,0 +1,25 @@
+name = "brandontube-search"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Web addresses allowed to use search: the live site, plus the local test addresses.
+ALLOWED_ORIGINS = "https://brandonrussell.io,http://localhost:8000,http://127.0.0.1:8000"
+# Live searches allowed per day. Each costs 100 of the 10,000 daily YouTube
+# quota units, and that quota is shared with KidTube's nightly job.
+DAILY_SEARCH_CAP = "30"
+# Where the Worker reads your interests from, so editing rules.yaml changes
+# search without a redeploy.
+SITE_DATA_URL = "https://brandonrussell.io/brandontube/data/site.json"
+
+# Three secrets are set separately so they never appear in this file or on GitHub:
+#   npx wrangler secret put YOUTUBE_API_KEY
+#   npx wrangler secret put ANTHROPIC_API_KEY
+#   npx wrangler secret put ACCESS_CODE
+# (python scripts/set_secrets.py does all three from your .env file.)
+
+# Remembers search results for a day and counts the day's searches.
+# The id comes from: npx wrangler kv namespace create CACHE
+[[kv_namespaces]]
+binding = "CACHE"
+id = "2404eb9bc19548c2a994da1829c5abae"
