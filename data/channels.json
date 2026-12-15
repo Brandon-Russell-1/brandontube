@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:14:39Z",
+  "updated": "2026-12-15T07:13:17Z",
   "channels": {
     "UC-UOS-9xBYblxMy8G6lSVFA": {
       "title": "Dev Oskii",
@@ -600,6 +600,106 @@
       "title": "Syntax",
       "icon": "https://yt3.ggpht.com/gvvHQOWCRiNehiIKqDNS59DapvDsXsZugPnNqWumcp9OYCZPdmPTQw0AGaFEOb0uUKEg7VNpkA=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2026-12-13"
+    },
+    "UC-e6QUUYKm0Y2qaxXd6p9uA": {
+      "title": "StratoBuilds",
+      "icon": "https://yt3.ggpht.com/FW14kC87kKvUSZOHBd6ZN8tzFEHTgsCRzZwiK-F6VE56lo8W5xbaBMPNO6LuRZ5IQmP4cZatCA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UC415bOPUcGSamy543abLmRA": {
+      "title": "Cleo Abram",
+      "icon": "https://yt3.ggpht.com/RdjombbmvvGQGTokXHgVRF7qijHDLcnXs7h4S6N0oOua-veEap9RO7htFE30v7xnWDM1GUlCmI4=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UC4JX40jDee_tINbkjycV4Sg": {
+      "title": "Tech With Tim",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_k15oXl74WcnpdL-uVBv6IHBgAfXEEnpUiS-IoEyV1auyY=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UC6QNjBn6KMq5-pe3OE11zZg": {
+      "title": "Slant 3D",
+      "icon": "https://yt3.ggpht.com/tTGS1gyt9rXWX96ewMfsSVbqMNKqAuqSSrvUtmYEdbEjoBrfQA5cC2YP14SAo3nZpqOYzI4RUKs=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCJNOJClLu8d10yU4uCDvp-w": {
+      "title": "Rob Willis",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_lXoYjtityXO-jLld1STvfiQDFFM-R81i903gKGna4NlQQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCKWaEZ-_VweaEx1j62do_vQ": {
+      "title": "IBM Technology",
+      "icon": "https://yt3.ggpht.com/7qCmNHAsFvD6RSINuJ1WoGZYoKmm7TDnhORKFqLb8QoeOFh2qFXal8brkzoxNrwqmJTuvOLs=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCLqQ5m7AXj_oyUvLZPsts0Q": {
+      "title": "Hands On Katie",
+      "icon": "https://yt3.ggpht.com/GEXJUK46IhCz9kIkP-Mhn6zhCELrVheEoDHyBLYLCmH020DbuYJajBhWzeQF9ac2G6eR7baaew=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCR1-GEpyOPzT2AO4D_eifdw": {
+      "title": "Jeff Heaton",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_nm0OVqVhgLStsCM1LGlAfRq_jx25wJlE1EIjs4Iur2SpKf=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCU5adS8d-YX7GbJcnH0x6uA": {
+      "title": "SuperfastMatt",
+      "icon": "https://yt3.ggpht.com/nqgbsRZPop6g87lugiS2bCe3a7WfW7cRTW3WjIQIykcXdU9ykFmfSHRHRxRhUs5KtMNWc8iG6CA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCUpmmT1Gm_raVpqSvQYyd2Q": {
+      "title": "Arduino",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_k7IPFLSojAuGfkmfKr99DkSeDp6ppUE1oBu33WL9gUWZc=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCXuqSBlHAE6Xw-yeJA0Tunw": {
+      "title": "Linus Tech Tips",
+      "icon": "https://yt3.ggpht.com/gnvYLhXy8FAlPXZ2RTrkrgj-5kyt0vdE2FUGVOiKGdEZIa-wN5A-7nwZBlWJLzUMmoh1NWAU=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCb3HYxTpCaVDeulH1mZGW1Q": {
+      "title": "David Heath Homebrew",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_nGoH4pKRkiEqrFn3ssVxr6V0_65RRmhwchhQ-8wyf50GI=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCbtEd1MuY6gd2RpdWqkzXFw": {
+      "title": "Morley Kert",
+      "icon": "https://yt3.ggpht.com/rUcPlBi8IaRx4R8THfYMi-67x-tZ50Fiqt_ybTXwVoQtKepxgsD94XfF4zkfImU0yeailBF7=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCcdv38QxPjSMqbt5ffLhJLA": {
+      "title": "Tailscale",
+      "icon": "https://yt3.ggpht.com/K3B5Hdi7j4zy2y53nlQCQb9J0qHNuSXhD2hWysrwaiDvv19tPr5RY04QuQfFOvb9rDq9cugGjZU=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCiaQzXI5528Il6r2NNkrkJA": {
+      "title": "Digital Spaceport",
+      "icon": "https://yt3.ggpht.com/JjJDFWn5nYfey7NBbjEQCkg-0tYtDFbUPLnKBUePBjWkUuF0cnF6PMtlkRK73FbJzIqLVzf_Prs=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCuU9jE4MHHEIyYMbDfUPSew": {
+      "title": "Caleb Writes Code",
+      "icon": "https://yt3.ggpht.com/eIYT_o7lSWYrG74iSlDOWBbmrsgKdyMCL5WQ1PexM9DuuE5FuWxFj6Zqt1UamO2TAlUKwh78JQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCvN3QmpWy_eFG8gIU_Ij-RQ": {
+      "title": "Zero to MVP",
+      "icon": "https://yt3.ggpht.com/msbiV5JDNyFm6jzGnbARadb0SpoMgQPdfKLhXHPnjth9Aa3dg-OLcfolWW1q8K4MLuOAOahWEQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCvaT_kVwpLAJ6waLh8cODiA": {
+      "title": "Country Boy Computers",
+      "icon": "https://yt3.ggpht.com/yfON6jRzPmrekTYpnzsUHKx1nABdcsPkBQHCbhuSvBEc8XPTNboQvBgt00WUOMvmWkayFxD2=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCwR7R8Y6cE-CqfnaoCqAG_g": {
+      "title": "TheBruSho",
+      "icon": "https://yt3.ggpht.com/LMNd_aGGoLpkcNAfWEo0paZNf6oOL7B2-x0MPbXADqamXh_Aw2bacyZgzcb6liRQLwQ6lJEnmOg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
+    },
+    "UCz21u_dPpYlJ-XyLcyxutow": {
+      "title": "Daniel Jindoo ",
+      "icon": "https://yt3.ggpht.com/E2xUA3yq6z6NrHeon6X7JMdZLjXCD7gesk5DvsxRqrZQRaFrqxnab5ElRONAqRB6VD4-RbJQtMQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-15"
     }
   }
 }

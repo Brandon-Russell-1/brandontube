@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:14:39Z",
+  "updated": "2026-12-15T07:13:17Z",
   "videos": [
     {
       "id": "jWD9lrXTmXE",
@@ -3495,6 +3495,3931 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-14T00:14:39Z"
+    },
+    {
+      "id": "DbxyX0UZ0XE",
+      "title": "CTF Walkthrough: The Cuckoo's Log",
+      "channel_id": "UC0ArlFuFYMpEewyRBzdLHiw",
+      "channel_title": "The Cyber Mentors",
+      "duration_seconds": 605,
+      "published_at": "2026-10-16T16:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/DbxyX0UZ0XE/maxresdefault.jpg",
+      "reason": "A CTF walkthrough solving a forensics challenge step by step, teaching forensic techniques; fits his hacking interests despite promotional links in the boilerplate.",
+      "score": 7,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:27Z"
+    },
+    {
+      "id": "xGpIgLJ9ZIM",
+      "title": "A Database of Malware (in Minecraft)",
+      "channel_id": "UCVeW9qkBjo3zosnqUbG7CFw",
+      "channel_title": "John Hammond",
+      "duration_seconds": 1559,
+      "published_at": "2026-11-06T14:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/xGpIgLJ9ZIM/maxresdefault.jpg",
+      "reason": "John Hammond builds a malware sample database inside Minecraft, a creative take on malware analysis; substance is unclear from the thin description but fits his interests.",
+      "score": 6,
+      "topics": [
+        "hacking",
+        "malware analysis",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:29Z"
+    },
+    {
+      "id": "-NpQm8EsyDE",
+      "title": "Stop Giving AI Agents Full Access to Your PC",
+      "channel_id": "UCP7WmQ_U4GB3K51Od9QvM0w",
+      "channel_title": "David Bombal",
+      "duration_seconds": 795,
+      "published_at": "2026-12-06T15:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/-NpQm8EsyDE/maxresdefault.jpg",
+      "reason": "Hands-on tutorial comparing Codex CLI in Docker sandboxes versus Windows, covering file access boundaries, port publishing, and building a Node.js API; sponsored segment is brief.",
+      "score": 6,
+      "topics": [
+        "coding",
+        "computer science",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:31Z"
+    },
+    {
+      "id": "IsQ-OuoxlUk",
+      "title": "How an Image Causes a Heap Buffer Overflow // libheif",
+      "channel_id": "UClcE-kVhqyiHCcjYwcpfj9w",
+      "channel_title": "LiveOverflow",
+      "duration_seconds": 780,
+      "published_at": "2026-11-06T13:51:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/IsQ-OuoxlUk/maxresdefault.jpg",
+      "reason": "Explains how a libheif image parsing bug with negative overlay offsets causes a heap buffer overflow, with visualizations; a sponsor segment does not outweigh the technical substance.",
+      "score": 8,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:34Z"
+    },
+    {
+      "id": "T0Cl6HXB1no",
+      "title": "Building the Kill Chain: From Initial Access to Kernel Research",
+      "channel_id": "UCc8gr33-DyCZ6gAmqdcyzgA",
+      "channel_title": "Off By One Security",
+      "duration_seconds": 6257,
+      "published_at": "2026-07-02T19:08:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/T0Cl6HXB1no/maxresdefault.jpg",
+      "reason": "Walks through red team lab exercises demonstrating a full kill chain and how to begin EDR kernel research, matching offensive security interests, though SANS course promotion is present.",
+      "score": 7,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:37Z"
+    },
+    {
+      "id": "cnX5zJ_qGz0",
+      "title": "Your RAM Is Fake. The Moon Broke Timezones. And Your Compiler Is Guessing.",
+      "channel_id": "UCJXa3_WNNmIpewOtCHf3B0g",
+      "channel_title": "LaurieWired",
+      "duration_seconds": 1095,
+      "published_at": "2026-02-18T18:17:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/cnX5zJ_qGz0/maxresdefault.jpg",
+      "reason": "LaurieWired discusses CXL memory, CHERI, lunar timekeeping, slopsquatting and ML compilers in a computer science predictions video with cited papers, though it leans toward speculative forecasting.",
+      "score": 7,
+      "topics": [
+        "computer science",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:39Z"
+    },
+    {
+      "id": "wfxewa1nn2A",
+      "title": "Run Different Linux Kernels Without Rebooting",
+      "channel_id": "UCELHcNI5hYHy5iz54WUsndQ",
+      "channel_title": "Hack the Clown",
+      "duration_seconds": 193,
+      "published_at": "2026-11-09T09:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/wfxewa1nn2A/maxresdefault.jpg",
+      "reason": "A short walkthrough of running a different Linux kernel without rebooting using virtme-ng, touching kernel internals and dev workflow; brief but on-topic and technical.",
+      "score": 7,
+      "topics": [
+        "computer science",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:40Z"
+    },
+    {
+      "id": "-8f3WQ0iSxo",
+      "title": "AdaptixC2 GopherTCP Listener & Agent Explained | Red Team Home Lab Guide",
+      "channel_id": "UC7hgvxOCLAFZRhDRbUSjAsw",
+      "channel_title": "Daniel Lowrie",
+      "duration_seconds": 2103,
+      "published_at": "2026-07-23T17:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/-8f3WQ0iSxo/maxresdefault.jpg",
+      "reason": "A 35-minute red team home lab walkthrough configuring a GopherTCP listener and agent in AdaptixC2, with operational tradeoffs explained; fits offensive security interests.",
+      "score": 7,
+      "topics": [
+        "hacking",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:43Z"
+    },
+    {
+      "id": "36eLVsqES1c",
+      "title": "Black Hat USA 2026 | Bye Bye AI: How We Hacked the AI Shopping Assistant of a Top 3 US Retailer",
+      "channel_id": "UCJ6q9Ie29ajGqKApbLqfBOg",
+      "channel_title": "Black Hat",
+      "duration_seconds": 1745,
+      "published_at": "2026-11-29T15:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/36eLVsqES1c/maxresdefault.jpg",
+      "reason": "Black Hat briefing on a multi-stage prompt injection attack against a retailer's AI shopping assistant, covering technical exploitation and why LLM gateway defenses fail.",
+      "score": 7,
+      "topics": [
+        "hacking",
+        "ai"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:45Z"
+    },
+    {
+      "id": "TUwXmj-u_Ys",
+      "title": "Kernel - CSE466 - Michael - 2025.11.18",
+      "channel_id": "UCBaWwFw7KmCN8YlfX4ERYKg",
+      "channel_title": "pwn.college",
+      "duration_seconds": 4688,
+      "published_at": "2025-11-20T22:52:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/TUwXmj-u_Ys/maxresdefault.jpg",
+      "reason": "A recorded university-style lecture on kernel internals from the pwn.college security course, fitting his binary exploitation and operating systems interests.",
+      "score": 7,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:46Z"
+    },
+    {
+      "id": "AlswkNRKuIo",
+      "title": "Is AI breaking HTB leaderboards? Bug bounty agents, CS vs. Cyber degrees & more | Cube Talks 0x18",
+      "channel_id": "UCi67lRCd5qpaHwSXNJisuRQ",
+      "channel_title": "Hack The Box",
+      "duration_seconds": 3472,
+      "published_at": "2026-11-24T17:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/AlswkNRKuIo/maxresdefault.jpg",
+      "reason": "Hack The Box panel Q&A covering CPTS exam prep, AI penetration testing, bug bounties, and CS versus cyber degrees; more community talk than deep technical content.",
+      "score": 6,
+      "topics": [
+        "hacking",
+        "computer science",
+        "ai"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:49Z"
+    },
+    {
+      "id": "FIu14vCvGfs",
+      "title": "This Arduino Q car follows my face: Built from scratch!",
+      "channel_id": "UCA5yXa0rDsGaJFOuj6pxw1w",
+      "channel_title": "Back to Engineering",
+      "duration_seconds": 604,
+      "published_at": "2026-08-13T14:23:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/FIu14vCvGfs/maxresdefault.jpg",
+      "reason": "Build of an Arduino Q robot car running Python face detection with 3D-printed chassis and debugging; hands-on maker content, though sponsor mentions are present.",
+      "score": 7,
+      "topics": [
+        "engineering",
+        "makers",
+        "ai",
+        "computer vision"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:53Z"
+    },
+    {
+      "id": "JL816WmNVxk",
+      "title": "How Zelda Saves Your Game",
+      "channel_id": "UCXR5PCyUI2pG_a3ydnCIS-g",
+      "channel_title": "NesHacker",
+      "duration_seconds": 603,
+      "published_at": "2024-03-07T22:41:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/JL816WmNVxk/maxresdefault.jpg",
+      "reason": "Explores how the original Zelda implemented battery-backed save memory on NES and Famicom Disk System, covering the underlying hardware history; sponsored segment is minor.}",
+      "score": 6,
+      "topics": [
+        "computer science",
+        "engineering",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:54Z"
+    },
+    {
+      "id": "Z1Son-3cscE",
+      "title": "Intro to RF Signal Processing - OOK Demoduation via libuhd",
+      "channel_id": "UC3VDCeZYZH7mCihtMVHqppw",
+      "channel_title": "Matt Brown",
+      "duration_seconds": 2074,
+      "published_at": "2026-06-19T11:00:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/Z1Son-3cscE/maxresdefault.jpg",
+      "reason": "A hands-on intro to RF signal processing, demodulating OOK signals with libuhd and C++ on a USRP, matching his SDR and hacking interests.",
+      "score": 8,
+      "topics": [
+        "hacking",
+        "physics",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:56Z"
+    },
+    {
+      "id": "Xfc-_BD2HQA",
+      "title": "Dimmers - You thought they were simple",
+      "channel_id": "UC9o6nWNu38SRdBYPlPcdTpA",
+      "channel_title": "HackMakeMod",
+      "duration_seconds": 1028,
+      "published_at": "2023-12-14T15:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/Xfc-_BD2HQA/maxresdefault.jpg",
+      "reason": "Hands-on tests of TRIAC and PWM dimmers with incandescent, dimmable and non-dimmable LEDs, explaining phase-cut dimming and LED driver behaviour; technical, though partly a product-test style with an Amazon link.",
+      "score": 6,
+      "topics": [
+        "engineering",
+        "makers",
+        "physics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:06:57Z"
+    },
+    {
+      "id": "KSZz4DPIj50",
+      "title": "GTA VI | The CS50 Show with David J. Malan | Season 1, Episode 3",
+      "channel_id": "UCcabW7890RKJzL968QWEykA",
+      "channel_title": "CS50",
+      "duration_seconds": 1792,
+      "published_at": "2026-11-18T17:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/KSZz4DPIj50/maxresdefault.jpg",
+      "reason": "CS50 Show episode covering the exponential time hypothesis, a musl OpenSSH authentication bug, and Nvidia, explained by a Harvard CS professor; GTA opener is minor.",
+      "score": 7,
+      "topics": [
+        "computer science",
+        "coding",
+        "ai"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:03Z"
+    },
+    {
+      "id": "5tigibIvyFo",
+      "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+      "channel_title": "freeCodeCamp.org",
+      "duration_seconds": 2584,
+      "published_at": "2026-12-03T13:42:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg",
+      "reason": "A 43-minute freeCodeCamp course on AI agent architecture and building a Python and n8n agent with web search tools; sponsored, but substantive.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:05Z"
+    },
+    {
+      "id": "1rQEGKjcVEM",
+      "title": "Bank Encryption is Not Broken! - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_title": "Computerphile",
+      "duration_seconds": 671,
+      "published_at": "2026-12-01T16:37:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/1rQEGKjcVEM/maxresdefault.jpg",
+      "reason": "Computerphile explains why a claimed break of lattice cryptography is academically limited, covering lattice-based encryption and quantum algorithms with technical substance.",
+      "score": 7,
+      "topics": [
+        "computer science",
+        "math",
+        "ai"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:08Z"
+    },
+    {
+      "id": "8gnvx11j288",
+      "title": "Who Actually Calls the main Function?",
+      "channel_id": "UCGKEMK3s-ZPbjVOIuAV8clQ",
+      "channel_title": "Core Dumped",
+      "duration_seconds": 587,
+      "published_at": "2026-10-30T13:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/8gnvx11j288/maxresdefault.jpg",
+      "reason": "Explains how program arguments reach the main function at a low level, a solid systems programming topic, though the description is heavy with course and sponsor plugs.",
+      "score": 6,
+      "topics": [
+        "computer science",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:10Z"
+    },
+    {
+      "id": "QTTCqGtT6I4",
+      "title": "CANBUS – Networking so simple, even YOU can understand it!",
+      "channel_id": "UCNzszbnvQeFzObW0ghk0Ckw",
+      "channel_title": "Dave's Garage",
+      "duration_seconds": 1387,
+      "published_at": "2026-07-20T19:57:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/QTTCqGtT6I4/sddefault.jpg",
+      "reason": "A 23-minute explainer of CAN bus networking, covering message handling and electrical signaling over the wires, from a channel he chose himself.",
+      "score": 7,
+      "topics": [
+        "engineering",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:11Z"
+    },
+    {
+      "id": "U8lGbSaCCYI",
+      "title": "How to Run LLMs Locally (Great For Learning and Privacy)",
+      "channel_id": "UCZgt6AzoyjslHTC9dz0UoTw",
+      "channel_title": "ByteByteGo",
+      "duration_seconds": 387,
+      "published_at": "2026-06-10T15:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/U8lGbSaCCYI/maxresdefault.jpg",
+      "reason": "A short ByteByteGo explainer on running LLMs locally, covering setup and privacy tradeoffs; fits his ai and homelab interests, though likely light on depth.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "computer science",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:16Z"
+    },
+    {
+      "id": "QJaQG9ruQtw",
+      "title": "recursive_timed_mutex In C++",
+      "channel_id": "UCs6sf4iRhhE875T1QjG3wPQ",
+      "channel_title": "CppNuts",
+      "duration_seconds": 383,
+      "published_at": "2026-03-01T14:30:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/QJaQG9ruQtw/maxresdefault.jpg",
+      "reason": "A focused six-minute C++ explainer on recursive_timed_mutex, comparing mutex types and showing timed and recursive locking examples for concurrency.",
+      "score": 7,
+      "topics": [
+        "coding",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:19Z"
+    },
+    {
+      "id": "kKuv2FRiqdE",
+      "title": "The Language Almost Nobody Uses",
+      "channel_id": "UCrMjUYBsnWIbkXfaaLgDQKA",
+      "channel_title": "CodeSource",
+      "duration_seconds": 831,
+      "published_at": "2026-11-23T14:19:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/kKuv2FRiqdE/maxresdefault.jpg",
+      "reason": "A history of the Julia programming language and its performance tradeoffs versus Python and Mojo, with a sponsor segment; substantive but more storytelling than deep technical detail.",
+      "score": 6,
+      "topics": [
+        "coding",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:20Z"
+    },
+    {
+      "id": "KyhrqbfEgfA",
+      "title": "4 Months of Game Programming With My Own Engine",
+      "channel_id": "UCUzQJ3JBuQ9w-po4TXRJHiA",
+      "channel_title": "jdh",
+      "duration_seconds": 1290,
+      "published_at": "2023-10-15T14:03:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/KyhrqbfEgfA/maxresdefault.jpg",
+      "reason": "A developer recounts four months building his own C++ and OpenGL game engine, covering rendering and engine design, a fit for coding and game development.",
+      "score": 7,
+      "topics": [
+        "coding",
+        "gamedev",
+        "graphics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:22Z"
+    },
+    {
+      "id": "2GOSVOSifPY",
+      "title": "CODING PRACTICE - Follow along with a lead developer on some programming problems",
+      "channel_id": "UC-UOS-9xBYblxMy8G6lSVFA",
+      "channel_title": "Dev Oskii",
+      "duration_seconds": 741,
+      "published_at": "2019-11-03T02:06:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/2GOSVOSifPY/maxresdefault.jpg",
+      "reason": "A lead developer works through programming problems on video, a practice-along format that fits his coding interest, though details are thin.",
+      "score": 6,
+      "topics": [
+        "coding",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:27Z"
+    },
+    {
+      "id": "D2ilE7h-mX0",
+      "title": "How to Put Your Pi to SLEEP - Only draws 450mW",
+      "channel_id": "UCRjSO-juFtngAeJGJRMdIZw",
+      "channel_title": "Gary Explains",
+      "duration_seconds": 296,
+      "published_at": "2026-12-14T12:55:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/D2ilE7h-mX0/maxresdefault.jpg",
+      "reason": "A short hands-on tutorial on enabling suspend-to-RAM on a Raspberry Pi 5, covering bootloader update and power draw; practical and on-topic, though brief.",
+      "score": 6,
+      "topics": [
+        "homelab",
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:28Z"
+    },
+    {
+      "id": "ZFHnbozz7b4",
+      "title": "Programming in Assembly without an Operating System",
+      "channel_id": "UCBciYThS5hOiuQ4aOxw4hHg",
+      "channel_title": "Inkbox",
+      "duration_seconds": 1587,
+      "published_at": "2025-10-03T12:34:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZFHnbozz7b4/maxresdefault.jpg",
+      "reason": "Builds a Zaxxon-style game in x86_64 assembly as a bare-metal UEFI application, covering low-level programming without an OS; sponsor links are boilerplate.</reasoning_effort>",
+      "score": 7,
+      "topics": [
+        "computer science",
+        "coding",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:31Z"
+    },
+    {
+      "id": "1gByWBmTIX0",
+      "title": "What is asago? Turn AI safety policies into action",
+      "channel_id": "UCp6NUFV9mSEK6RxUiEVymVg",
+      "channel_title": "Red Hat",
+      "duration_seconds": 382,
+      "published_at": "2026-12-14T15:15:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/1gByWBmTIX0/maxresdefault.jpg",
+      "reason": "Demo of an open source framework that maps AI policies to risk taxonomies and generates garak red-teaming probes against AI agents, with technical substance and live walkthrough.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:32Z"
+    },
+    {
+      "id": "_kpG-y6DGWY",
+      "title": "vLLM explained simply..",
+      "channel_id": "UCuU9jE4MHHEIyYMbDfUPSew",
+      "channel_title": "Caleb Writes Code",
+      "duration_seconds": 853,
+      "published_at": "2026-12-15T01:28:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/_kpG-y6DGWY/maxresdefault.jpg",
+      "reason": "Explains vLLM inference engine internals like scheduling, kernels, and parallelism for running LLMs on GPUs; technical, though with a sponsor segment and a light, overview-level treatment.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "computer science",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:36Z"
+    },
+    {
+      "id": "l8pRSuU81PU",
+      "title": "Let's reproduce GPT-2 (124M)",
+      "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
+      "channel_title": "Andrej Karpathy",
+      "duration_seconds": 14486,
+      "published_at": "2024-06-09T23:31:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/l8pRSuU81PU/maxresdefault.jpg",
+      "reason": "Karpathy builds GPT-2 from scratch in PyTorch, covering the network, training optimization, and hyperparameters; a deep technical lecture on building LLMs.",
+      "score": 9,
+      "topics": [
+        "ai",
+        "coding",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:38Z"
+    },
+    {
+      "id": "XKOpA7iaJvg",
+      "title": "MIT 6.S191: The Three Laws of AI",
+      "channel_id": "UCtslD4DGH6PKyG_1gFAX7sg",
+      "channel_title": "Alexander Amini",
+      "duration_seconds": 3109,
+      "published_at": "2026-05-11T14:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/XKOpA7iaJvg/maxresdefault.jpg",
+      "reason": "MIT 6.S191 deep learning lecture on the foundations of AI systems, a solid university-level talk that fits his interest in how neural networks work.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "computer science",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:39Z"
+    },
+    {
+      "id": "eYBbw5SXvUM",
+      "title": "This AI segments ANYTHING ... even VIDEO!",
+      "channel_id": "UC5_6ZD6s8klmMu9TXEB_1IA",
+      "channel_title": "CodeEmporium",
+      "duration_seconds": 619,
+      "published_at": "2026-09-21T14:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/eYBbw5SXvUM/maxresdefault.jpg",
+      "reason": "Walkthrough of SAM 3 image and video segmentation and the earlier models behind it, tied to the papers; technical but a short overview with a course-plug description.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:41Z"
+    },
+    {
+      "id": "pcAHBLaR3jY",
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_title": "Two Minute Papers",
+      "duration_seconds": 364,
+      "published_at": "2026-12-14T08:23:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/pcAHBLaR3jY/maxresdefault.jpg",
+      "reason": "Short Two Minute Papers overview of DeepMind's AlphaFold kinome paper on predicting protein kinase signalling, with a link to the technical paper; some hype in the title.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "physics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:43Z"
+    },
+    {
+      "id": "2hcsmtkSzIw",
+      "title": "Can humans make AI any better?",
+      "channel_id": "UConVfxXodg78Tzh5nNu85Ew",
+      "channel_title": "Welch Labs",
+      "duration_seconds": 1419,
+      "published_at": "2026-01-31T19:39:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/2hcsmtkSzIw/maxresdefault.jpg",
+      "reason": "Welch Labs explains Sutton's Bitter Lesson and how AlphaGo and RL surpassed human play, with references to foundational ML papers; substantive ai content from a chosen channel.",
+      "score": 8,
+      "topics": [
+        "ai",
+        "computer science",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:44Z"
+    },
+    {
+      "id": "qaP4pymNrEc",
+      "title": "RTX 5090 vs M5 Ultra: Which AI Powerhouse Wins?",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_title": "Hugging Face",
+      "duration_seconds": 200,
+      "published_at": "2026-10-14T19:58:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/qaP4pymNrEc/maxresdefault.jpg",
+      "reason": "Compares RTX 5090 and M5 Ultra for running local LLMs, with benchmarks and bandwidth math; short but on-topic and technical.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "hacking",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:45Z"
+    },
+    {
+      "id": "uND6iY2qp_c",
+      "title": "AlphaGenome 2: Teaching AI to read the entire human genome",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_title": "Google DeepMind",
+      "duration_seconds": 2387,
+      "published_at": "2026-11-11T18:00:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/uND6iY2qp_c/maxresdefault.jpg",
+      "reason": "A 40-minute DeepMind interview on AlphaGenome, a neural network that reads non-coding DNA; technical AI-for-biology content with substance, though more genomics than deep hacking.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "math",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:49Z"
+    },
+    {
+      "id": "jff02Et8VvA",
+      "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "channel_title": "AI Engineer",
+      "duration_seconds": 1939,
+      "published_at": "2026-12-14T20:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/jff02Et8VvA/maxresdefault.jpg",
+      "reason": "A conference talk on coordinating many coding agents in shared software pipelines, covering branch conflicts, CI testing and review; technical but more about team process than deep AI internals.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "coding",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:51Z"
+    },
+    {
+      "id": "-Mip_TAht3M",
+      "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "channel_title": "IBM Technology",
+      "duration_seconds": 548,
+      "published_at": "2026-12-14T12:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/-Mip_TAht3M/maxresdefault.jpg",
+      "reason": "Compares two agentic coding frameworks, BMAD and GSD, on planning, specs, subagents and context engineering; technical but fairly high-level, with IBM branding.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "coding",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:52Z"
+    },
+    {
+      "id": "211AhMi_Yds",
+      "title": "EfficientML.ai Lecture 18 - Diffusion Model (Part II) (MIT 6.5940 Fall 2026)",
+      "channel_id": "UCcA-9WYwGaUrWiZaEDo84ng",
+      "channel_title": "MIT HAN Lab",
+      "duration_seconds": 3963,
+      "published_at": "2026-11-13T20:42:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/211AhMi_Yds/maxresdefault.jpg",
+      "reason": "MIT lecture on diffusion models, part II of a course on efficient machine learning, covering how generative neural networks work and can be made efficient.",
+      "score": 8,
+      "topics": [
+        "ai",
+        "math",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:53Z"
+    },
+    {
+      "id": "wVIHYlO6y_k",
+      "title": "How to Evaluate AI Agents the Right Way (Error Analysis Explained)",
+      "channel_id": "UCaixkLsW_TWWe_0yZNmvPaw",
+      "channel_title": "The Neural Maze",
+      "duration_seconds": 746,
+      "published_at": "2026-11-11T16:45:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/wVIHYlO6y_k/maxresdefault.jpg",
+      "reason": "Walkthrough of evaluating LLM agents via error analysis, code checks, and binary judges, applied to a concrete system with linked code; solid technical content.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "coding",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:55Z"
+    },
+    {
+      "id": "mxWJ9k2XKbk",
+      "title": "Self Play for Safety - Online Multi-Agent Adversarial Training for Provably Robust LLMs",
+      "channel_id": "UC86PeCToS5yrXOftBh4ye7A",
+      "channel_title": "Natasha Jaques",
+      "duration_seconds": 928,
+      "published_at": "2025-06-12T17:08:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/mxWJ9k2XKbk/maxresdefault.jpg",
+      "reason": "A researcher explains an online self-play adversarial training method for making LLMs safer, with theory and empirical results, fitting his ai interest.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:57Z"
+    },
+    {
+      "id": "_2dOE4RiuWg",
+      "title": "Nvidia Says NO SWITCH NEEDED… I Tested It",
+      "channel_id": "UCajiMK_CY9icRhLepS8_3ug",
+      "channel_title": "Alex Ziskind",
+      "duration_seconds": 930,
+      "published_at": "2026-12-02T19:05:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/_2dOE4RiuWg/maxresdefault.jpg",
+      "reason": "Tests wiring four DGX Spark machines in a ring as a switchless cluster and running AI models, a hands-on local-AI hardware experiment, though it leans on gear links and a sponsor code.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "homelab",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:07:58Z"
+    },
+    {
+      "id": "opyJVz_T1GY",
+      "title": "Nvidia GPU UNLOCK for Local AI - 3090's Prefill 62% FASTER!",
+      "channel_id": "UCiaQzXI5528Il6r2NNkrkJA",
+      "channel_title": "Digital Spaceport",
+      "duration_seconds": 344,
+      "published_at": "2026-10-26T01:45:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/opyJVz_T1GY/maxresdefault.jpg",
+      "reason": "Benchmarks an Nvidia GPU unlock on a multi-3090 rig for local LLM prompt prefill speed at various context depths, a concrete technical test relevant to running models locally.</reason>",
+      "score": 7,
+      "topics": [
+        "ai",
+        "hardware",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:00Z"
+    },
+    {
+      "id": "kx6314HoVPI",
+      "title": "How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang",
+      "channel_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+      "channel_title": "Stanford Online",
+      "duration_seconds": 4951,
+      "published_at": "2026-12-03T17:55:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/kx6314HoVPI/maxresdefault.jpg",
+      "reason": "A Stanford graduate lecture on how coding agents like SWE-agent and Claude Code work, covering agent-computer interfaces and SWE-bench evaluation.",
+      "score": 8,
+      "topics": [
+        "ai",
+        "coding",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:05Z"
+    },
+    {
+      "id": "L1ZXvrjcYTs",
+      "title": "Lecture 11 on Topics 8 and 9: Mechanical Properties; Glass Strengthening",
+      "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+      "channel_title": "MIT OpenCourseWare",
+      "duration_seconds": 4566,
+      "published_at": "2026-11-13T15:13:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/L1ZXvrjcYTs/maxresdefault.jpg",
+      "reason": "An MIT lecture on glass strengthening via heat treatment and ion exchange, covering mechanical properties of amorphous materials in technical depth.",
+      "score": 7,
+      "topics": [
+        "engineering",
+        "physics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:07Z"
+    },
+    {
+      "id": "LKrwhjOI8Nc",
+      "title": "There's never been a better time to go into math",
+      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+      "channel_title": "3Blue1Brown",
+      "duration_seconds": 2444,
+      "published_at": "2026-10-16T16:15:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/LKrwhjOI8Nc/maxresdefault.jpg",
+      "reason": "3Blue1Brown essay on the future of mathematics and AI's effect on proof and research, with some math-as-discipline discussion; thoughtful rather than hype, though more opinion than lesson.",
+      "score": 7,
+      "topics": [
+        "math",
+        "ai"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:08Z"
+    },
+    {
+      "id": "v4un2la8eaE",
+      "title": "Does mathematics have anything to do with biology? - Philip Maini",
+      "channel_id": "UCLnGGRG__uGSPLBLzyhg8dQ",
+      "channel_title": "Oxford Mathematics",
+      "duration_seconds": 2882,
+      "published_at": "2026-12-02T17:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/v4un2la8eaE/maxresdefault.jpg",
+      "reason": "A public lecture on mathematical biology covering Turing pattern formation and Hodgkin-Huxley neuronal modelling, a solid fit for his math interest, though biology is a neighbouring subject.",
+      "score": 7,
+      "topics": [
+        "math",
+        "physics",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:10Z"
+    },
+    {
+      "id": "VI5fUKPK2No",
+      "title": "The Harvard Department of Mathematics at Its Best",
+      "channel_id": "UCZgHOeJBfMKOZ5PMlZysy8Q",
+      "channel_title": "Harvard Mathematics Department",
+      "duration_seconds": 1206,
+      "published_at": "2026-05-07T17:26:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/VI5fUKPK2No/maxresdefault.jpg",
+      "reason": "A 20-minute documentary on Harvard's pure mathematics department and its research culture; on-topic for math, though more about the institution than teaching the maths itself.",
+      "score": 6,
+      "topics": [
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:11Z"
+    },
+    {
+      "id": "vp_g5609KjE",
+      "title": "Why Was Hilbert So Pressed About the Riemann Hypothesis?",
+      "channel_id": "UC52kszkc08-acFOuogFl5jw",
+      "channel_title": "Tibees",
+      "duration_seconds": 975,
+      "published_at": "2026-11-22T09:20:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/vp_g5609KjE/maxresdefault.jpg",
+      "reason": "A history-of-mathematics discussion of Hilbert and the Riemann Hypothesis, touching on recent claimed proofs and a Lean formalization, fitting his math interest.",
+      "score": 6,
+      "topics": [
+        "math",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:13Z"
+    },
+    {
+      "id": "VrVjs3Z3nZY",
+      "title": "Rectilinear Motion - Finding the Velocity and Total Distance Given the Particle Position Function",
+      "channel_id": "UCEWpbFLzoYGPfuWUMFPSaoA",
+      "channel_title": "The Organic Chemistry Tutor",
+      "duration_seconds": 629,
+      "published_at": "2026-02-13T11:00:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/VrVjs3Z3nZY/maxresdefault.jpg",
+      "reason": "Worked calculus tutorial on finding velocity and total distance from a particle's position function; solid math fundamentals, though promotional links dominate the description.",
+      "score": 6,
+      "topics": [
+        "math",
+        "calculus"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:15Z"
+    },
+    {
+      "id": "U_qp0isxQYU",
+      "title": "More Chain Rule (NancyPi)",
+      "channel_id": "UCRGXV1QlxZ8aucmE45tRx8w",
+      "channel_title": "NancyPi",
+      "duration_seconds": 716,
+      "published_at": "2019-10-23T21:37:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/U_qp0isxQYU/maxresdefault.jpg",
+      "reason": "A clear calculus lesson on applying the chain rule to exponential, log, and root functions, plus combining it with the product rule; solid math instruction.",
+      "score": 7,
+      "topics": [
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:17Z"
+    },
+    {
+      "id": "ihZXl33t8So",
+      "title": "Microsoft's Topological Quantum Computer Explained",
+      "channel_id": "UCxqAWLTk1CmBvZFPzeZMd9A",
+      "channel_title": "Domain of Science",
+      "duration_seconds": 1399,
+      "published_at": "2024-05-13T11:29:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/ihZXl33t8So/maxresdefault.jpg",
+      "reason": "Explains topological quantum computing, Majorana quasiparticles and Microsoft's lab hardware in depth; includes a short sponsor segment but the substance is technical.",
+      "score": 7,
+      "topics": [
+        "physics",
+        "computer science",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:18Z"
+    },
+    {
+      "id": "YheXEb628I4",
+      "title": "Probability/combinatorics | How to count the number of five-card poker hands?",
+      "channel_id": "UCD9YPXuAA3L-Ogo-NGBRYVA",
+      "channel_title": "The probability channel [Professor Lanchier]",
+      "duration_seconds": 331,
+      "published_at": "2026-11-12T01:16:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/YheXEb628I4/maxresdefault.jpg",
+      "reason": "A short lecture on counting five-card poker hands with combinations, part of a probability course; solid math fit from a channel he chose.",
+      "score": 7,
+      "topics": [
+        "math",
+        "probability",
+        "combinatorics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:19Z"
+    },
+    {
+      "id": "uXuQF_PPg5U",
+      "title": "Randomness is a lie. Let me explain",
+      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channel_title": "Veritasium",
+      "duration_seconds": 2328,
+      "published_at": "2026-11-18T20:29:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/uXuQF_PPg5U/maxresdefault.jpg",
+      "reason": "Deep dive into random number generators, Monte Carlo methods, Mersenne Twister cracking, and quantum randomness, covering probability and PRNG weaknesses in depth.",
+      "score": 8,
+      "topics": [
+        "math",
+        "physics",
+        "computer science",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:21Z"
+    },
+    {
+      "id": "qdycfWfAtsM",
+      "title": "Spacetime rotations, understanding Lorentz transformations",
+      "channel_id": "UCWvq4kcdNI1r1jZKFw9TiUA",
+      "channel_title": "ScienceClic English",
+      "duration_seconds": 937,
+      "published_at": "2023-07-26T12:48:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/qdycfWfAtsM/maxresdefault.jpg",
+      "reason": "Explains Lorentz transformations, hyperbolic rotations in spacetime and why the speed of light is invariant, a solid physics and math explainer.",
+      "score": 7,
+      "topics": [
+        "physics",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:22Z"
+    },
+    {
+      "id": "Amdtg1_Bl9Q",
+      "title": "Why Is Mercury Liquid? The Answer Involves the Speed of Light",
+      "channel_id": "UCpMcsdZf2KkAnfmxiq2MfMQ",
+      "channel_title": "Arvin Ash",
+      "duration_seconds": 1219,
+      "published_at": "2026-12-14T14:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/Amdtg1_Bl9Q/maxresdefault.jpg",
+      "reason": "Explains why mercury is liquid through relativistic effects on electrons and metallic bonding, a solid in-depth physics explainer from a chosen channel.",
+      "score": 7,
+      "topics": [
+        "physics",
+        "engineering",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:23Z"
+    },
+    {
+      "id": "OLeQAxWhn6E",
+      "title": "This Is the Problem That Broke Physics | What the Physics?!",
+      "channel_id": "UCjHz5SVHeMT0AViCYZvsGDA",
+      "channel_title": "NOVA PBS Official",
+      "duration_seconds": 373,
+      "published_at": "2026-11-24T15:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/OLeQAxWhn6E/maxresdefault.jpg",
+      "reason": "Short NOVA explainer on chaos theory and the butterfly effect, a physics idea involving sensitivity to tiny changes; solid but brief and popular-level.",
+      "score": 6,
+      "topics": [
+        "physics",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:26Z"
+    },
+    {
+      "id": "JTEzqFn5vtY",
+      "title": "Best Practices for Application Level Research | Pedro Rivero Vincent Pascuzzi | QDC 26",
+      "channel_id": "UClBNq7mCMf5xm8baE_VMl3A",
+      "channel_title": "Qiskit",
+      "duration_seconds": 3161,
+      "published_at": "2026-12-09T17:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/JTEzqFn5vtY/maxresdefault.jpg",
+      "reason": "A conference talk on reproducibility, uncertainty quantification, and validation of quantum computing results, with case studies in high energy physics; solid but niche for his interests.",
+      "score": 6,
+      "topics": [
+        "physics",
+        "computer science",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:29Z"
+    },
+    {
+      "id": "e0wHOpsjg5E",
+      "title": "Simulating Hot DOGs in Space: What do they look like?",
+      "channel_id": "UClGTZDyz3CSl92TgDqIr0nw",
+      "channel_title": "caltech",
+      "duration_seconds": 205,
+      "published_at": "2026-10-02T23:32:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/e0wHOpsjg5E/maxresdefault.jpg",
+      "reason": "Caltech short on simulating what hot DOGs (dust-obscured galaxies) look like in space, a science and simulation topic; thin details but on-topic.",
+      "score": 6,
+      "topics": [
+        "physics",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:30Z"
+    },
+    {
+      "id": "pyhB7B3JWts",
+      "title": "Hakeem Oluseyi: Quantum physics breaks every human intuition | Full Interview",
+      "channel_id": "UCvQECJukTDE2i6aCoMnS-Vg",
+      "channel_title": "Big Think",
+      "duration_seconds": 4170,
+      "published_at": "2026-05-22T13:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/pyhB7B3JWts/maxresdefault.jpg",
+      "reason": "A long interview with astrophysicist Hakeem Oluseyi on quantum fields, entanglement, and multiverse evidence; conceptual physics, though less rigorous than equations-based lectures.",
+      "score": 6,
+      "topics": [
+        "physics",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:33Z"
+    },
+    {
+      "id": "xod_mCN-K38",
+      "title": "What Is Worth Saving Before the ISS Deorbits?",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "channel_title": "Real Engineering",
+      "duration_seconds": 1259,
+      "published_at": "2026-11-07T16:32:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/xod_mCN-K38/maxresdefault.jpg",
+      "reason": "Real Engineering explains the engineering and planning behind saving hardware and experiments from the ISS before its deorbit, a solid systems-engineering topic.",
+      "score": 6,
+      "topics": [
+        "engineering",
+        "physics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:34Z"
+    },
+    {
+      "id": "bycVtx07f0w",
+      "title": "The Surprising Science of Plastics",
+      "channel_id": "UCXAS_Ekkq0iFJ9dSUIkcAkw",
+      "channel_title": "The Efficient Engineer",
+      "duration_seconds": 1557,
+      "published_at": "2025-04-08T12:01:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/bycVtx07f0w/maxresdefault.jpg",
+      "reason": "Explains polymer molecular structure and properties of plastics like glass transition and vulcanisation in depth, fitting his engineering and physics interests.",
+      "score": 7,
+      "topics": [
+        "engineering",
+        "physics",
+        "materials science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:35Z"
+    },
+    {
+      "id": "N_6k_jd5pnA",
+      "title": "How Does Tap to Pay Work? The Hidden Circuit in Your Credit Card",
+      "channel_id": "UCdp4_l1vPmpN-gDbUwhaRUQ",
+      "channel_title": "Branch Education",
+      "duration_seconds": 1818,
+      "published_at": "2026-09-21T12:30:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/N_6k_jd5pnA/maxresdefault.jpg",
+      "reason": "Deep explainer on NFC/RFID physics, inductive coupling, load modulation and the cryptography behind contactless payments, from a channel he chose himself.",
+      "score": 8,
+      "topics": [
+        "physics",
+        "engineering",
+        "computer science",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:36Z"
+    },
+    {
+      "id": "f-y1bSPFoXc",
+      "title": "Train Reinforcement Learning Agents with an LLM-Based Training Advisor in MATLAB",
+      "channel_id": "UCgdHSFcXvkN6O3NXvif0-pA",
+      "channel_title": "MATLAB",
+      "duration_seconds": 381,
+      "published_at": "2026-12-14T14:14:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/f-y1bSPFoXc/maxresdefault.jpg",
+      "reason": "Demonstrates training a reinforcement learning agent on a pendulum in MATLAB with an LLM-based advisor; a vendor video, but on-topic technical workflow content.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "engineering",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:38Z"
+    },
+    {
+      "id": "mhmD-QA6kf0",
+      "title": "Correctly Measure Battery Level - MAX17048 (ESP32 + Arduino series)",
+      "channel_id": "UCnxrdFPXJMeHru_b4Q_vTPQ",
+      "channel_title": "Simply Explained",
+      "duration_seconds": 262,
+      "published_at": "2021-05-20T08:57:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/mhmD-QA6kf0/maxresdefault.jpg",
+      "reason": "Short ESP32 Arduino tutorial explaining why fuel gauges beat voltage for measuring battery percentage, with the MAX17048 hardware; on-topic, though brief and sponsored by a vendor-provided sensor.",
+      "score": 6,
+      "topics": [
+        "engineering",
+        "makers",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:39Z"
+    },
+    {
+      "id": "x8AQK4rXTuA",
+      "title": "0 to 345mph in 3.7 Seconds",
+      "channel_id": "UCtbLA0YM6EpwUQhFUyPQU9Q",
+      "channel_title": "Driver61",
+      "duration_seconds": 1244,
+      "published_at": "2026-08-02T10:53:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/x8AQK4rXTuA/maxresdefault.jpg",
+      "reason": "Explains the physics and engineering of a Top Fuel dragster's extreme acceleration, including tyre deformation and power output, from a channel he chose; sponsor segments are present but the video is substantive.",
+      "score": 6,
+      "topics": [
+        "engineering",
+        "physics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:41Z"
+    },
+    {
+      "id": "VIRuWQ1QgFA",
+      "title": "Computer Architecture Lecture 12: Assembly Language (Operations)",
+      "channel_id": "UC9lbQ5Kkad4yI338WcdQ1SQ",
+      "channel_title": "Geoffrey Messier",
+      "duration_seconds": 1276,
+      "published_at": "2022-02-01T00:10:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/VIRuWQ1QgFA/maxresdefault.jpg",
+      "reason": "A university-style computer architecture lecture on assembly language operations, covering how machine instructions work underneath, from a channel he chose.",
+      "score": 7,
+      "topics": [
+        "computer science",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:43Z"
+    },
+    {
+      "id": "DVbUJr9Zig4",
+      "title": "Turning 3D Prints into Chocolate Moulds",
+      "channel_id": "UCLqQ5m7AXj_oyUvLZPsts0Q",
+      "channel_title": "Hands On Katie",
+      "duration_seconds": 984,
+      "published_at": "2026-09-14T17:50:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/DVbUJr9Zig4/maxresdefault.jpg",
+      "reason": "Covers turning 3D-printed masters into food-safe chocolate moulds via vacuum forming, plus tempering experiments; a practical maker project, though sponsored by xTool and partly chatty.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "makers",
+        "3d printing",
+        "chocolate tempering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:45Z"
+    },
+    {
+      "id": "GQwTPH67YqY",
+      "title": "I reinvented the C64 tape drive from the 80s... but tiny and USB",
+      "channel_id": "UCp_5PO66faM4dBFbFFBdPSQ",
+      "channel_title": "bitluni",
+      "duration_seconds": 695,
+      "published_at": "2025-08-31T18:36:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/GQwTPH67YqY/maxresdefault.jpg",
+      "reason": "A detailed DIY build reverse-engineering Commodore's tape encoding onto analog tape with a RISC-V microcontroller and open-source code; ad segment is brief boilerplate.",
+      "score": 8,
+      "topics": [
+        "makers",
+        "engineering",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:49Z"
+    },
+    {
+      "id": "m3S1YTjxtWE",
+      "title": "I 3D Printed Grillz",
+      "channel_id": "UC_4YBM08hcpJqLl3vvgTqXg",
+      "channel_title": "Emily The Engineer",
+      "duration_seconds": 1205,
+      "published_at": "2026-04-26T15:01:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/m3S1YTjxtWE/maxresdefault.jpg",
+      "reason": "A maker video on 3D printing custom grillz with resin, covering the printing process; it is a casual build but on-topic for makers.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "3d printing"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:51Z"
+    },
+    {
+      "id": "MbTFubw-354",
+      "title": "Add HAIR to ANY 3D print using this new free tool!",
+      "channel_id": "UCxQbYGpbdrh-b2ND-AfIybg",
+      "channel_title": "Maker's Muse",
+      "duration_seconds": 994,
+      "published_at": "2026-10-22T20:29:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/MbTFubw-354/maxresdefault.jpg",
+      "reason": "Walkthrough of a new mesh editing tool for adding 3D-printed hair, with a combat robot build example; practical maker content, though somewhat tool-focused.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:55Z"
+    },
+    {
+      "id": "Rl6MM3_KJVs",
+      "title": "Makera Z1 review - Capable but currently rushed",
+      "channel_id": "UCbgBDBrwsikmtoLqtpc59Bw",
+      "channel_title": "Teaching Tech",
+      "duration_seconds": 1148,
+      "published_at": "2025-12-05T16:00:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/Rl6MM3_KJVs/maxresdefault.jpg",
+      "reason": "A hands-on review of a desktop CNC machine covering hardware comparison, cutting performance, and software, though it is a sponsored review with a product-focused angle.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:56Z"
+    },
+    {
+      "id": "fDJA08e1GYI",
+      "title": "The Secret Machines Digging Under Your City",
+      "channel_id": "UCiMwMz3RMbW5mbx0iDcRQ2g",
+      "channel_title": "Autodesk Fusion",
+      "duration_seconds": 1744,
+      "published_at": "2026-11-17T22:06:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/fDJA08e1GYI/maxresdefault.jpg",
+      "reason": "Autodesk video on utility tunneling machines that crack rock with heat, covering the engineering physics, cutterhead design, and machine failures in depth.",
+      "score": 7,
+      "topics": [
+        "engineering",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:08:59Z"
+    },
+    {
+      "id": "WYVkXdJSwXI",
+      "title": "Fusion Surface Mastery Part 21 | Multiple Tools For The Same Geometry",
+      "channel_id": "UCg70DWh6Cu7NuRaILAUC1mw",
+      "channel_title": "Learn Everything About Design",
+      "duration_seconds": 1529,
+      "published_at": "2026-12-14T21:21:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/WYVkXdJSwXI/maxresdefault.jpg",
+      "reason": "A 25-minute Fusion 360 surfacing tutorial comparing revolve, loft, patch and ruled surface methods for the same geometry, relevant to CAD and design work.",
+      "score": 7,
+      "topics": [
+        "makers",
+        "engineering",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:00Z"
+    },
+    {
+      "id": "uAKtjaLwyq0",
+      "title": "I failed to build a motorized tape measure... and that's ok",
+      "channel_id": "UCVMu_hv7V77PGt0tGF46nNw",
+      "channel_title": "Marcin Plaza",
+      "duration_seconds": 565,
+      "published_at": "2024-08-12T11:00:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/uAKtjaLwyq0/maxresdefault.jpg",
+      "reason": "A maker's build log of a motorized tape measure with a brushless motor and Arduino, covering design failure and machined aluminum parts; sponsor links are minor boilerplate.</parse>",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering",
+        "electronics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:03Z"
+    },
+    {
+      "id": "IOtf85sHRlg",
+      "title": "Memory is crazy expensive so I made my own…",
+      "channel_id": "UCTROtIF7bDJc5klVGRzsMQw",
+      "channel_title": "polymatt",
+      "duration_seconds": 1412,
+      "published_at": "2026-06-29T07:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/IOtf85sHRlg/maxresdefault.jpg",
+      "reason": "Maker builds a working 64-bit magnetic core memory module from scratch, covering fabrication, adaptation, and history of core memory; on-topic, with a sponsor segment as minor noise.",
+      "score": 7,
+      "topics": [
+        "makers",
+        "engineering",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:05Z"
+    },
+    {
+      "id": "h_UzcB138mk",
+      "title": "Turning Microplastics into a $5,000 Table",
+      "channel_id": "UCbtEd1MuY6gd2RpdWqkzXFw",
+      "channel_title": "Morley Kert",
+      "duration_seconds": 2098,
+      "published_at": "2026-08-07T15:01:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/h_UzcB138mk/maxresdefault.jpg",
+      "reason": "A maker project turning recycled plastic waste into a table with a shredder and CNC, covering fabrication workflow; sponsored segments are present but the build is the main content.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:06Z"
+    },
+    {
+      "id": "tiGw9PQbvrg",
+      "title": "Arduino is easy, actually",
+      "channel_id": "UCdhDOlwIuY0yR-KxlblnsxQ",
+      "channel_title": "Robonyx",
+      "duration_seconds": 564,
+      "published_at": "2024-06-06T06:36:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/tiGw9PQbvrg/maxresdefault.jpg",
+      "reason": "A 9-minute beginner walkthrough of Arduino covering circuits, the IDE, and basic programming; on-topic for makers, though introductory and light on depth.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "electronics",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:08Z"
+    },
+    {
+      "id": "Y2efVbKFZMg",
+      "title": "We made POPPY PLAYTIME Animatronics in Real Life!",
+      "channel_id": "UCsxpEPfEgqyXC6jaFKQSKVQ",
+      "channel_title": "Wicked Makers",
+      "duration_seconds": 13264,
+      "published_at": "2026-10-10T15:44:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/Y2efVbKFZMg/maxresdefault.jpg",
+      "reason": "A three-hour compilation of DIY animatronic and prop builds from Poppy Playtime characters; hands-on making fits makers, though it is more entertainment than deep technical instruction.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:09Z"
+    },
+    {
+      "id": "d2FmeQkUqtc",
+      "title": "Sam Altman doesn't like my new server",
+      "channel_id": "UCR-DXc1voovS8nhAvccRZhg",
+      "channel_title": "Jeff Geerling",
+      "duration_seconds": 1025,
+      "published_at": "2026-12-04T15:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/d2FmeQkUqtc/maxresdefault.jpg",
+      "reason": "Jeff Geerling builds a dual-GPU local AI server in a rackmount chassis, covering hardware choices and setup; solid homelab and local-LLM content despite a sponsored-parts list.",
+      "score": 7,
+      "topics": [
+        "homelab",
+        "ai",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:13Z"
+    },
+    {
+      "id": "3mqssh4sdYw",
+      "title": "I Bought Two BROKEN Server Motherboards...",
+      "channel_id": "UCgdTVe88YVSrOZ9qKumhULQ",
+      "channel_title": "Hardware Haven",
+      "duration_seconds": 1893,
+      "published_at": "2026-10-10T16:16:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/3mqssh4sdYw/maxresdefault.jpg",
+      "reason": "Repair of two broken server motherboards with diagnosis, soldering, and a BIOS flash; hands-on hardware content, though it includes a sponsor segment.</reasoning_effort>",
+      "score": 6,
+      "topics": [
+        "hardware repair",
+        "computer hardware",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:15Z"
+    },
+    {
+      "id": "KVNAp7MAApc",
+      "title": "I Didn't Know Linux Could Cache NFS Files Locally",
+      "channel_id": "UCOk-gHyjcWZNj3Br4oxwh0A",
+      "channel_title": "Techno Tim",
+      "duration_seconds": 551,
+      "published_at": "2026-10-16T17:07:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/KVNAp7MAApc/maxresdefault.jpg",
+      "reason": "A hands-on tutorial on setting up Linux FS-Cache and cachefilesd for NFS, with benchmarks showing cold versus warm read speeds from a local SSD.",
+      "score": 7,
+      "topics": [
+        "homelab",
+        "computer science",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:16Z"
+    },
+    {
+      "id": "ERxntvNp4Kc",
+      "title": "I Cancelled Every Cloud Subscription",
+      "channel_id": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+      "channel_title": "Linus Tech Tips",
+      "duration_seconds": 1301,
+      "published_at": "2026-12-14T18:49:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/ERxntvNp4Kc/maxresdefault.jpg",
+      "reason": "Linus moves his data off cloud subscriptions onto a self-hosted HexOS server, covering VMs, Jellyfin, Home Assistant, and DNS troubleshooting; sponsor spots are boilerplate.</parameter>",
+      "score": 6,
+      "topics": [
+        "homelab",
+        "hacking",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:17Z"
+    },
+    {
+      "id": "ZBJnX8_Fx_g",
+      "title": "Switching from Mac to Linux on the Framework Laptop 13 Pro",
+      "channel_id": "UCDiKw3GnFIwyNJBzhCoRI-Q",
+      "channel_title": "Framework",
+      "duration_seconds": 1757,
+      "published_at": "2026-08-11T16:00:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZBJnX8_Fx_g/maxresdefault.jpg",
+      "reason": "Practical walkthrough of moving a developer from macOS to Linux, covering distros, desktop environments, keyboard remapping, package managers and backups; partly a hardware pitch.",
+      "score": 6,
+      "topics": [
+        "computer science",
+        "engineering",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:20Z"
+    },
+    {
+      "id": "htv2Au0Y2IA",
+      "title": "Fixing an 80s \"Wi-Fi\" Computer?!",
+      "channel_id": "UC2OYnh5nKWUnzj5D1Xt9Kdw",
+      "channel_title": "Sayaka's Digital Attic",
+      "duration_seconds": 954,
+      "published_at": "2026-08-28T17:30:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/htv2Au0Y2IA/maxresdefault.jpg",
+      "reason": "A detailed restoration of a 1980s Casio MSX computer covering board repair, damaged traces, and Z80 socket replacement; solid hardware substance, though sponsored by PCBWay.",
+      "score": 7,
+      "topics": [
+        "hardware repair",
+        "computer restoration",
+        "electronics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:25Z"
+    },
+    {
+      "id": "ktXMEPIaXxc",
+      "title": "I added hops to a FINISHED BEER (cold hopping with a hop dropper)",
+      "channel_id": "UCYnULfNsUNOrh69WmKBImKQ",
+      "channel_title": "Clawhammer Supply",
+      "duration_seconds": 754,
+      "published_at": "2026-12-14T20:28:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/ktXMEPIaXxc/maxresdefault.jpg",
+      "reason": "Practical homebrew video on cold hopping a kegged IPA with a hop dropper, covering purging, hop selection and dry-hop tradeoffs; some product links but substantive.</reasoning_effort>",
+      "score": 7,
+      "topics": [
+        "brewing",
+        "fermentation science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:30Z"
+    },
+    {
+      "id": "PmdwI0CKgjw",
+      "title": "Brewing CZECH DARK LAGER the EASY WAY (Dry Yeast and No Decoction)",
+      "channel_id": "UC89jvxWXDZ3apnfaBt8cxAg",
+      "channel_title": "TheApartmentBrewer",
+      "duration_seconds": 2469,
+      "published_at": "2026-11-23T14:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/PmdwI0CKgjw/maxresdefault.jpg",
+      "reason": "A homebrewer tests a simplified Czech dark lager method without decoction, using dry yeast and single-temperature fermentation, comparing results to the traditional process.",
+      "score": 7,
+      "topics": [
+        "brewing",
+        "lager fermentation",
+        "equipment"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:31Z"
+    },
+    {
+      "id": "dc0jrnOxyk8",
+      "title": "How To Make HARD GINGER BEER (…it’s easy!)",
+      "channel_id": "UCAex5phuGsXlnsaXs4SAnqg",
+      "channel_title": "The Brülosophy Show",
+      "duration_seconds": 639,
+      "published_at": "2026-04-02T11:45:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/dc0jrnOxyk8/maxresdefault.jpg",
+      "reason": "A homebrew experiment making hard ginger beer in five days, testing a method, fitting his brewing interest despite a KegLand sponsor segment.",
+      "score": 7,
+      "topics": [
+        "brewing",
+        "fermentation"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:32Z"
+    },
+    {
+      "id": "ylUuhkxTpyc",
+      "title": "Delicious Dark Ale Full Recipe And Methods For HomeBrewers",
+      "channel_id": "UCb3HYxTpCaVDeulH1mZGW1Q",
+      "channel_title": "David Heath Homebrew",
+      "duration_seconds": 774,
+      "published_at": "2026-11-18T18:01:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/ylUuhkxTpyc/maxresdefault.jpg",
+      "reason": "An all-grain homebrew recipe walkthrough for a dark ale with full grain bill, mash profile, hop schedule and fermentation details.",
+      "score": 7,
+      "topics": [
+        "brewing",
+        "all-grain"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:33Z"
+    },
+    {
+      "id": "nEubgiSC3-E",
+      "title": "How I Made a Tasty Belgian Blonde Ale | Genus Brewing 2BBL Brew Day",
+      "channel_id": "UC5_R3sfYMc4ETML4Lc4iPDA",
+      "channel_title": "Genus Brewing",
+      "duration_seconds": 838,
+      "published_at": "2023-01-30T20:34:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/nEubgiSC3-E/maxresdefault.jpg",
+      "reason": "A 2BBL all-grain brew day making a Belgian Blonde Ale with a recipe link, covering brewing process and yeast reuse on a channel he chose.",
+      "score": 7,
+      "topics": [
+        "brewing",
+        "fermentation"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:35Z"
+    },
+    {
+      "id": "JzGvJqParfE",
+      "title": "What Do Sonnet Hops Taste Like? - SMASH Beer Experiment",
+      "channel_id": "UCkrpqR5G_WYi0_fESJbWkJA",
+      "channel_title": "Brew Dudes",
+      "duration_seconds": 453,
+      "published_at": "2026-12-02T22:05:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/JzGvJqParfE/maxresdefault.jpg",
+      "reason": "A one-gallon SMaSH experiment isolating Sonnet hop flavor, with hop schedule, bitterness and aroma discussion; solid homebrewing content from a channel he chose.</parameter>",
+      "score": 7,
+      "topics": [
+        "brewing",
+        "hop varieties",
+        "single malt and single hop experiment"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:37Z"
+    },
+    {
+      "id": "U2TdrB9UFbI",
+      "title": "Can I Still Homebrew After Becoming a Dad?",
+      "channel_id": "UCwR7R8Y6cE-CqfnaoCqAG_g",
+      "channel_title": "TheBruSho",
+      "duration_seconds": 459,
+      "published_at": "2026-10-14T18:09:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/U2TdrB9UFbI/maxresdefault.jpg",
+      "reason": "A homebrewer splits a blonde ale into two fruited batches for a personal event; it is light on technique but covers a real brew day.",
+      "score": 6,
+      "topics": [
+        "brewing"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:38Z"
+    },
+    {
+      "id": "HqXLO2pMZGg",
+      "title": "We Made ALCOHOL from Backyard Persimmons!",
+      "channel_id": "UCqgnJOZ4ity3nQL_xe_hGYg",
+      "channel_title": "City Steading Brews",
+      "duration_seconds": 2420,
+      "published_at": "2026-12-06T14:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/HqXLO2pMZGg/maxresdefault.jpg",
+      "reason": "Home fruit fermentation experiment from scratch: juice extraction, gravity readings, sugar calculations, and tannin balance, with the channel's own brewing stats shown.}",
+      "score": 7,
+      "topics": [
+        "brewing",
+        "fermentation science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:39Z"
+    },
+    {
+      "id": "n9-5G4bS0X4",
+      "title": "How the Grumman F-14 Tomcat Works",
+      "channel_id": "UCnZeeKO8qVdtkrA4-uKhtTw",
+      "channel_title": "Animagraffs",
+      "duration_seconds": 2760,
+      "published_at": "2026-08-21T21:49:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/n9-5G4bS0X4/maxresdefault.jpg",
+      "reason": "A 46-minute engineering explainer with detailed 3D renders covering how the F-14 Tomcat's engines, inlets, wing sweep and control systems work.",
+      "score": 7,
+      "topics": [
+        "engineering",
+        "aerospace systems",
+        "3d modeling"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:44Z"
+    },
+    {
+      "id": "rr_Qb6JT12s",
+      "title": "I Built Tony Stark's Dumb Robot (Meet Dum-E)",
+      "channel_id": "UCb0r6qlLu-6bCY6skJ5jNpQ",
+      "channel_title": "Concept Bytes",
+      "duration_seconds": 838,
+      "published_at": "2026-05-29T22:02:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/rr_Qb6JT12s/maxresdefault.jpg",
+      "reason": "A maker builds a Dum-E robot from Iron Man, covering swerve drive, CAD and a fire extinguisher, though it is sponsored and light on detail.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering",
+        "robotics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:46Z"
+    },
+    {
+      "id": "vB7-NI2xszs",
+      "title": "DEF CON CTF Walkthrough: Packet Analysis",
+      "channel_id": "UC0ArlFuFYMpEewyRBzdLHiw",
+      "channel_title": "The Cyber Mentors",
+      "duration_seconds": 641,
+      "published_at": "2026-10-02T16:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/vB7-NI2xszs/maxresdefault.jpg",
+      "reason": "A DEF CON CTF walkthrough analysing a packet capture challenge step by step, covering network forensics and evidence checking; fits his CTF and hacking interests.",
+      "score": 7,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:49Z"
+    },
+    {
+      "id": "zY0CAOjufAU",
+      "title": "My Minecraft Mod needs Quarantine",
+      "channel_id": "UCVeW9qkBjo3zosnqUbG7CFw",
+      "channel_title": "John Hammond",
+      "duration_seconds": 2070,
+      "published_at": "2026-11-05T14:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/zY0CAOjufAU/maxresdefault.jpg",
+      "reason": "John Hammond's video on building a Minecraft mod and dealing with quarantine touches on malware-scanning and security tooling, though the subject is a personal dev story rather than deep technical content.",
+      "score": 6,
+      "topics": [
+        "hacking",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:51Z"
+    },
+    {
+      "id": "jHnQycWHW-s",
+      "title": "you need to self-host Github RIGHT NOW!!",
+      "channel_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+      "channel_title": "NetworkChuck",
+      "duration_seconds": 1541,
+      "published_at": "2026-11-26T22:21:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/jHnQycWHW-s/maxresdefault.jpg",
+      "reason": "A hands-on walkthrough of self-hosting a Gitea git server with Docker, HTTPS, MCP-connected AI agents, local models, and VPS hardening. Some promotional hosting links, but substantive.",
+      "score": 7,
+      "topics": [
+        "homelab",
+        "coding",
+        "ai",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:54Z"
+    },
+    {
+      "id": "VhNiMWtOutw",
+      "title": "The $2,000 php2shell Challenge Was Unexploitable",
+      "channel_id": "UClcE-kVhqyiHCcjYwcpfj9w",
+      "channel_title": "LiveOverflow",
+      "duration_seconds": 874,
+      "published_at": "2026-10-26T18:49:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/VhNiMWtOutw/maxresdefault.jpg",
+      "reason": "LiveOverflow breaks down the php2shell Bitcoin challenge, covering server setup, exploit reliability, and last-byte synchronization; substantive binary-exploitation and PHP security content despite a short hextree ad segment.",
+      "score": 8,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:55Z"
+    },
+    {
+      "id": "tSUYkRB6qwg",
+      "title": "AI Agents as Confused Deputies ...with Niki Aimable Niyikiza",
+      "channel_id": "UCc8gr33-DyCZ6gAmqdcyzgA",
+      "channel_title": "Off By One Security",
+      "duration_seconds": 4488,
+      "published_at": "2026-07-02T19:08:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/tSUYkRB6qwg/maxresdefault.jpg",
+      "reason": "Covers prompt injection and confused deputy risks in AI agents, plus capability-based authorization as a security boundary, with a demo of attacks on multi-agent workflows.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:09:58Z"
+    },
+    {
+      "id": "wgJojeXcuc4",
+      "title": "the most unhinged (recent!) computer science discoveries",
+      "channel_id": "UCJXa3_WNNmIpewOtCHf3B0g",
+      "channel_title": "LaurieWired",
+      "duration_seconds": 1034,
+      "published_at": "2026-01-14T19:07:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/wgJojeXcuc4/maxresdefault.jpg",
+      "reason": "Tour of five recent CS research papers covering hash tables, scheduling, shortest paths and CXL memory, explained with cited sources; a substantive pick from a trusted channel.",
+      "score": 8,
+      "topics": [
+        "computer science",
+        "math",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:01Z"
+    },
+    {
+      "id": "FuwNyuthvtY",
+      "title": "You Don't Need a Kernel Exploit to Escape Docker",
+      "channel_id": "UCELHcNI5hYHy5iz54WUsndQ",
+      "channel_title": "Hack the Clown",
+      "duration_seconds": 218,
+      "published_at": "2026-11-05T09:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/FuwNyuthvtY/maxresdefault.jpg",
+      "reason": "Short walkthrough of escaping Docker containers via a mounted socket and privileged flags, a container security topic close to his offensive security interests.",
+      "score": 6,
+      "topics": [
+        "hacking",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:02Z"
+    },
+    {
+      "id": "aKm3ZjNlH2E",
+      "title": "Red Team Home Lab - Initial Access Demo",
+      "channel_id": "UC7hgvxOCLAFZRhDRbUSjAsw",
+      "channel_title": "Daniel Lowrie",
+      "duration_seconds": 3064,
+      "published_at": "2026-07-16T17:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/aKm3ZjNlH2E/maxresdefault.jpg",
+      "reason": "A 51-minute walkthrough of a segmented red team lab covering SSH tunnelling, Proxychains, Metasploit initial access and Adaptix C2, squarely within offensive security interests.",
+      "score": 8,
+      "topics": [
+        "hacking",
+        "homelab",
+        "penetration testing",
+        "red team"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:05Z"
+    },
+    {
+      "id": "DgUdPQr4AfQ",
+      "title": "Black Hat USA 2026 | Detection Engineering Beyond the Inbox",
+      "channel_id": "UCJ6q9Ie29ajGqKApbLqfBOg",
+      "channel_title": "Black Hat",
+      "duration_seconds": 1783,
+      "published_at": "2026-11-25T20:17:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/DgUdPQr4AfQ/maxresdefault.jpg",
+      "reason": "Black Hat talk on email security detection engineering with SIEM telemetry and Sigma rules for phishing; technical defensive content, though partly a vendor-style pitch of results.</reasoning_effort>",
+      "score": 7,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:06Z"
+    },
+    {
+      "id": "UnA1FOWz_YQ",
+      "title": "Linux Namespaces - CSE466 - Robert - 2025.11.13",
+      "channel_id": "UCBaWwFw7KmCN8YlfX4ERYKg",
+      "channel_title": "pwn.college",
+      "duration_seconds": 4066,
+      "published_at": "2025-11-14T07:16:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/UnA1FOWz_YQ/maxresdefault.jpg",
+      "reason": "Recorded pwn.college lecture on Linux namespaces, covering low-level OS isolation mechanisms relevant to security and how computers work underneath.",
+      "score": 7,
+      "topics": [
+        "computer science",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:07Z"
+    },
+    {
+      "id": "RpP_Ib2B6uw",
+      "title": "What Skills Does a Junior Red Teamer Need? | TryHackMe",
+      "channel_id": "UCRnWD3BsY5Co2MMETB7lHQw",
+      "channel_title": "TryHackMe",
+      "duration_seconds": 794,
+      "published_at": "2026-11-18T12:19:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/RpP_Ib2B6uw/maxresdefault.jpg",
+      "reason": "Covers skills for junior penetration testers, including web app testing, Active Directory, privilege escalation and report writing; career-oriented but on-topic for offensive security.",
+      "score": 6,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:09Z"
+    },
+    {
+      "id": "c2jnHR9hMU8",
+      "title": "How to Get Into Cybersecurity in the AI Era | Learn with HTB",
+      "channel_id": "UCi67lRCd5qpaHwSXNJisuRQ",
+      "channel_title": "Hack The Box",
+      "duration_seconds": 735,
+      "published_at": "2026-11-23T17:45:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/c2jnHR9hMU8/maxresdefault.jpg",
+      "reason": "A Hack The Box beginner roadmap covering offensive and defensive security fundamentals and hands-on labs; mostly guidance rather than deep technical content, but on-topic.",
+      "score": 6,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:10Z"
+    },
+    {
+      "id": "F2AXJgsrs90",
+      "title": "Game Boy Graphics & How To Code Them",
+      "channel_id": "UCXR5PCyUI2pG_a3ydnCIS-g",
+      "channel_title": "NesHacker",
+      "duration_seconds": 542,
+      "published_at": "2023-12-19T21:00:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/F2AXJgsrs90/maxresdefault.jpg",
+      "reason": "Explains Game Boy graphics hardware and walks through the assembly code behind them, a solid low-level programming topic in the coding and computer science area.",
+      "score": 7,
+      "topics": [
+        "coding",
+        "computer science",
+        "assembly"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:16Z"
+    },
+    {
+      "id": "kWugBwZ8lP0",
+      "title": "Giving my Raspberry Pi LTE Connectivity - 4G LTE IoT Test Lab",
+      "channel_id": "UC3VDCeZYZH7mCihtMVHqppw",
+      "channel_title": "Matt Brown",
+      "duration_seconds": 1028,
+      "published_at": "2026-04-28T11:01:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/kWugBwZ8lP0/maxresdefault.jpg",
+      "reason": "Setting up a Raspberry Pi with an LTE modem and srsRAN for IoT security testing; hands-on technical content on cellular connectivity and pentesting labs.",
+      "score": 7,
+      "topics": [
+        "hacking",
+        "homelab",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:17Z"
+    },
+    {
+      "id": "MjHrRC4QpL4",
+      "title": "Arduino DIY Matrix Light Game: Build & Code with Keypad Library",
+      "channel_id": "UC9o6nWNu38SRdBYPlPcdTpA",
+      "channel_title": "HackMakeMod",
+      "duration_seconds": 743,
+      "published_at": "2023-11-18T20:47:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/MjHrRC4QpL4/maxresdefault.jpg",
+      "reason": "A beginner-level build of an Arduino Nano LED matrix game with keypad library and 3D printed enclosure; solid maker content, though tutorial-level and promotional in tone.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:19Z"
+    },
+    {
+      "id": "gI_i07hcXBg",
+      "title": "Don't Start a Career in Pentesting Until You Watch This",
+      "channel_id": "UCW1EWrDxPXRx_PnwPmz1YXg",
+      "channel_title": "Kyser Clark - Cybersecurity",
+      "duration_seconds": 2397,
+      "published_at": "2026-11-25T15:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/gI_i07hcXBg/maxresdefault.jpg",
+      "reason": "A former pentester's candid talk on the realities of penetration testing careers, covering competition, report writing, burnout and pay; career-focused rather than technical.",
+      "score": 6,
+      "topics": [
+        "hacking",
+        "career"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:23Z"
+    },
+    {
+      "id": "rCx4SCd4N-s",
+      "title": "Microsoft Azure AI Fundamentals (AI-901) Certification Course",
+      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+      "channel_title": "freeCodeCamp.org",
+      "duration_seconds": 16994,
+      "published_at": "2026-11-24T15:35:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/rCx4SCd4N-s/maxresdefault.jpg",
+      "reason": "A 4.7-hour certification course covering AI and ML fundamentals, neural networks, transformers, tokenization and responsible AI; solid technical content, though aimed at an entry-level exam.</reasoning_effort>",
+      "score": 6,
+      "topics": [
+        "ai",
+        "computer science",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:26Z"
+    },
+    {
+      "id": "4nFA4zntF7I",
+      "title": "Java4Shell Exploit - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_title": "Computerphile",
+      "duration_seconds": 1502,
+      "published_at": "2026-11-24T19:07:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/4nFA4zntF7I/maxresdefault.jpg",
+      "reason": "Computerphile explainer on the Java4Shell vulnerability and how the exploit works, from a channel he chose; fits hacking and computer science interests.</br>",
+      "score": 7,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:28Z"
+    },
+    {
+      "id": "I3i5cD5fdXI",
+      "title": "What Happens If You Execute a Random File?",
+      "channel_id": "UCGKEMK3s-ZPbjVOIuAV8clQ",
+      "channel_title": "Core Dumped",
+      "duration_seconds": 1120,
+      "published_at": "2026-09-18T13:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/I3i5cD5fdXI/maxresdefault.jpg",
+      "reason": "Explains how file extensions and magic bytes determine what happens when a random file is executed, a low-level systems topic; sponsor links are boilerplate.",
+      "score": 7,
+      "topics": [
+        "computer science",
+        "coding",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:29Z"
+    },
+    {
+      "id": "OG91c7xsNMc",
+      "title": "The Challenge:  Can we build Notepad in 3K in assembly language?",
+      "channel_id": "UCNzszbnvQeFzObW0ghk0Ckw",
+      "channel_title": "Dave's Garage",
+      "duration_seconds": 1215,
+      "published_at": "2026-06-29T18:40:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/OG91c7xsNMc/maxresdefault.jpg",
+      "reason": "Dave Plummer writes a tiny Notepad clone in assembly under 3KB, covering low-level programming and executable size optimization; fits his assembly and binary interests.",
+      "score": 7,
+      "topics": [
+        "computer science",
+        "hacking",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:31Z"
+    },
+    {
+      "id": "nYNys8OVRGA",
+      "title": "The 3D CAD Revolution is here",
+      "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
+      "channel_title": "Syntax",
+      "duration_seconds": 732,
+      "published_at": "2026-12-04T13:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/nYNys8OVRGA/maxresdefault.jpg",
+      "reason": "Walkthrough of designing and 3D printing parts in browser CAD using coding agents, with a planetary gear build; some hype and a sponsor line, but practical maker substance.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "coding",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:32Z"
+    },
+    {
+      "id": "avjX3QrYkls",
+      "title": "Transformers Step-by-Step Explained (Attention Is All You Need)",
+      "channel_id": "UCZgt6AzoyjslHTC9dz0UoTw",
+      "channel_title": "ByteByteGo",
+      "duration_seconds": 604,
+      "published_at": "2025-12-11T16:30:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/avjX3QrYkls/maxresdefault.jpg",
+      "reason": "Explains the transformer architecture and attention mechanism behind modern LLMs in about ten minutes; sponsor and promo links are only boilerplate.}",
+      "score": 6,
+      "topics": [
+        "ai",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:35Z"
+    },
+    {
+      "id": "BqGxph99ZLI",
+      "title": "Thread Safe Singleton Class In C++ #cppprogramming #multithreading #interviewpreparation",
+      "channel_id": "UCs6sf4iRhhE875T1QjG3wPQ",
+      "channel_title": "CppNuts",
+      "duration_seconds": 534,
+      "published_at": "2025-12-22T15:01:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/BqGxph99ZLI/maxresdefault.jpg",
+      "reason": "Explains thread-safe singleton design in C++, why double-checked locking breaks under the memory model, and std::call_once and magic statics as fixes.",
+      "score": 7,
+      "topics": [
+        "coding",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:37Z"
+    },
+    {
+      "id": "jlRdSdHD3Wg",
+      "title": "Programming portals for my DOOM-style FPS",
+      "channel_id": "UCUzQJ3JBuQ9w-po4TXRJHiA",
+      "channel_title": "jdh",
+      "duration_seconds": 1035,
+      "published_at": "2023-05-25T16:12:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/jlRdSdHD3Wg/maxresdefault.jpg",
+      "reason": "A programmer walks through building portals in his own DOOM-style C software renderer, covering rendering internals and the code behind them; solid technical content from a chosen channel.",
+      "score": 7,
+      "topics": [
+        "coding",
+        "engineering",
+        "game development",
+        "graphics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:39Z"
+    },
+    {
+      "id": "aRdiiWpA0AA",
+      "title": "Lighting in Godot for Beginners",
+      "channel_id": "UCYbK_tjZ2OrIZFBvU6CCMiA",
+      "channel_title": "Brackeys",
+      "duration_seconds": 2369,
+      "published_at": "2025-06-08T20:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/aRdiiWpA0AA/maxresdefault.jpg",
+      "reason": "A beginner Godot tutorial on lighting 3D indoor and outdoor scenes, including day-to-night and global illumination settings; on-topic for game dev, though not a core interest.",
+      "score": 6,
+      "topics": [
+        "game development",
+        "godot",
+        "rendering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:44Z"
+    },
+    {
+      "id": "XWZOOP5r1u4",
+      "title": "Can Inkling 2 Mini Take the Local AI Crown from Qwen 3.8?",
+      "channel_id": "UCRjSO-juFtngAeJGJRMdIZw",
+      "channel_title": "Gary Explains",
+      "duration_seconds": 258,
+      "published_at": "2026-11-24T11:53:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/XWZOOP5r1u4/maxresdefault.jpg",
+      "reason": "Short comparison of a new open-weight looped transformer model against Qwen for local agentic coding; thin on depth but technically relevant from a trusted channel.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:48Z"
+    },
+    {
+      "id": "TovR3tpAQXU",
+      "title": "Hacking Super Mario So It’s All One Long Level",
+      "channel_id": "UCBciYThS5hOiuQ4aOxw4hHg",
+      "channel_title": "Inkbox",
+      "duration_seconds": 2121,
+      "published_at": "2025-09-04T09:02:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/TovR3tpAQXU/maxresdefault.jpg",
+      "reason": "Explains how a Super Mario NES ROM hack was built from a disassembly, covering level-data limits and reverse engineering problems; technical substance despite entertainment framing.",
+      "score": 7,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:50Z"
+    },
+    {
+      "id": "kN_iMEAi1dw",
+      "title": "Build a live translation broadcast app with the Gemini Live API and LiveKit",
+      "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+      "channel_title": "Google for Developers",
+      "duration_seconds": 757,
+      "published_at": "2026-08-17T23:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/kN_iMEAi1dw/maxresdefault.jpg",
+      "reason": "A 12-minute walkthrough building a real-time translation app with the Gemini Live API, WebSockets and Cloud Run, though somewhat promotional in tone.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "coding",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:52Z"
+    },
+    {
+      "id": "rPGJhrunbxo",
+      "title": "Every Size Local AI In 24 Minutes",
+      "channel_id": "UC2UXDak6o7rBm23k3Vv5dww",
+      "channel_title": "Tina Huang",
+      "duration_seconds": 1463,
+      "published_at": "2026-09-28T14:10:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/rPGJhrunbxo/maxresdefault.jpg",
+      "reason": "Runs many sizes of local AI models across hardware from Raspberry Pi to GPUs, with a hardware lesson; relevant to local LLMs, though sponsored links make it lighter.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "homelab",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:54Z"
+    },
+    {
+      "id": "kCc8FmEb1nY",
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
+      "channel_title": "Andrej Karpathy",
+      "duration_seconds": 6980,
+      "published_at": "2023-01-17T16:33:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/kCc8FmEb1nY/maxresdefault.jpg",
+      "reason": "A full lecture building a GPT transformer from scratch in PyTorch, explaining attention and language modeling in depth, which matches his goal of understanding and building LLMs.",
+      "score": 9,
+      "topics": [
+        "ai",
+        "coding",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:56Z"
+    },
+    {
+      "id": "ev7cLSd-ySE",
+      "title": "MIT 6.S191: Language Models and New Frontiers",
+      "channel_id": "UCtslD4DGH6PKyG_1gFAX7sg",
+      "channel_title": "Alexander Amini",
+      "duration_seconds": 3377,
+      "published_at": "2026-05-04T14:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/ev7cLSd-ySE/maxresdefault.jpg",
+      "reason": "MIT 6.S191 lecture on language models and neural network frontiers, a university-level deep learning course on how these systems actually work.",
+      "score": 8,
+      "topics": [
+        "ai",
+        "computer science",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:57Z"
+    },
+    {
+      "id": "lgD9lNB9Ums",
+      "title": "The Simplex Algorithm, Mathematical Details!!!",
+      "channel_id": "UCtYLUTtgS3k1Fg4y5tAhLbw",
+      "channel_title": "StatQuest with Josh Starmer",
+      "duration_seconds": 1598,
+      "published_at": "2026-07-13T04:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/lgD9lNB9Ums/maxresdefault.jpg",
+      "reason": "A detailed step-by-step walkthrough of the simplex algorithm for linear programming, with worked matrix examples; a sponsor note is present but the content is substantive.",
+      "score": 8,
+      "topics": [
+        "math",
+        "computer science",
+        "algorithms"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:10:58Z"
+    },
+    {
+      "id": "nMjvvac6hkU",
+      "title": "CNNs became Transformers...",
+      "channel_id": "UC5_6ZD6s8klmMu9TXEB_1IA",
+      "channel_title": "CodeEmporium",
+      "duration_seconds": 659,
+      "published_at": "2026-09-14T14:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/nMjvvac6hkU/maxresdefault.jpg",
+      "reason": "Explains how convolutional networks relate to Transformer architectures, covering ResNet, ViT and Swin ideas in an 11-minute neural network explainer.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "computer science",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:00Z"
+    },
+    {
+      "id": "rQktQuQajV0",
+      "title": "Claude’s New Discovery Is Not What You Think",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_title": "Two Minute Papers",
+      "duration_seconds": 554,
+      "published_at": "2026-12-03T09:52:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/rQktQuQajV0/maxresdefault.jpg",
+      "reason": "Two Minute Papers explains a formal math paper on lattice-based quantum algorithms linked to an AI lab's repository, touching cryptography and math; the title is hype-styled but the paper link gives substance.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "math",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:01Z"
+    },
+    {
+      "id": "z64a7USuGX0",
+      "title": "What the Books Get Wrong about AI [Double Descent]",
+      "channel_id": "UConVfxXodg78Tzh5nNu85Ew",
+      "channel_title": "Welch Labs",
+      "duration_seconds": 2046,
+      "published_at": "2025-10-19T17:43:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/z64a7USuGX0/maxresdefault.jpg",
+      "reason": "A detailed explanation of double descent, overfitting, and the bias-variance tradeoff in machine learning, with experiments and code links.",
+      "score": 8,
+      "topics": [
+        "ai",
+        "math",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:03Z"
+    },
+    {
+      "id": "EuN8WCWQf7g",
+      "title": "How to Build Your Own AI Agent (Like PewDiePie)",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_title": "Hugging Face",
+      "duration_seconds": 1449,
+      "published_at": "2026-10-13T03:37:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/EuN8WCWQf7g/maxresdefault.jpg",
+      "reason": "Hugging Face explains AI agent harnesses, tool calling, and running and fine-tuning small local models with llama.cpp, a solid technical fit for ai interests.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "coding",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:04Z"
+    },
+    {
+      "id": "MpsO8Ds8uyo",
+      "title": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_title": "OpenAI",
+      "duration_seconds": 717,
+      "published_at": "2026-11-23T20:02:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/MpsO8Ds8uyo/maxresdefault.jpg",
+      "reason": "Interview on using AI to find and validate Linux kernel vulnerabilities and build a research pipeline, covering vulnerability research and upstream patching; technical and on-topic.",
+      "score": 7,
+      "topics": [
+        "hacking",
+        "ai",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:07Z"
+    },
+    {
+      "id": "HIUzrxQxTtw",
+      "title": "From deepfakes to DNA: the science of watermarking AI",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_title": "Google DeepMind",
+      "duration_seconds": 2290,
+      "published_at": "2026-10-01T16:37:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/HIUzrxQxTtw/maxresdefault.jpg",
+      "reason": "A DeepMind discussion of SynthID watermarking for AI-generated content and its extension to protein sequence design, covering the underlying technical ideas.</reasoning_effort>",
+      "score": 6,
+      "topics": [
+        "ai",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:08Z"
+    },
+    {
+      "id": "G5HSZdJKzCQ",
+      "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "channel_title": "AI Engineer",
+      "duration_seconds": 2745,
+      "published_at": "2026-12-14T14:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/G5HSZdJKzCQ/maxresdefault.jpg",
+      "reason": "A conference talk on using the Devin coding agent in Slack, plus research on agent training, defensive security, and evaluation; substantive but partly product-focused.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "coding",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:09Z"
+    },
+    {
+      "id": "FjtrS3hzXh0",
+      "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "channel_title": "IBM Technology",
+      "duration_seconds": 337,
+      "published_at": "2026-12-10T12:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/FjtrS3hzXh0/maxresdefault.jpg",
+      "reason": "Explains fault tolerance, recovery, isolation and observability for production AI agents; a short, conceptual systems-design piece from a known channel with some substance.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "computer science",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:10Z"
+    },
+    {
+      "id": "Vpztdp3O0cg",
+      "title": "EfficientML.ai Lecture 17 - Diffusion Model (Part I) (MIT 6.5940 Fall 2026)",
+      "channel_id": "UCcA-9WYwGaUrWiZaEDo84ng",
+      "channel_title": "MIT HAN Lab",
+      "duration_seconds": 3970,
+      "published_at": "2026-11-11T05:45:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/Vpztdp3O0cg/maxresdefault.jpg",
+      "reason": "MIT lecture on diffusion models from the EfficientML.ai course, covering how generative neural networks work at a technical level.",
+      "score": 8,
+      "topics": [
+        "ai",
+        "computer science",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:11Z"
+    },
+    {
+      "id": "Yy0szt5OlNI",
+      "title": "LLMOps Course: Agent Observability with Opik - PhiloAgents Episode V",
+      "channel_id": "UCaixkLsW_TWWe_0yZNmvPaw",
+      "channel_title": "The Neural Maze",
+      "duration_seconds": 2608,
+      "published_at": "2025-04-30T15:01:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/Yy0szt5OlNI/maxresdefault.jpg",
+      "reason": "A 43-minute hands-on LLMOps course covering prompt versioning, agent tracing, and RAG evaluation with the open-source Opik framework, on a channel he chose.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "coding",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:12Z"
+    },
+    {
+      "id": "nVnxG10D5W0",
+      "title": "9 AI Concepts Explained in 7 minutes: AI Agents, RAGs, Tokenization, RLHF, Diffusion, LoRA...",
+      "channel_id": "UC5mEvNHnfRNuDivuXiCPiZA",
+      "channel_title": "ByteByteAI",
+      "duration_seconds": 396,
+      "published_at": "2026-02-05T16:30:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/nVnxG10D5W0/maxresdefault.jpg",
+      "reason": "A quick overview of nine AI concepts including tokenization, RAG, RLHF, diffusion and LoRA; brief, so depth is limited but on-topic.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:14Z"
+    },
+    {
+      "id": "KvTGUI4Tznw",
+      "title": "What Makes ChatGPT Chat? Modern AI for the layperson",
+      "channel_id": "UC86PeCToS5yrXOftBh4ye7A",
+      "channel_title": "Natasha Jaques",
+      "duration_seconds": 2344,
+      "published_at": "2025-04-28T07:00:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/KvTGUI4Tznw/maxresdefault.jpg",
+      "reason": "A university talk explaining machine learning, large language models, and how RLHF trains them, aimed at a general audience but technically grounded.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:15Z"
+    },
+    {
+      "id": "TX-9duOkdIg",
+      "title": "NVIDIA’s 96GB GPU Has 4 Cheaper Cards to Beat",
+      "channel_id": "UCajiMK_CY9icRhLepS8_3ug",
+      "channel_title": "Alex Ziskind",
+      "duration_seconds": 988,
+      "published_at": "2026-11-28T16:53:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/TX-9duOkdIg/maxresdefault.jpg",
+      "reason": "Tests local AI, video generation and coding agents across five NVIDIA RTX Pro GPUs, weighing VRAM against cost; hands-on hardware and LLM content fits his interests, though heavy sponsor links add some noise.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "homelab",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:16Z"
+    },
+    {
+      "id": "GLXGqbNBq9s",
+      "title": "Project Maya Deepseek V4.1 Flash 1017 + GLM 5.3 Local Ai Review",
+      "channel_id": "UCiaQzXI5528Il6r2NNkrkJA",
+      "channel_title": "Digital Spaceport",
+      "duration_seconds": 511,
+      "published_at": "2026-10-20T01:17:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/GLXGqbNBq9s/maxresdefault.jpg",
+      "reason": "Hands-on review of running large language models locally on a used workstation rig with GPUs and an inference engine, fitting his local AI and homelab interests, though partly product-focused.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "homelab",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:18Z"
+    },
+    {
+      "id": "svGRZtwuUs4",
+      "title": "AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang",
+      "channel_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+      "channel_title": "Stanford Online",
+      "duration_seconds": 4630,
+      "published_at": "2026-12-01T16:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/svGRZtwuUs4/maxresdefault.jpg",
+      "reason": "A Stanford lecture on AI agent security covering prompt injection, sandboxing, guardrails and red-teaming; substantive academic content fitting his AI and security interests.",
+      "score": 8,
+      "topics": [
+        "ai",
+        "computer science",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:23Z"
+    },
+    {
+      "id": "FLadXppbuE0",
+      "title": "Lecture 15 on Topic 10: Metallic Glass",
+      "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+      "channel_title": "MIT OpenCourseWare",
+      "duration_seconds": 4424,
+      "published_at": "2026-11-30T19:15:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/FLadXppbuE0/maxresdefault.jpg",
+      "reason": "An MIT university lecture on metallic glass structure, mechanical properties, and deformation mechanisms; a substantive materials science course lecture that fits his interest in in-depth physics and engineering.",
+      "score": 8,
+      "topics": [
+        "physics",
+        "engineering",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:25Z"
+    },
+    {
+      "id": "Nbwv5wHQoj0",
+      "title": "The last IMO problem AI could not solve",
+      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+      "channel_title": "3Blue1Brown",
+      "duration_seconds": 3116,
+      "published_at": "2026-09-18T17:12:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/Nbwv5wHQoj0/maxresdefault.jpg",
+      "reason": "A 3Blue1Brown deep dive into an IMO combinatorics geometry problem that AI failed, with construction and proof reasoning explained in depth.}",
+      "score": 9,
+      "topics": [
+        "math",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:26Z"
+    },
+    {
+      "id": "uD1N_ypf4hg",
+      "title": "Oxford Mathematics in Conversation on AI - Alison Etheridge and Ulrike Tillmann with Jan Obloj",
+      "channel_id": "UCLnGGRG__uGSPLBLzyhg8dQ",
+      "channel_title": "Oxford Mathematics",
+      "duration_seconds": 3659,
+      "published_at": "2026-11-30T14:46:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/uD1N_ypf4hg/maxresdefault.jpg",
+      "reason": "A panel discussion between two Oxford mathematicians on AI's relationship to mathematics; substantive but conversational rather than a technical lecture.",
+      "score": 6,
+      "topics": [
+        "math",
+        "ai"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:27Z"
+    },
+    {
+      "id": "glA2IuNejBw",
+      "title": "Michael Chapman: Subgroup tests and the Aldous-Lyons conjecture",
+      "channel_id": "UCZgHOeJBfMKOZ5PMlZysy8Q",
+      "channel_title": "Harvard Mathematics Department",
+      "duration_seconds": 5670,
+      "published_at": "2025-04-15T18:23:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/glA2IuNejBw/maxresdefault.jpg",
+      "reason": "A Harvard lecture on subgroup tests and the Aldous-Lyons conjecture, a research-level group theory and probability topic fitting his math interest.",
+      "score": 6,
+      "topics": [
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:28Z"
+    },
+    {
+      "id": "eYTumjgE2IY",
+      "title": "Learn Statistical Regression in 40 mins! My best video ever. Legit.",
+      "channel_id": "UC6AVa0vSrCpuskzGDDKz_EQ",
+      "channel_title": "zedstatistics",
+      "duration_seconds": 2425,
+      "published_at": "2023-05-22T10:44:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/eYTumjgE2IY/maxresdefault.jpg",
+      "reason": "A 40-minute statistics lecture covering regression equations, sample regression lines, R-squared and adjusted R-squared, fitting his math interest despite the self-promoting title.",
+      "score": 7,
+      "topics": [
+        "math",
+        "statistics",
+        "regression"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:29Z"
+    },
+    {
+      "id": "0lrwcxq64Fc",
+      "title": "What do mathematicians (really) think of the fourth dimension?",
+      "channel_id": "UC52kszkc08-acFOuogFl5jw",
+      "channel_title": "Tibees",
+      "duration_seconds": 980,
+      "published_at": "2026-08-17T10:02:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/0lrwcxq64Fc/maxresdefault.jpg",
+      "reason": "Interviews with mathematicians about how they think of the fourth dimension, covering higher-dimensional geometry and topology; solid math content from a channel he chose.",
+      "score": 7,
+      "topics": [
+        "math",
+        "higher dimensions",
+        "topology"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:31Z"
+    },
+    {
+      "id": "KqShABiCXpg",
+      "title": "Intermediate Value Theorem - How to Find the Value of c",
+      "channel_id": "UCEWpbFLzoYGPfuWUMFPSaoA",
+      "channel_title": "The Organic Chemistry Tutor",
+      "duration_seconds": 326,
+      "published_at": "2026-01-26T23:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/KqShABiCXpg/maxresdefault.jpg",
+      "reason": "Tutorial on using the intermediate value theorem to locate a value c, a solid calculus topic from a channel he chose; the description is mostly test-review links.",
+      "score": 6,
+      "topics": [
+        "math",
+        "calculus"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:32Z"
+    },
+    {
+      "id": "pQgxiQAMTTo",
+      "title": "The Map of Engineering",
+      "channel_id": "UCxqAWLTk1CmBvZFPzeZMd9A",
+      "channel_title": "Domain of Science",
+      "duration_seconds": 1329,
+      "published_at": "2022-10-01T13:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/pQgxiQAMTTo/maxresdefault.jpg",
+      "reason": "A 22-minute survey mapping the many branches of engineering, from civil and chemical to electrical and computer, explaining how the fields relate.",
+      "score": 6,
+      "topics": [
+        "engineering",
+        "physics",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:34Z"
+    },
+    {
+      "id": "tuvteD-TbNU",
+      "title": "Probability/combinatorics | How many handshakes in a group of people?",
+      "channel_id": "UCD9YPXuAA3L-Ogo-NGBRYVA",
+      "channel_title": "The probability channel [Professor Lanchier]",
+      "duration_seconds": 554,
+      "published_at": "2026-11-08T18:56:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/tuvteD-TbNU/maxresdefault.jpg",
+      "reason": "A short, rigorous lecture on counting handshakes via combinatorics, part of a probability course; fits his math interest well.",
+      "score": 7,
+      "topics": [
+        "math",
+        "probability",
+        "combinatorics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:35Z"
+    },
+    {
+      "id": "KfODG5REyss",
+      "title": "I finally saw quantum physics with my own eyes... (It's spookier than I expected)",
+      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channel_title": "Veritasium",
+      "duration_seconds": 3956,
+      "published_at": "2026-11-04T15:52:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/KfODG5REyss/maxresdefault.jpg",
+      "reason": "An in-depth Veritasium explainer on superfluid helium, superconductivity, and Bose-Einstein condensates, with real physics history and theory despite some sponsor segments.",
+      "score": 8,
+      "topics": [
+        "physics",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:37Z"
+    },
+    {
+      "id": "pc4hnMzwTDw",
+      "title": "Why You Exist Comes Down to 2 Strange Quantum Rules",
+      "channel_id": "UCpMcsdZf2KkAnfmxiq2MfMQ",
+      "channel_title": "Arvin Ash",
+      "duration_seconds": 984,
+      "published_at": "2026-10-31T13:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/pc4hnMzwTDw/maxresdefault.jpg",
+      "reason": "Explains the Heisenberg uncertainty and Pauli exclusion principles and how they make atoms stable, a solid physics explainer from a chosen channel.",
+      "score": 7,
+      "topics": [
+        "physics",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:40Z"
+    },
+    {
+      "id": "R6q-gNcseAE",
+      "title": "Explaining the 2026 Nobel Prize in Physics with Francis Halzen",
+      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
+      "channel_title": "StarTalk",
+      "duration_seconds": 3571,
+      "published_at": "2026-12-01T18:03:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/R6q-gNcseAE/maxresdefault.jpg",
+      "reason": "Hour-long StarTalk conversation with Nobel laureate Francis Halzen on IceCube neutrino detection, Cherenkov radiation, and the solar neutrino problem; substantive physics, though popular-science format.",
+      "score": 7,
+      "topics": [
+        "physics",
+        "astrophysics",
+        "neutrinos"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:41Z"
+    },
+    {
+      "id": "kEmAsA8sPHo",
+      "title": "What is Ghost DNA? | Particles of Thought | Ella Al-Shamahi",
+      "channel_id": "UCjHz5SVHeMT0AViCYZvsGDA",
+      "channel_title": "NOVA PBS Official",
+      "duration_seconds": 634,
+      "published_at": "2026-11-19T16:29:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/kEmAsA8sPHo/maxresdefault.jpg",
+      "reason": "Paleoanthropologist explains Ghost DNA and archaic ancestry in human genomes; a science explainer near his interests, though not core technical material.”",
+      "score": 6,
+      "topics": [
+        "engineering",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:43Z"
+    },
+    {
+      "id": "p60I9LNHNxg",
+      "title": "Why This Olympic Sport Bothers Physicists",
+      "channel_id": "UC415bOPUcGSamy543abLmRA",
+      "channel_title": "Cleo Abram",
+      "duration_seconds": 976,
+      "published_at": "2026-02-05T14:01:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/p60I9LNHNxg/maxresdefault.jpg",
+      "reason": "Explores curling's physics of stone motion and sweeping friction in an accessible, sponsored-but-substantive explainer; mostly a science piece, though sports-focused.",
+      "score": 6,
+      "topics": [
+        "physics",
+        "engineering",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:44Z"
+    },
+    {
+      "id": "S0NHza0iMXI",
+      "title": "Hamiltonian Simulation | Arnab Banerjee Henry Froland Tom Beck | QDC 26",
+      "channel_id": "UClBNq7mCMf5xm8baE_VMl3A",
+      "channel_title": "Qiskit",
+      "duration_seconds": 3646,
+      "published_at": "2026-12-07T17:00:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/S0NHza0iMXI/maxresdefault.jpg",
+      "reason": "Conference talks on quantum Hamiltonian simulation, error detection on IBM hardware, and benchmarking magnetic materials against neutron scattering; technical but quantum-focused, a neighbouring subject.",
+      "score": 6,
+      "topics": [
+        "computer science",
+        "physics",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:45Z"
+    },
+    {
+      "id": "y1KipwEoRBA",
+      "title": "The Rise and Fall of the Concorde",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "channel_title": "Real Engineering",
+      "duration_seconds": 2409,
+      "published_at": "2026-10-30T15:38:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/y1KipwEoRBA/maxresdefault.jpg",
+      "reason": "An in-depth engineering history of the Concorde supersonic airliner, covering its design, aerodynamics, and why the program ended; fits his engineering interest.",
+      "score": 7,
+      "topics": [
+        "engineering",
+        "history",
+        "physics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:50Z"
+    },
+    {
+      "id": "SP2hy3Uf0Ls",
+      "title": "Understanding Momentum",
+      "channel_id": "UCXAS_Ekkq0iFJ9dSUIkcAkw",
+      "channel_title": "The Efficient Engineer",
+      "duration_seconds": 1177,
+      "published_at": "2024-11-26T13:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/SP2hy3Uf0Ls/maxresdefault.jpg",
+      "reason": "Explains momentum, impulse and conservation through collisions, explosions and rocket launches, a solid physics and engineering explainer from a chosen channel.",
+      "score": 7,
+      "topics": [
+        "physics",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:52Z"
+    },
+    {
+      "id": "9kM3mnxrMMM",
+      "title": "How do microSD Cards Store 2 TB in such a TINY space?",
+      "channel_id": "UCdp4_l1vPmpN-gDbUwhaRUQ",
+      "channel_title": "Branch Education",
+      "duration_seconds": 367,
+      "published_at": "2026-08-21T13:30:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/9kM3mnxrMMM/maxresdefault.jpg",
+      "reason": "Animated explainer on how microSD cards pack terabytes into tiny space, covering 3D NAND layers, die stacking, and manufacturing; solid technical content from a trusted channel.",
+      "score": 7,
+      "topics": [
+        "engineering",
+        "computer science",
+        "physics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:53Z"
+    },
+    {
+      "id": "BPXE0vMGiDQ",
+      "title": "Auto-Tuning an NFC Circuit",
+      "channel_id": "UCgdHSFcXvkN6O3NXvif0-pA",
+      "channel_title": "MATLAB",
+      "duration_seconds": 1084,
+      "published_at": "2026-11-19T14:14:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/BPXE0vMGiDQ/maxresdefault.jpg",
+      "reason": "A MathWorks walkthrough modeling an NFC power-transfer circuit in Simulink and auto-tuning it for maximum tag voltage, covering real circuit and control design.}",
+      "score": 7,
+      "topics": [
+        "engineering",
+        "physics",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:54Z"
+    },
+    {
+      "id": "WQGAs9MwXno",
+      "title": "How to Multitask with FreeRTOS (ESP32 + Arduino series)",
+      "channel_id": "UCnxrdFPXJMeHru_b4Q_vTPQ",
+      "channel_title": "Simply Explained",
+      "duration_seconds": 385,
+      "published_at": "2021-03-11T06:22:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/WQGAs9MwXno/maxresdefault.jpg",
+      "reason": "A short ESP32 tutorial on running multiple FreeRTOS tasks across cores, covering embedded multitasking and scheduling in C with Arduino.",
+      "score": 7,
+      "topics": [
+        "hardware hacking",
+        "operating systems",
+        "coding",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:56Z"
+    },
+    {
+      "id": "8jwPu6HSyGM",
+      "title": "Computer Architecture Lecture 11: Assembly Language (Memory)",
+      "channel_id": "UC9lbQ5Kkad4yI338WcdQ1SQ",
+      "channel_title": "Geoffrey Messier",
+      "duration_seconds": 3380,
+      "published_at": "2022-01-31T19:07:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/8jwPu6HSyGM/maxresdefault.jpg",
+      "reason": "A university-style computer architecture lecture on assembly language and memory, covering how machine code interacts with memory, fitting his computer science and low-level interests.",
+      "score": 7,
+      "topics": [
+        "computer science",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:11:59Z"
+    },
+    {
+      "id": "m12KpLyLCrw",
+      "title": "Make this air quality monitor",
+      "channel_id": "UCl0dAq1S5Pv3cw53nFo_aWg",
+      "channel_title": "StuckAtPrototype",
+      "duration_seconds": 873,
+      "published_at": "2025-12-14T06:21:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/m12KpLyLCrw/maxresdefault.jpg",
+      "reason": "Build of an open-source ESP32 air quality monitor with a VOC sensor, PCB design, and public GitHub files; a solid maker project, though the description leans toward promoting a product.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:05Z"
+    },
+    {
+      "id": "HRfbQJ6FdF0",
+      "title": "I made a GPU at home",
+      "channel_id": "UCp_5PO66faM4dBFbFFBdPSQ",
+      "channel_title": "bitluni",
+      "duration_seconds": 872,
+      "published_at": "2025-07-05T16:57:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/HRfbQJ6FdF0/maxresdefault.jpg",
+      "reason": "bitluni builds a homemade GPU from RISC-V chips and soldering, a hands-on hardware and computer architecture project; sponsor spot is brief.",
+      "score": 8,
+      "topics": [
+        "engineering",
+        "makers",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:06Z"
+    },
+    {
+      "id": "bMIh2eKaBCY",
+      "title": "The Challenges Of 3D Printing Large Parts",
+      "channel_id": "UCU5adS8d-YX7GbJcnH0x6uA",
+      "channel_title": "SuperfastMatt",
+      "duration_seconds": 745,
+      "published_at": "2025-07-10T16:12:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/bMIh2eKaBCY/maxresdefault.jpg",
+      "reason": "Covers practical challenges of 3D printing large parts, a maker topic; sponsor links are boilerplate, though the content is thin without a transcript.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:07Z"
+    },
+    {
+      "id": "y3z1vu_iphI",
+      "title": "I Built A Redneck Hot Tub",
+      "channel_id": "UC_4YBM08hcpJqLl3vvgTqXg",
+      "channel_title": "Emily The Engineer",
+      "duration_seconds": 961,
+      "published_at": "2026-01-10T15:31:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/y3z1vu_iphI/maxresdefault.jpg",
+      "reason": "A maker-engineering build video constructing a hot tub from improvised parts, fitting his interest in engineering projects, though details are thin and it carries sponsor boilerplate.",
+      "score": 6,
+      "topics": [
+        "engineering",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:09Z"
+    },
+    {
+      "id": "c0_OhAfTF-Q",
+      "title": "I made a HAIRY combat robot in 48hrs!",
+      "channel_id": "UCxQbYGpbdrh-b2ND-AfIybg",
+      "channel_title": "Maker's Muse",
+      "duration_seconds": 1657,
+      "published_at": "2026-10-07T20:00:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/c0_OhAfTF-Q/maxresdefault.jpg",
+      "reason": "Build video of a 3D printed antweight combat robot designed in Fusion, covering printing, wiring and arena testing; sponsored by Jaycar but the build is the substance.</reasoning_effort>",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering",
+        "3d printing"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:13Z"
+    },
+    {
+      "id": "eZ7iU2Sqk9Q",
+      "title": "What If We Made a 3D Printer?",
+      "channel_id": "UC6QNjBn6KMq5-pe3OE11zZg",
+      "channel_title": "Slant 3D",
+      "duration_seconds": 1061,
+      "published_at": "2026-12-04T18:30:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/eZ7iU2Sqk9Q/maxresdefault.jpg",
+      "reason": "Discusses designing a competitive open-source desktop 3D printer, pellet extrusion, and modular machine design, though it leans toward business strategy and includes a company pitch.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:18Z"
+    },
+    {
+      "id": "U_aEIUTJJqw",
+      "title": "Design A Stand That Fits Every Laptop | Autodesk Fusion",
+      "channel_id": "UCiMwMz3RMbW5mbx0iDcRQ2g",
+      "channel_title": "Autodesk Fusion",
+      "duration_seconds": 1324,
+      "published_at": "2026-11-11T19:56:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/U_aEIUTJJqw/maxresdefault.jpg",
+      "reason": "A step-by-step Fusion CAD tutorial building a parametric laser-cut laptop stand, covering user parameters, sketches, and joints; fits makers and engineering interests, though it is vendor-produced.",
+      "score": 7,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:19Z"
+    },
+    {
+      "id": "7048gp5PWV4",
+      "title": "Using Configurations for Creating an Exhaust Manifolds in Fusion",
+      "channel_id": "UCg70DWh6Cu7NuRaILAUC1mw",
+      "channel_title": "Learn Everything About Design",
+      "duration_seconds": 2141,
+      "published_at": "2026-11-26T18:07:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/7048gp5PWV4/maxresdefault.jpg",
+      "reason": "A 36-minute Fusion CAD tutorial on configured pipe straights and bends to lay out a 4-1 exhaust manifold, with honest notes on the method's tradeoffs.",
+      "score": 7,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:21Z"
+    },
+    {
+      "id": "mNnSiacwLrQ",
+      "title": "Build Your Own Custom Bricks in Arduino App Lab",
+      "channel_id": "UCUpmmT1Gm_raVpqSvQYyd2Q",
+      "channel_title": "Arduino",
+      "duration_seconds": 382,
+      "published_at": "2026-09-09T14:29:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/mNnSiacwLrQ/maxresdefault.jpg",
+      "reason": "A developer walkthrough on building reusable custom software components for Arduino App Lab, using Python and Docker; on-topic for makers and coding, though brief and vendor-produced.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "coding",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:22Z"
+    },
+    {
+      "id": "b6rUk3YLsN0",
+      "title": "I Put a Mechanical Keyboard INSIDE My Laptop",
+      "channel_id": "UCVMu_hv7V77PGt0tGF46nNw",
+      "channel_title": "Marcin Plaza",
+      "duration_seconds": 672,
+      "published_at": "2024-07-17T11:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/b6rUk3YLsN0/maxresdefault.jpg",
+      "reason": "A maker rebuilds a broken laptop by fitting a full mechanical keyboard into it, with PCB design files shared; a solid hardware build that fits his makers interest.",
+      "score": 7,
+      "topics": [
+        "makers",
+        "engineering",
+        "electronics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:23Z"
+    },
+    {
+      "id": "ORz3dcgBAVE",
+      "title": "I rebuilt this PSP from scratch",
+      "channel_id": "UCTROtIF7bDJc5klVGRzsMQw",
+      "channel_title": "polymatt",
+      "duration_seconds": 1464,
+      "published_at": "2026-05-10T07:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/ORz3dcgBAVE/maxresdefault.jpg",
+      "reason": "A maker rebuild of an original PSP covering teardown, CAD modeling, prototyping, and CNC machining, though it includes a sponsor segment.</reasoning_effort>",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering",
+        "3d printing",
+        "cnc"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:25Z"
+    },
+    {
+      "id": "R1ul9iBhpVM",
+      "title": "I Hate Modern Desks... So I Built This.",
+      "channel_id": "UCbtEd1MuY6gd2RpdWqkzXFw",
+      "channel_title": "Morley Kert",
+      "duration_seconds": 1729,
+      "published_at": "2026-06-20T17:31:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/R1ul9iBhpVM/maxresdefault.jpg",
+      "reason": "A maker builds a custom standing desk with CNC, 3D-printed parts, and an ESP32-driven LED setup; sponsored segments exist but the build is the main content.</reason>",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:26Z"
+    },
+    {
+      "id": "KGwtit2bFyo",
+      "title": "How To Use Ultrasonic Sensors with Arduino! + Project Idea!",
+      "channel_id": "UCdhDOlwIuY0yR-KxlblnsxQ",
+      "channel_title": "Robonyx",
+      "duration_seconds": 249,
+      "published_at": "2024-04-02T12:20:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/KGwtit2bFyo/maxresdefault.jpg",
+      "reason": "A short beginner guide to ultrasonic sensors with Arduino covering principles, wiring, code, and a small intruder-detector project; on-topic but brief.",
+      "score": 6,
+      "topics": [
+        "engineering",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:28Z"
+    },
+    {
+      "id": "BzSZk_5qCR8",
+      "title": "Making a NIGHTMARE Animatronic for a real Haunted House!",
+      "channel_id": "UCsxpEPfEgqyXC6jaFKQSKVQ",
+      "channel_title": "Wicked Makers",
+      "duration_seconds": 1438,
+      "published_at": "2026-09-30T19:11:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/BzSZk_5qCR8/maxresdefault.jpg",
+      "reason": "A maker build turning a robot dog into a haunted-house animatronic, covering the hardware and props; some sponsor segments, but the build itself is the focus.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:31Z"
+    },
+    {
+      "id": "fWXB5u4lXk0",
+      "title": "I'm giving the whole Internet a good time",
+      "channel_id": "UCR-DXc1voovS8nhAvccRZhg",
+      "channel_title": "Jeff Geerling",
+      "duration_seconds": 695,
+      "published_at": "2026-11-18T15:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/fWXB5u4lXk0/maxresdefault.jpg",
+      "reason": "Jeff Geerling builds a GPS-disciplined NTP time server and joins the NTP pool, covering timing hardware, networking, and monitoring with a TRMNL status display.",
+      "score": 7,
+      "topics": [
+        "homelab",
+        "engineering",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:34Z"
+    },
+    {
+      "id": "fuvUonIaY78",
+      "title": "Forgotten PC = Cheap Home Server?",
+      "channel_id": "UCgdTVe88YVSrOZ9qKumhULQ",
+      "channel_title": "Hardware Haven",
+      "duration_seconds": 1117,
+      "published_at": "2026-09-06T16:15:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/fuvUonIaY78/maxresdefault.jpg",
+      "reason": "Repurposing an old Optiplex 755 as a home server covering install, power draw, networking and upgrades, with a sponsor segment in the middle.",
+      "score": 6,
+      "topics": [
+        "homelab",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:35Z"
+    },
+    {
+      "id": "qxfNTcPl70w",
+      "title": "I Made My Local AI Pick Its Own Model",
+      "channel_id": "UCOk-gHyjcWZNj3Br4oxwh0A",
+      "channel_title": "Techno Tim",
+      "duration_seconds": 869,
+      "published_at": "2026-10-05T17:21:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/qxfNTcPl70w/maxresdefault.jpg",
+      "reason": "Hands-on test of routing a local LLM setup between Nemotron and DeepSeek on self-hosted hardware, with vLLM and context-window details; fits ai and homelab interests.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "homelab",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:36Z"
+    },
+    {
+      "id": "V7CnaT-BfSo",
+      "title": "Modding your Framework systems: 3D Printing, Maker Projects & More",
+      "channel_id": "UCDiKw3GnFIwyNJBzhCoRI-Q",
+      "channel_title": "Framework",
+      "duration_seconds": 3384,
+      "published_at": "2026-03-17T18:20:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/V7CnaT-BfSo/maxresdefault.jpg",
+      "reason": "A livestream Q&A on 3D printing and DIY modding of Framework laptops, covering community prints and hardware design; decent maker content from a chosen channel.",
+      "score": 6,
+      "topics": [
+        "makers",
+        "3d printing",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:41Z"
+    },
+    {
+      "id": "s3jbIH6wuWc",
+      "title": "Inside Commodore's Secret Labs: Bil Herd Interview",
+      "channel_id": "UC2OYnh5nKWUnzj5D1Xt9Kdw",
+      "channel_title": "Sayaka's Digital Attic",
+      "duration_seconds": 2219,
+      "published_at": "2026-07-30T15:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/s3jbIH6wuWc/maxresdefault.jpg",
+      "reason": "An interview with a Commodore 128 engineer about 1980s Commodore engineering and computing history; on-topic for computer science, though more storytelling than technical depth.",
+      "score": 6,
+      "topics": [
+        "computer history",
+        "computer science",
+        "retro computing"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:44Z"
+    },
+    {
+      "id": "Mg4IWML9Nhc",
+      "title": "The EASY Bucket Upgrade Nobody Talks About",
+      "channel_id": "UCYnULfNsUNOrh69WmKBImKQ",
+      "channel_title": "Clawhammer Supply",
+      "duration_seconds": 357,
+      "published_at": "2026-12-08T16:43:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/Mg4IWML9Nhc/maxresdefault.jpg",
+      "reason": "A practical six-minute brewing video explaining why cold crashing in a bucket causes oxidation and how a CO2-purged gas-post lid fixes it.</reasoning_effort>",
+      "score": 7,
+      "topics": [
+        "brewing",
+        "fermentation science",
+        "equipment builds"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:47Z"
+    },
+    {
+      "id": "iepjZNPuD3c",
+      "title": "CLEAR BEER, EASY - Oxygen-Free Method for adding COLD-SIDE FININGS",
+      "channel_id": "UC89jvxWXDZ3apnfaBt8cxAg",
+      "channel_title": "TheApartmentBrewer",
+      "duration_seconds": 291,
+      "published_at": "2026-11-16T14:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/iepjZNPuD3c/maxresdefault.jpg",
+      "reason": "Walkthrough of an oxygen-free method for adding cold-side finings like gelatin to beer, with steps and a results section; solid homebrew technique from a channel he chose.",
+      "score": 7,
+      "topics": [
+        "brewing"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:49Z"
+    },
+    {
+      "id": "JkA3eLU7n_k",
+      "title": "How Much SMOKED MALT Should You Use In Beer? | exBEERiment",
+      "channel_id": "UCAex5phuGsXlnsaXs4SAnqg",
+      "channel_title": "The Brülosophy Show",
+      "duration_seconds": 996,
+      "published_at": "2026-03-19T11:45:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/JkA3eLU7n_k/maxresdefault.jpg",
+      "reason": "A blind-tasting homebrewing experiment comparing smoked malt usage rates in a Rauchbier; on-topic brewing science, though it opens with a sponsor read.",
+      "score": 7,
+      "topics": [
+        "brewing",
+        "experiments"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:50Z"
+    },
+    {
+      "id": "Gh2mzSbiclI",
+      "title": "Ultra Dry Low ABV Craft Stout Recipe And Guide For Homebrewers",
+      "channel_id": "UCb3HYxTpCaVDeulH1mZGW1Q",
+      "channel_title": "David Heath Homebrew",
+      "duration_seconds": 754,
+      "published_at": "2026-10-28T17:50:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/Gh2mzSbiclI/maxresdefault.jpg",
+      "reason": "All-grain recipe walkthrough for a low-ABV dry stout, with grain bill, hops, mash schedule and fermentation profile; solid brewing content from a vetted channel.</reasoning_effort>",
+      "score": 7,
+      "topics": [
+        "brewing",
+        "recipe"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:51Z"
+    },
+    {
+      "id": "9rO0ZEofADM",
+      "title": "Every Cellar Science Yeast | Enzyme | Adjunct and How I'd Use it",
+      "channel_id": "UC5_R3sfYMc4ETML4Lc4iPDA",
+      "channel_title": "Genus Brewing",
+      "duration_seconds": 544,
+      "published_at": "2023-01-21T19:35:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/9rO0ZEofADM/maxresdefault.jpg",
+      "reason": "Homebrewer walks through how he would use several Cellar Science yeasts, enzymes and adjuncts in practical brewing, a relevant brewing and fermentation topic from a channel he chose.",
+      "score": 6,
+      "topics": [
+        "brewing",
+        "fermentation"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:53Z"
+    },
+    {
+      "id": "dH6No-A8Fug",
+      "title": "American Blonde Ale with Amarillo Hops - Recipe and Tasting Notes",
+      "channel_id": "UCkrpqR5G_WYi0_fESJbWkJA",
+      "channel_title": "Brew Dudes",
+      "duration_seconds": 545,
+      "published_at": "2026-11-25T17:14:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/dH6No-A8Fug/maxresdefault.jpg",
+      "reason": "Homebrewer walks through an all-grain American blonde ale recipe with hop amounts, yeast choice, and tasting notes from a sixth batch.",
+      "score": 7,
+      "topics": [
+        "brewing",
+        "beer recipes",
+        "hops"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:54Z"
+    },
+    {
+      "id": "sA5g9OW-yXU",
+      "title": "Ultimate Local AI Setup Guide: Ubuntu, Ollama, & Open WebUI",
+      "channel_id": "UCJNOJClLu8d10yU4uCDvp-w",
+      "channel_title": "Rob Willis",
+      "duration_seconds": 743,
+      "published_at": "2025-10-27T05:53:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/sA5g9OW-yXU/maxresdefault.jpg",
+      "reason": "Walkthrough for setting up a local LLM on Ubuntu Server using Ollama and Open WebUI, fitting his interest in running models on his own hardware.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "homelab",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:56Z"
+    },
+    {
+      "id": "km5-0jhv0JI",
+      "title": "How to Run LLMs Locally - Full Guide",
+      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+      "channel_title": "Tech With Tim",
+      "duration_seconds": 967,
+      "published_at": "2025-12-19T13:01:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/km5-0jhv0JI/maxresdefault.jpg",
+      "reason": "Developer walkthrough of running LLMs locally with Ollama and Docker Model Runner, including code integration; practical and on-topic despite a sponsor link in the description.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "coding",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:12:57Z"
+    },
+    {
+      "id": "yOgNv4HrYZ4",
+      "title": "Set Up Your Own LLM Server at Home | Run Local AI Models with Ollama + NVIDIA DGX Spark",
+      "channel_id": "UCR1-GEpyOPzT2AO4D_eifdw",
+      "channel_title": "Jeff Heaton",
+      "duration_seconds": 646,
+      "published_at": "2025-10-20T14:43:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/yOgNv4HrYZ4/maxresdefault.jpg",
+      "reason": "Walkthrough of running a local Ollama LLM server with Docker and OpenAI-compatible Python API; practical and on-topic, though sponsored by NVIDIA and fairly short.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "homelab",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:13:00Z"
+    },
+    {
+      "id": "j7yumDPWAEA",
+      "title": "Run a Local LLM: Ollama + Home Assistant",
+      "channel_id": "UC-e6QUUYKm0Y2qaxXd6p9uA",
+      "channel_title": "StratoBuilds",
+      "duration_seconds": 1002,
+      "published_at": "2025-07-30T18:45:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/j7yumDPWAEA/maxresdefault.jpg",
+      "reason": "Walkthrough of running local LLMs with Ollama on a Mac and integrating them with Home Assistant, with a brief sponsor segment in an otherwise technical build video.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "homelab",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:13:01Z"
+    },
+    {
+      "id": "les2xFvY5V4",
+      "title": "The Bare Minimum Setup You Need to Run AI Agents Locally",
+      "channel_id": "UCz21u_dPpYlJ-XyLcyxutow",
+      "channel_title": "Daniel Jindoo ",
+      "duration_seconds": 704,
+      "published_at": "2026-08-14T16:29:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/les2xFvY5V4/maxresdefault.jpg",
+      "reason": "Buying guide for local AI hardware covering memory bandwidth, VRAM capacity, and build tiers; technical enough, though somewhat sales-leaning and found via search.](invalid)",
+      "score": 6,
+      "topics": [
+        "ai",
+        "hardware",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:13:03Z"
+    },
+    {
+      "id": "8zHUvixZAtg",
+      "title": "How To: 64gb Home Ai-Server for under $1000?  *with Buyer’s Guide!",
+      "channel_id": "UCvaT_kVwpLAJ6waLh8cODiA",
+      "channel_title": "Country Boy Computers",
+      "duration_seconds": 1285,
+      "published_at": "2026-08-08T12:45:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/8zHUvixZAtg/maxresdefault.jpg",
+      "reason": "Builds a budget local LLM server from a used workstation and enterprise AMD GPUs, covering BIOS setup, Linux install, and inference testing; the buyer's guide is a sales-adjacent segment.}",
+      "score": 6,
+      "topics": [
+        "ai",
+        "homelab",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:13:06Z"
+    },
+    {
+      "id": "9hni6rLfMTg",
+      "title": "Build a private, self-hosted LLM server with Proxmox, PCle passthrough, Ollama, Open WebUI & NixOS",
+      "channel_id": "UCcdv38QxPjSMqbt5ffLhJLA",
+      "channel_title": "Tailscale",
+      "duration_seconds": 2169,
+      "published_at": "2025-04-02T16:49:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/9hni6rLfMTg/maxresdefault.jpg",
+      "reason": "A walkthrough of building a self-hosted local LLM server on Proxmox with GPU passthrough, Ollama, and NixOS, fitting homelab and local AI interests.",
+      "score": 7,
+      "topics": [
+        "homelab",
+        "ai",
+        "hacking",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:13:09Z"
+    },
+    {
+      "id": "dTutfoSVMq4",
+      "title": "Qwen 3.8 Locally: How Much Can You Actually Trust It?",
+      "channel_id": "UCvN3QmpWy_eFG8gIU_Ij-RQ",
+      "channel_title": "Zero to MVP",
+      "duration_seconds": 631,
+      "published_at": "2026-08-20T20:30:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/dTutfoSVMq4/maxresdefault.jpg",
+      "reason": "Practical test of running the Qwen 27B model locally via Ollama on consumer hardware, probing where a local coding model's reliability breaks down; on-topic, though a found-by-search channel with a short runtime.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "coding",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:13:10Z"
+    },
+    {
+      "id": "eaEtNXWMwLY",
+      "title": "My Complete Local AI Setup - $7000+",
+      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+      "channel_title": "Tech With Tim",
+      "duration_seconds": 1124,
+      "published_at": "2026-09-02T14:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/eaEtNXWMwLY/sddefault.jpg",
+      "reason": "Walkthrough of a local AI hardware and software setup covering models, inference optimizations, and networking; technical, though heavy on sponsor links and a product showcase.](",
+      "score": 7,
+      "topics": [
+        "ai",
+        "homelab",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:13:13Z"
+    },
+    {
+      "id": "P-Fmo_CCIbY",
+      "title": "Want to Run AI Agents Locally? Here is The Bare Minimum Setup/Build",
+      "channel_id": "UCz21u_dPpYlJ-XyLcyxutow",
+      "channel_title": "Daniel Jindoo ",
+      "duration_seconds": 978,
+      "published_at": "2026-03-03T17:00:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/P-Fmo_CCIbY/maxresdefault.jpg",
+      "reason": "Covers hardware choices for running local LLMs with Ollama, including VRAM, quantization and GGUF vs AWQ, though shallow and sales-leaning in places.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "makers",
+        "hardware buying guide"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:13:14Z"
+    },
+    {
+      "id": "edIHPoWgIKU",
+      "title": "Local AI Explained: How to Run AI Models on Your Computer",
+      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+      "channel_title": "Tech With Tim",
+      "duration_seconds": 1467,
+      "published_at": "2026-08-31T14:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/edIHPoWgIKU/maxresdefault.jpg",
+      "reason": "Walks through running LLMs locally, covering quantization, VRAM, inference engines and four hands-on setups; some promotional links but substantive technical content.",
+      "score": 7,
+      "topics": [
+        "ai",
+        "computer science",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:13:16Z"
+    },
+    {
+      "id": "GAyNvq6Ayps",
+      "title": "Running LLMs Locally Just Got Way Better - Ollama + MCP",
+      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+      "channel_title": "Tech With Tim",
+      "duration_seconds": 1312,
+      "published_at": "2026-04-12T13:03:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/GAyNvq6Ayps/maxresdefault.jpg",
+      "reason": "Tutorial on running a local LLM with Ollama, choosing models, and connecting it to tools via MCP and LangChain; useful but sponsor-heavy and tutorial-level.",
+      "score": 6,
+      "topics": [
+        "ai",
+        "coding",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T07:13:17Z"
     }
   ]
 }
