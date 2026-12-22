@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:34:20Z",
+  "updated": "2026-12-22T17:23:49Z",
   "channels": {
     "UC-UOS-9xBYblxMy8G6lSVFA": {
       "title": "Dev Oskii",
@@ -1130,6 +1130,76 @@
       "title": "HACKADAY",
       "icon": "https://yt3.ggpht.com/ytc/AIdro_kesrqvfztbTK13jPhqXrA9rce66-bIbMX8Yy514CvPgGk=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2026-12-21"
+    },
+    "UCAawpuYqMsx2GDFq7aEBq4A": {
+      "title": "mustafolins",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_lXLGSZ8AhksAlpwgpfiYUUvFIlgqGL_X4uWA1H5E8=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCEeuul0q7C8Zs5C8rc4REFQ": {
+      "title": "CryptoCat",
+      "icon": "https://yt3.ggpht.com/WKzyewnH5aRDd_hYOW1Wn16tvASfbrxXQUQ9kUqtUCbLcV23XHrTvUREjxyXzD0J9db0Y87MxQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCHPpuIxcKYIIaWwYbsyHV6Q": {
+      "title": "Ali Hacks",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_lpc5lxQ8TtLdW3Xbs7WsZEMllVLea6-GiwQ3yLtKLdJQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCRgpetsYHjiLemR4oKyXpzA": {
+      "title": "alchemy",
+      "icon": "https://yt3.ggpht.com/nxZrNw3NnljF0XxG3ltLzq-rBTbQxzYhmfzufMqmc9M9c5m9qbuBGtVxDf0Y9fTPUzF_7mfo5A=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCSXxklOmlUOJfjzOkKM07gg": {
+      "title": "Mitch Edwards (@valhalla_dev)",
+      "icon": "https://yt3.ggpht.com/IZS4PFcV5rxf6C_zWh7WmyjWpoynpHQpu0Yk3D4OLgq7JozRhExMUJtpoGkM6P8Bo6O2OeUtsg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCTzvm6c3E6qH7jkO6HWn2Cg": {
+      "title": "CSG",
+      "icon": "https://yt3.ggpht.com/hTRKOZpXSFij0f0b5MEEhZZxuQ1Mo5AusnNOuiCmdrJFSEVKqudIS2Zk6pnm9mSyULzpZo1Hyqc=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCYXibnIZQVkdl2D6jxlT0ig": {
+      "title": "CodeASM",
+      "icon": "https://yt3.ggpht.com/002_WbgOwAuyGD1F-FsDuVAg39H-FnvtkRj1-Vu2o0rCL5yx7wkdmegnMylh2nz8TpQt12e3=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCcESBFpVGxzRf3_ukfI7_dw": {
+      "title": "Adarshkrdubay",
+      "icon": "https://yt3.ggpht.com/owQn0_8jqr9Ux_N4SjZEYE-fKSP4bJBF5UP953wTbG5-4iHi05mZMZYJ1OPzvBOkBpTX7o-gBa0=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCmXwpkCXmIKjoRLMsq9I3RA": {
+      "title": "PinkDraconian",
+      "icon": "https://yt3.ggpht.com/l1QOV9Grw0SSh1YZSAepqUOQYKRCVzY139tBr6rHXiYdjNQQpcqqFjwzJUvmWR6uvTbecIzw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCmmuQfTjj5khdrYUfxN4DoQ": {
+      "title": "Catalin Ionescu",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_n-wGjHy8YQ1NyMHHYqGMCcjk7yjfV8cx9CQfLxSqI9pOE=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCnL50top2JtcuFVNdjDHiiw": {
+      "title": "Rahul Singh",
+      "icon": "https://yt3.ggpht.com/F2cA1O8PQ5qfkO7EBK8OzL_MttI-Wm9WTORetpnHkakC8te4Z-Y2iOx3NkDcSnNNpehC-Y1cPCs=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCsZmepH9ZoTCQA76GP_CBYQ": {
+      "title": "Jeremy Hou",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_kdU5EJ0Q6De2__zRsJtDVPwmBVNpfTJd8ta4PeQnNDOrs=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCwKg48gAQVZm6CShOXXgSjA": {
+      "title": "Cararra",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_lMC2PO5ydnRf1rcnTGkJNio3tgfHUBG-KAcJ2RB22P_8A=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
+    },
+    "UCwR9bmRflFCa7_pKyJ5CvtA": {
+      "title": "aXXo",
+      "icon": "https://yt3.ggpht.com/5btcC1I62nDVJQZ6k9c59ax1FzvXivXZ8zuJCQxQVWMJSktgyzD6NeXr2nnpfzLQ0yogix1Jpzo=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-22"
     }
   }
 }
