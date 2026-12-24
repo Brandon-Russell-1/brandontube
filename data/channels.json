@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:01:21Z",
+  "updated": "2026-12-24T16:59:51Z",
   "channels": {
     "UC-UOS-9xBYblxMy8G6lSVFA": {
       "title": "Dev Oskii",
@@ -1285,6 +1285,26 @@
       "title": "BrewingTV",
       "icon": "https://yt3.ggpht.com/ytc/AIdro_mN5f8v0uWa-M3vNu9SfFhIjLTjydvQaA5G9LBdPmvxug=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2026-12-23"
+    },
+    "UCDXKKa-8de3ggEOYQTRh0Ug": {
+      "title": "HardStuckWare",
+      "icon": "https://yt3.ggpht.com/YehHNbv2flYgHJyz3oAm6HKZb2otMuPAwjPOI1Z9zr0NJG0DLqSyqfetIwdZnXjq2uUJfmDuYg=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-24"
+    },
+    "UCsC7h1wJLgsITko4csUUkgg": {
+      "title": "Airwave Lab ",
+      "icon": "https://yt3.ggpht.com/VXvsslRjgRngClOlkUqKljTKEV63w87Q3djaTQSxpIkyLmGM7wDhOFCgqMnkRMoU3Z7limfxZw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-24"
+    },
+    "UCsd6hP-zzIkCpw8XGw7Osyw": {
+      "title": "Geerling Engineering",
+      "icon": "https://yt3.ggpht.com/R3CWaYot0-5A4miyhrJftXZ30TiosUSO3IiFiUmqjzdwDk8djyzHjBYI71L6QyxQ9UWv2Oo1=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-24"
+    },
+    "UCzml9bXoEM0itbcE96CB03w": {
+      "title": "DroneBot Workshop",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_nbbcIKLISqYJEVeeFS5zS9qEHqv1d1BG-Igxw1aO0-kQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-24"
     }
   }
 }
