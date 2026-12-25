@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:59:51Z",
+  "updated": "2026-12-25T16:59:53Z",
   "channels": {
     "UC-UOS-9xBYblxMy8G6lSVFA": {
       "title": "Dev Oskii",
@@ -1305,6 +1305,16 @@
       "title": "DroneBot Workshop",
       "icon": "https://yt3.ggpht.com/ytc/AIdro_nbbcIKLISqYJEVeeFS5zS9qEHqv1d1BG-Igxw1aO0-kQ=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2026-12-24"
+    },
+    "UCKRK-1Us5GI_EgXrZpVeiBA": {
+      "title": "Macy Makes 3d",
+      "icon": "https://yt3.ggpht.com/Ze7ySFNUCXQjmJhQ8w-HtD4Je_u2cNqrRCsgLtWg3zHiPKaohAA0B8txdgUBT_olSSG-5r6aZQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-25"
+    },
+    "UCZNhwA1B5YqiY1nLzmM0ZRg": {
+      "title": "Christian Lempa",
+      "icon": "https://yt3.ggpht.com/bCGRJiR-Xv6V-9iPGlOqV0wPJ836A2S5r-eQpdPVcGOAW_iRk9Dl3lfV1Hab_OlSfQubB30UIA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-25"
     }
   }
 }
