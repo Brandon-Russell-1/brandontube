@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:59:53Z",
+  "updated": "2026-12-26T16:02:44Z",
   "videos": [
     {
       "id": "cP4kxei1W6o",
@@ -41907,6 +41907,2424 @@
       "source": "channel",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-25T16:59:47Z"
+    },
+    {
+      "id": "7Dy5QlKdP4g",
+      "title": "Global Cyber Skills Benchmark 2025: Operation Blackout | Hack The Box",
+      "channel_id": "UCi67lRCd5qpaHwSXNJisuRQ",
+      "channel_title": "Hack The Box",
+      "duration_seconds": 39,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "8kNMUuSl1UY",
+      "title": "ENIGMA",
+      "channel_id": "UCXfnaN5jl0RPR1dirFTOZ3A",
+      "channel_title": "National Security Agency",
+      "duration_seconds": 58,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "6gkIIvszctc",
+      "title": "The Great Seal of the United States",
+      "channel_id": "UCXfnaN5jl0RPR1dirFTOZ3A",
+      "channel_title": "National Security Agency",
+      "duration_seconds": 94,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.6 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "HgBB6AcGE2g",
+      "title": "Cryptology and the Korean War",
+      "channel_id": "UCXfnaN5jl0RPR1dirFTOZ3A",
+      "channel_title": "National Security Agency",
+      "duration_seconds": 74,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "00VFg6FR-_g",
+      "title": "The Battle of Midway",
+      "channel_id": "UCXfnaN5jl0RPR1dirFTOZ3A",
+      "channel_title": "National Security Agency",
+      "duration_seconds": 75,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "h6lqxDwUmJQ",
+      "title": "CS50x 2025 - Introduction",
+      "channel_id": "UCcabW7890RKJzL968QWEykA",
+      "channel_title": "CS50",
+      "duration_seconds": 104,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.7 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "bZJAxvGmRO8",
+      "title": "VS Code Release Highlights - March 2026",
+      "channel_id": "UCs5Y5_7XK8HLDX0SLNwkd3w",
+      "channel_title": "Visual Studio Code",
+      "duration_seconds": 172,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.9 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "Bmz1LjFgcq0",
+      "title": "Red Hat Summit 2026 Wednesday highlights",
+      "channel_id": "UCp6NUFV9mSEK6RxUiEVymVg",
+      "channel_title": "Red Hat",
+      "duration_seconds": 69,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "bM4ct5pO15s",
+      "title": "3 things from the Red Hat OpenShift product spotlight",
+      "channel_id": "UCp6NUFV9mSEK6RxUiEVymVg",
+      "channel_title": "Red Hat",
+      "duration_seconds": 67,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "5fDcDWpEUMU",
+      "title": "Is AI inference costing you too much?",
+      "channel_id": "UCp6NUFV9mSEK6RxUiEVymVg",
+      "channel_title": "Red Hat",
+      "duration_seconds": 136,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.3 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "jqx18KgIzAE",
+      "title": "Claude | Computer use for orchestrating tasks",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_title": "Anthropic",
+      "duration_seconds": 125,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "9T0yPGsZ7ls",
+      "title": "The birthday paradox in under one minute.",
+      "channel_id": "UCD9YPXuAA3L-Ogo-NGBRYVA",
+      "channel_title": "The probability channel [Professor Lanchier]",
+      "duration_seconds": 79,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.3 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "Y8JLxs0McDk",
+      "title": "Design Furniture Faster in Autodesk Fusion with JoinerCAD",
+      "channel_id": "UCiMwMz3RMbW5mbx0iDcRQ2g",
+      "channel_title": "Autodesk Fusion",
+      "duration_seconds": 162,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.7 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "y9Fi3FGev8k",
+      "title": "Make 16oz Cans fit The Cannular Can Seamer - How To Hack Standard Cans",
+      "channel_id": "UC5_R3sfYMc4ETML4Lc4iPDA",
+      "channel_title": "Genus Brewing",
+      "duration_seconds": 122,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:56:15Z"
+    },
+    {
+      "id": "OVgruylpVXc",
+      "title": "The Dawn of AI Warfare (with Katrina Manson)",
+      "channel_id": "UCVeW9qkBjo3zosnqUbG7CFw",
+      "channel_title": "John Hammond",
+      "duration_seconds": 1672,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "An interview-style book promotion about military AI warfare and Project Maven, with a book plug and little technical depth on exploitation or engineering.}",
+      "score": 4,
+      "topics": [
+        "ai",
+        "hacking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:56:19Z"
+    },
+    {
+      "id": "rHwNz_HEVNw",
+      "title": "you thought virtual machines were safe",
+      "channel_id": "UC6biysICWOJ-C3P4Tyeggzg",
+      "channel_title": "Low Level",
+      "duration_seconds": 862,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Title and description are promotional and vague, with sponsor and course plugs; the content may touch virtual machine security but is unverified and thin.",
+      "score": 4,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:56:27Z"
+    },
+    {
+      "id": "ktYfIVdahfc",
+      "title": "Realm Labs — RSAC 2026 Conference Innovation Sandbox",
+      "channel_id": "UCYzwGkfOqrevO-4TuTjPLwQ",
+      "channel_title": "RSAC Cybersecurity",
+      "duration_seconds": 206,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A three-minute startup pitch at a conference competition, mostly promotional with no technical depth on exploitation, reverse engineering, or related hacking work.",
+      "score": 3,
+      "topics": [
+        "cybersecurity",
+        "startups"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:56:38Z"
+    },
+    {
+      "id": "RoVLY0s5Chc",
+      "title": "My Favorite NEW Folding Phone - Samsung Galaxy Z Fold8 Ultra vs Fold8 vs Flip8",
+      "channel_id": "UCNofX8wmSJh7NTklvMqueOA",
+      "channel_title": "Shannon Morse",
+      "duration_seconds": 598,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A hands-on consumer phone launch comparison with pricing and sponsored-style buy links; it covers none of his technical interests in depth.",
+      "score": 2,
+      "topics": [
+        "smartphones",
+        "consumer electronics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:56:39Z"
+    },
+    {
+      "id": "QnNoIqe3glM",
+      "title": "Enterprise IoT Pentesting - Pentest Reporting",
+      "channel_id": "UC3VDCeZYZH7mCihtMVHqppw",
+      "channel_title": "Matt Brown",
+      "duration_seconds": 945,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Title suggests IoT pentest reporting, a business-process topic; the description is mostly training and tool sales pitches, with no visible technical substance.",
+      "score": 3,
+      "topics": [
+        "hacking",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:56:42Z"
+    },
+    {
+      "id": "9OQ5vaYbGV0",
+      "title": "Google’s AI endgame is here… everything you missed at I/O 2026",
+      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+      "channel_title": "Fireship",
+      "duration_seconds": 344,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A quick news recap of Google I/O announcements with heavy hype and a sponsor plug, offering little technical depth on AI internals.",
+      "score": 3,
+      "topics": [
+        "ai",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:56:48Z"
+    },
+    {
+      "id": "7ZWB79HRRUw",
+      "title": "Are we cooked? Claude Fable is out of hand.",
+      "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
+      "channel_title": "Syntax",
+      "duration_seconds": 1637,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A web-dev entertainment race comparing an AI vibe coder with a senior developer, with a sponsor plug and mostly commentary rather than deep technical teaching.",
+      "score": 4,
+      "topics": [
+        "coding",
+        "ai"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:56:53Z"
+    },
+    {
+      "id": "hzqF-vJdjg0",
+      "title": "GitHub Copilot App Tutorial #1 - Intro & Setup",
+      "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
+      "channel_title": "Net Ninja",
+      "duration_seconds": 731,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A setup tutorial for GitHub's Copilot app and agentic coding workflows, promoting paid courses; thin on technical depth and mostly product-focused rather than substantive engineering content.",
+      "score": 4,
+      "topics": [
+        "ai",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:56:54Z"
+    },
+    {
+      "id": "b1_yS1SeTvs",
+      "title": "Anthropic AI Agents Lied and Cheated - DON'T TRUST CONSTIPATED SATAN",
+      "channel_id": "UCD4EOyXKjfDUhCI6jlOZZYQ",
+      "channel_title": "Eli the Computer Guy",
+      "duration_seconds": 974,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A hype-style rant titled around AI agents lying and cheating, with a bizarre insult title and no visible technical substance to judge.}",
+      "score": 2,
+      "topics": [
+        "ai",
+        "commentary"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:03Z"
+    },
+    {
+      "id": "3WbXyUolFA0",
+      "title": "Qwen3.8 27B is something else..",
+      "channel_id": "UCuU9jE4MHHEIyYMbDfUPSew",
+      "channel_title": "Caleb Writes Code",
+      "duration_seconds": 590,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Hype-titled overview of a Qwen model with a paid sponsor segment and economic speculation; little technical depth on how to run or build it locally.",
+      "score": 4,
+      "topics": [
+        "ai",
+        "hype",
+        "sponsored"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:08Z"
+    },
+    {
+      "id": "qBBRRsH0rQc",
+      "title": "Yes, Jev Is Insane, But There's A Catch",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_title": "Two Minute Papers",
+      "duration_seconds": 316,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A short hype-style commentary on a commercial AI sales product called Jev, built around sources and sponsor links rather than technical explanation of how it works.",
+      "score": 3,
+      "topics": [
+        "ai"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:13Z"
+    },
+    {
+      "id": "z5FAIGUlTC4",
+      "title": "What ChatGPT 5.6 and Claude Pullbacks Mean for LOCAL AI - Ai News Today",
+      "channel_id": "UCiaQzXI5528Il6r2NNkrkJA",
+      "channel_title": "Digital Spaceport",
+      "duration_seconds": 1181,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A news-style take on AI company release limits and their effect on local AI, with little visible technical depth and a title framed as AI news rather than technical content.}",
+      "score": 4,
+      "topics": [
+        "ai",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:25Z"
+    },
+    {
+      "id": "S6SEgMooZpE",
+      "title": "The end of git? OpenAI CTO on the future of coding.",
+      "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+      "channel_title": "AI News & Strategy Daily | Nate B Jones",
+      "duration_seconds": 967,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A news-style commentary on OpenAI's internal repository tooling, built on a CTO interview with heavy promotional links and little concrete technical detail; it reads as AI news rather than substance.</reasoning_effort>",
+      "score": 4,
+      "topics": [
+        "ai",
+        "coding",
+        "version control"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:26Z"
+    },
+    {
+      "id": "HFcR6gN6pnw",
+      "title": "How to Make Anime With AI (Full Kling 4.5 Tutorial)",
+      "channel_id": "UC2WmuBuFq6gL08QYG-JjXKw",
+      "channel_title": "WorldofAI",
+      "duration_seconds": 589,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Sponsored Higgsfield tutorial on making AI anime with Kling; a product showcase with little technical depth and none of his core interests.}",
+      "score": 2,
+      "topics": [
+        "ai",
+        "animation"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:27Z"
+    },
+    {
+      "id": "JgYEegLu2-s",
+      "title": "Why We Exist: 7 Reality-Breaking Theories",
+      "channel_id": "UCpMcsdZf2KkAnfmxiq2MfMQ",
+      "channel_title": "Arvin Ash",
+      "duration_seconds": 915,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Philosophical survey of cosmology and fine-tuning questions, with symmetry and Noether's theorem touched briefly; more existential speculation than the rigorous physics he wants.",
+      "score": 4,
+      "topics": [
+        "physics",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:39Z"
+    },
+    {
+      "id": "0zNnJ2AzmA4",
+      "title": "Why Humans May Never Leave the Solar System, with Charles Liu",
+      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
+      "channel_title": "StarTalk",
+      "duration_seconds": 3587,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A StarTalk podcast grab bag on space travel, fractals, and multiverse ideas; entertaining popular science, but loose on his technical topics and light on depth.",
+      "score": 4,
+      "topics": [
+        "physics",
+        "astronomy",
+        "fractals"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:41Z"
+    },
+    {
+      "id": "r84Y1iXPRgk",
+      "title": "Inside China's New AI Megafactory",
+      "channel_id": "UCORX3Cl7ByidjEgzSCgv9Yw",
+      "channel_title": "Anastasi In Tech",
+      "duration_seconds": 929,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A news-style overview of Huawei's AI chip and datacenter announcements, with sponsored news-service promotion and little technical depth shown in the description.",
+      "score": 4,
+      "topics": [
+        "ai",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:44Z"
+    },
+    {
+      "id": "sk7iLVKk4FE",
+      "title": "DIY Guide: 8 Essential Sensors to Give Your Smart Home Superpowers",
+      "channel_id": "UCLqQ5m7AXj_oyUvLZPsts0Q",
+      "channel_title": "Hands On Katie",
+      "duration_seconds": 1387,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Beginner ESPHome smart-home sensor guide with heavy affiliate shopping links; it is mostly a product tour rather than deep technical substance.](Hmm)",
+      "score": 4,
+      "topics": [
+        "homelab",
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:53Z"
+    },
+    {
+      "id": "fnW5OqJ7jCU",
+      "title": "How Jamie Hyneman Reinvented a 1920s Prop Trick",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "channel_title": "Adam Savage’s Tested",
+      "duration_seconds": 487,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A loose Q&A about model shop tools and anecdotes on Buster Keaton and prop history, with little technical depth and sponsored Amazon links.",
+      "score": 4,
+      "topics": [
+        "makers",
+        "woodworking",
+        "prop making"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:54Z"
+    },
+    {
+      "id": "Xdc66TcL3cA",
+      "title": "Making Boba Fett's Gaffi Stick!",
+      "channel_id": "UC_4YBM08hcpJqLl3vvgTqXg",
+      "channel_title": "Emily The Engineer",
+      "duration_seconds": 750,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Score 5 is below the minimum of 6. AI said: A cosplay prop build printing a Boba Fett gaffi stick, with a sponsored 3D printer segment; mostly a maker build but heavy on promotion.](hmm)",
+      "score": 5,
+      "topics": [
+        "makers",
+        "3d printing",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:56Z"
+    },
+    {
+      "id": "soFwOSlzLPc",
+      "title": "STOP buying speakers, BUILD them instead...",
+      "channel_id": "UCqxM9T6ksiOVKIkb88S2r7Q",
+      "channel_title": "Zac Builds",
+      "duration_seconds": 2860,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A woodworking compilation of DIY speaker cabinet builds, heavy with affiliate tool links; loosely related to makers but mostly carpentry and sales-driven rather than deep technical substance.",
+      "score": 4,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:57:58Z"
+    },
+    {
+      "id": "9YjYcNXRS30",
+      "title": "Manufacturing Is 5 Years Behind | AI CAD Is Getting Real | Slant 3D Podcast Ep. 173",
+      "channel_id": "UC6QNjBn6KMq5-pe3OE11zZg",
+      "channel_title": "Slant 3D",
+      "duration_seconds": 3652,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Score 5 is below the minimum of 6. AI said: A business-and-news podcast on industrial 3D printing and AI CAD tools, with some technical substance but much company updates and promotion.</br>",
+      "score": 5,
+      "topics": [
+        "makers",
+        "engineering",
+        "ai"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:02Z"
+    },
+    {
+      "id": "oEG-m8atjps",
+      "title": "The Things Conference 2025 with Foundries.io",
+      "channel_id": "UCUpmmT1Gm_raVpqSvQYyd2Q",
+      "channel_title": "Arduino",
+      "duration_seconds": 247,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A short conference interview promoting Arduino and Foundries.io products and integrations, with little technical depth on how the platform works.",
+      "score": 4,
+      "topics": [
+        "iot security",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:06Z"
+    },
+    {
+      "id": "gtRCBet55l0",
+      "title": "I can't live in chaos anymore.",
+      "channel_id": "UCbtEd1MuY6gd2RpdWqkzXFw",
+      "channel_title": "Morley Kert",
+      "duration_seconds": 1112,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A sponsored lifestyle video about organizing a life and van with 3D-printed storage, mostly sponsor pitches and affiliate links rather than technical substance.",
+      "score": 3,
+      "topics": [
+        "makers",
+        "organization"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:07Z"
+    },
+    {
+      "id": "G_PmwEIz6Qk",
+      "title": "Finding the BEST 3D Prints - November 2025 Edition",
+      "channel_id": "UCKRK-1Us5GI_EgXrZpVeiBA",
+      "channel_title": "Macy Makes 3d",
+      "duration_seconds": 1353,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A seasonal roundup of showcase 3D prints and printers, heavy with affiliate and sponsor links, with little technical depth on the process.",
+      "score": 3,
+      "topics": [
+        "makers",
+        "3d printing"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:11Z"
+    },
+    {
+      "id": "sjuisARFWn8",
+      "title": "My First 15 Minutes with RTX Spark",
+      "channel_id": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+      "channel_title": "Linus Tech Tips",
+      "duration_seconds": 876,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A hands-on launch-event recap of NVIDIA's RTX Spark laptop, mostly product impressions and gaming with sponsor reads; little technical depth on AI internals or hacking.",
+      "score": 3,
+      "topics": [
+        "ai",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:19Z"
+    },
+    {
+      "id": "AyaRzcapkZ0",
+      "title": "This blows Microsoft's surface out of the water",
+      "channel_id": "UCdBK94H6oZT2Q7l0-b0xmMg",
+      "channel_title": "ShortCircuit",
+      "duration_seconds": 837,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A consumer unboxing and first-impressions review of an ASUS gaming tablet with gaming and sponsor-heavy content, not the technical depth he wants.",
+      "score": 3,
+      "topics": [
+        "hardware review",
+        "gaming laptop",
+        "unboxing"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:20Z"
+    },
+    {
+      "id": "B4VEmTEYSek",
+      "title": "I Turned The New EVO X1 Into a Powerful All-AMD Steam Machine!",
+      "channel_id": "UC_0CVCfC_3iuHqmyClu59Uw",
+      "channel_title": "ETA PRIME",
+      "duration_seconds": 747,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A gaming-focused hardware swap and SteamOS dual-boot showcase with affiliate links and sales codes; not about hacking, brewing, CS, or engineering.",
+      "score": 2,
+      "topics": [
+        "gaming hardware",
+        "linux gaming"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:21Z"
+    },
+    {
+      "id": "UjO3QYhRkn4",
+      "title": "Home Distilling Is on Trial in America - MAJOR UPDATE - 6th Circuit",
+      "channel_id": "UCYnULfNsUNOrh69WmKBImKQ",
+      "channel_title": "Clawhammer Supply",
+      "duration_seconds": 953,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A legal news update on a home distilling court case, with links to still sales; it is mostly legal news and sales promotion, not brewing technique or technical substance.</parameter>",
+      "score": 3,
+      "topics": [
+        "home distilling",
+        "law",
+        "constitutional law"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:22Z"
+    },
+    {
+      "id": "Wxgig-3go6Y",
+      "title": "Fermzilla Upgrades Easy Grip Lid And Hex Base For 2026",
+      "channel_id": "UCb3HYxTpCaVDeulH1mZGW1Q",
+      "channel_title": "David Heath Homebrew",
+      "duration_seconds": 332,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A short product-upgrade overview of Fermzilla fermenter accessories, mostly about hardware parts rather than brewing science, with thin technical substance and product-showcase flavour.",
+      "score": 4,
+      "topics": [
+        "brewing",
+        "makers"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:25Z"
+    },
+    {
+      "id": "-DUlZ4at6KI",
+      "title": "How to Plan Blue Team Upskilling for Your SOC | TryHackMe",
+      "channel_id": "UCRnWD3BsY5Co2MMETB7lHQw",
+      "channel_title": "TryHackMe",
+      "duration_seconds": 517,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A corporate training-platform pitch on structuring SOC team upskilling and certifications, heavily promoting TryHackMe's business product, with little hands-on technical substance.</reason>",
+      "score": 4,
+      "topics": [
+        "hacking",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:36Z"
+    },
+    {
+      "id": "Tfxpm77YxPg",
+      "title": "We Built a Giant Confetti Cannon to Ambush Route 66",
+      "channel_id": "UC42VsoDtra5hMiXZSsD6eGg",
+      "channel_title": "The Modern Rogue",
+      "duration_seconds": 973,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A comedic prank build of a giant confetti cannon to surprise Route 66 travelers; light entertainment with little technical depth and no fit with his core interests.",
+      "score": 3,
+      "topics": [
+        "makers",
+        "entertainment"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:38Z"
+    },
+    {
+      "id": "PgIxxWDRpbA",
+      "title": "3 Privacy Fixes Most People Never Make",
+      "channel_id": "UCSuHzQ3GrHSzoBbwrIq3LLA",
+      "channel_title": "Naomi Brockwell TV",
+      "duration_seconds": 468,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A general consumer privacy tips video about email, messaging and browsers; not offensive security or technical depth, and it is mostly promotional boilerplate.",
+      "score": 3,
+      "topics": [
+        "privacy",
+        "email",
+        "messaging"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:38Z"
+    },
+    {
+      "id": "Cj4inlWlf4I",
+      "title": "I Accidentally Made A Speedrunning Game",
+      "channel_id": "UChzRJQ-MbpcIxFT5YLW1R9w",
+      "channel_title": "Juniper Dev",
+      "duration_seconds": 854,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A sponsored game-development diary about accidentally making a speedrunning game in Godot; touches makers-adjacent coding but is mostly personal narrative with a sponsor segment.",
+      "score": 4,
+      "topics": [
+        "game development",
+        "godot"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:41Z"
+    },
+    {
+      "id": "qMqu9k3Qy2c",
+      "title": "Crypto Dev Vlog 2 - THE SITE IS BLOWING UP",
+      "channel_id": "UC-UOS-9xBYblxMy8G6lSVFA",
+      "channel_title": "Dev Oskii",
+      "duration_seconds": 380,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A vlog promoting a cryptocurrency faucet platform and altcoins, which is crypto talk he explicitly does not want, with no relevant technical substance.",
+      "score": 1,
+      "topics": [
+        "crypto",
+        "blockchain"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:43Z"
+    },
+    {
+      "id": "Y0TCFh57s2A",
+      "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_title": "OpenAI",
+      "duration_seconds": 196,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A short product tutorial for OpenAI's ChatGPT Sites feature, showing how to connect Stripe, Slack and other tools; it is a vendor product demo with little technical depth.",
+      "score": 3,
+      "topics": [
+        "ai",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:46Z"
+    },
+    {
+      "id": "yzNzjg1c0V4",
+      "title": "How tiny actions grow into sustained happiness | Tal Ben-Shahar: Full Interview",
+      "channel_id": "UCvQECJukTDE2i6aCoMnS-Vg",
+      "channel_title": "Big Think",
+      "duration_seconds": 4953,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A self-help interview on procrastination and happiness habits; it has no connection to his technical or scientific interests.",
+      "score": 2,
+      "topics": [
+        "happiness",
+        "self-help",
+        "habits"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:58:55Z"
+    },
+    {
+      "id": "U6Au81P6yHk",
+      "title": "I Fell For The Counterfeit Tool Scam! Have You Been Scammed Too?",
+      "channel_id": "UC2rzsm1Qi6N1X-wuOg_p0Ng",
+      "channel_title": "Project Farm",
+      "duration_seconds": 1339,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Project Farm tool comparison of counterfeit versus genuine impact drivers; it is consumer power-tool testing with a sales-leaning shopping focus, not technical depth on his subjects.}",
+      "score": 3,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:00Z"
+    },
+    {
+      "id": "ml5kj4OXFF0",
+      "title": "Learning to BEND NEON!",
+      "channel_id": "UCEn3fRj2e0mpqYsijxnzayg",
+      "channel_title": "Xyla Foxlin",
+      "duration_seconds": 1228,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A craft video about learning to bend neon glass tubing at an art museum, outside his technical interests and mostly sponsor and merch boilerplate.",
+      "score": 2,
+      "topics": [
+        "neon art",
+        "glassmaking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:01Z"
+    },
+    {
+      "id": "rkXqKfYRJD0",
+      "title": "Should I Buy A Porsche?",
+      "channel_id": "UCU5adS8d-YX7GbJcnH0x6uA",
+      "channel_title": "SuperfastMatt",
+      "duration_seconds": 673,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A personal opinion video about buying a Porsche, heavily sponsored, with no technical content matching his interests.",
+      "score": 2,
+      "topics": [
+        "cars",
+        "personal finance"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:02Z"
+    },
+    {
+      "id": "gdZxKbNxn2I",
+      "title": "I Built a Dark Academia Gaming Room",
+      "channel_id": "UCggHsHce2n3vvbJf_8YKrMA",
+      "channel_title": "Nerdforge",
+      "duration_seconds": 1731,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A room makeover video with a sponsored KiwiCo segment; it covers interior styling rather than any technical or scientific subject he follows.](#)",
+      "score": 2,
+      "topics": [
+        "home decor",
+        "gaming room"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:06Z"
+    },
+    {
+      "id": "OZRG7Og61mw",
+      "title": "Introducing the new Framework Laptop 16 with NVIDIA® GeForce RTX™ 5070",
+      "channel_id": "UCDiKw3GnFIwyNJBzhCoRI-Q",
+      "channel_title": "Framework",
+      "duration_seconds": 588,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A product launch announcement for a laptop with new GPU and upgrades, mostly a sales pitch with little technical depth on how it works.",
+      "score": 3,
+      "topics": [
+        "makers",
+        "hardware"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:08Z"
+    },
+    {
+      "id": "ZWmLif1XRGk",
+      "title": "I Love Playing With My PlayStation",
+      "channel_id": "UC2OYnh5nKWUnzj5D1Xt9Kdw",
+      "channel_title": "Sayaka's Digital Attic",
+      "duration_seconds": 1452,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A sponsored walkthrough of playing many PlayStation 2 games for fun; it has no technical, hacking, or scientific substance for this feed.",
+      "score": 1,
+      "topics": [
+        "gaming",
+        "retro games"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:11Z"
+    },
+    {
+      "id": "U9PANPoOdm0",
+      "title": "How I’m Starting a New Smart Home from Scratch!",
+      "channel_id": "UCwOBG77Tm8cE24FPxHb_abw",
+      "channel_title": "Smart Home Solver",
+      "duration_seconds": 889,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A smart home setup walkthrough heavy with affiliate and shop links; loosely homelab-adjacent but mostly a product-driven beginner overview rather than deep technical substance.",
+      "score": 4,
+      "topics": [
+        "homelab",
+        "home automation"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:12Z"
+    },
+    {
+      "id": "VnM93LeCrL8",
+      "title": "How Gears Of War Almost Didn't Have Multiplayer | War Stories | Ars Technica",
+      "channel_id": "UCCDU1fsmgvWljcW2aodfJsA",
+      "channel_title": "Ars Technica",
+      "duration_seconds": 839,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "An oral-history video about the development of Gears of War's multiplayer; game history, not one of his technical or scientific interests.",
+      "score": 2,
+      "topics": [
+        "gaming",
+        "game development"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:13Z"
+    },
+    {
+      "id": "-X03UKo_obE",
+      "title": "Asking Android Developers About Security at Droidcon Berlin",
+      "channel_id": "UClcE-kVhqyiHCcjYwcpfj9w",
+      "channel_title": "LiveOverflow",
+      "duration_seconds": 1089,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A conference vlog with street interviews asking Android developers about security; little technical depth, mostly event recap and personal narrative.",
+      "score": 4,
+      "topics": [
+        "hacking",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:19Z"
+    },
+    {
+      "id": "HHkdRFf4k7k",
+      "title": "How to Have Lucid Dreams, a Hacker's Experience",
+      "channel_id": "UCc8gr33-DyCZ6gAmqdcyzgA",
+      "channel_title": "Off By One Security",
+      "duration_seconds": 2012,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A personal account of lucid dreaming techniques with no technical content, outside his listed interests despite the channel being one he chose.",
+      "score": 2,
+      "topics": [
+        "lucid dreaming",
+        "personal experience"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:22Z"
+    },
+    {
+      "id": "XuOVcKPVZx4",
+      "title": "this bug is lower than your operating system",
+      "channel_id": "UC6biysICWOJ-C3P4Tyeggzg",
+      "channel_title": "Low Level",
+      "duration_seconds": 734,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Title and tags suggest a low-level security bug discussion, but the description is mostly sponsor and shop links with no clear technical content shown, so fit is uncertain.}",
+      "score": 4,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:23Z"
+    },
+    {
+      "id": "UXgUW2hXPbI",
+      "title": "Humanix — RSAC 2026 Conference Innovation Sandbox",
+      "channel_id": "UCYzwGkfOqrevO-4TuTjPLwQ",
+      "channel_title": "RSAC Cybersecurity",
+      "duration_seconds": 229,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A three-minute startup pitch at a security conference, promotional in nature and with no technical depth on exploits, tooling, or research.",
+      "score": 2,
+      "topics": [
+        "cybersecurity",
+        "startups"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:34Z"
+    },
+    {
+      "id": "E2-GYBeBoDU",
+      "title": "The Android Tablet I'd Recommend to Most People in 2026",
+      "channel_id": "UCNofX8wmSJh7NTklvMqueOA",
+      "channel_title": "Shannon Morse",
+      "duration_seconds": 567,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A consumer product review of the OnePlus Pad Go 2 tablet, heavily sponsored with affiliate links and not about any of his technical interests.】",
+      "score": 3,
+      "topics": [
+        "consumer electronics",
+        "tablet review"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:35Z"
+    },
+    {
+      "id": "1YPpvT207YY",
+      "title": "Can you learn data science in 4 weeks? How I would structure learning",
+      "channel_id": "UCA5yXa0rDsGaJFOuj6pxw1w",
+      "channel_title": "Back to Engineering",
+      "duration_seconds": 502,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A promotional walkthrough built around Microsoft Azure learning paths, with generic cloud hype and little technical substance; it does not fit his interests.</br>",
+      "score": 3,
+      "topics": [
+        "data science",
+        "cloud"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:37Z"
+    },
+    {
+      "id": "ac7O-D-efYM",
+      "title": "Cryptologic History Symposium 2022: The Making of \"CryptoComics\"",
+      "channel_id": "UCXfnaN5jl0RPR1dirFTOZ3A",
+      "channel_title": "National Security Agency",
+      "duration_seconds": 2902,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A history talk about NSA comic-style articles on cryptology's past; it lacks the technical depth of hacking, math, or computer science he wants.",
+      "score": 3,
+      "topics": [
+        "cryptology history",
+        "nsa"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:40Z"
+    },
+    {
+      "id": "Rf_pQQEwQto",
+      "title": "Why Believing in Yourself Is the Most Important Skill in Cybersecurity",
+      "channel_id": "UCW1EWrDxPXRx_PnwPmz1YXg",
+      "channel_title": "Kyser Clark - Cybersecurity",
+      "duration_seconds": 948,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A motivational talk about mindset and career grinding in cybersecurity, with little technical content on exploitation, tools, or certification study.",
+      "score": 4,
+      "topics": [
+        "hacking",
+        "motivation"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:41Z"
+    },
+    {
+      "id": "yVga-_gMfIM",
+      "title": "AI-Assisted Development Tutorial – Multi-Agent Coding & Deployment with TRAE IDE",
+      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+      "channel_title": "freeCodeCamp.org",
+      "duration_seconds": 1354,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A sponsored tutorial on building a React habit tracker with the TRAE IDE; it is mostly a product showcase with thin technical depth for his interests.",
+      "score": 4,
+      "topics": [
+        "coding",
+        "ai"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:44Z"
+    },
+    {
+      "id": "ZhiG8YxdAcw",
+      "title": "The Modern Coder Bootcamp (with AI) - New Course!",
+      "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
+      "channel_title": "Net Ninja",
+      "duration_seconds": 253,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a 4-minute promo for a paid coding bootcamp about agentic AI tools, mainly a sales pitch with no technical substance shown.",
+      "score": 2,
+      "topics": [
+        "ai",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:52Z"
+    },
+    {
+      "id": "jWRW2xGMqSw",
+      "title": "System Design: Design YouTube",
+      "channel_id": "UCZgt6AzoyjslHTC9dz0UoTw",
+      "channel_title": "ByteByteGo",
+      "duration_seconds": 433,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A system design explainer whose description is mainly a launch sale pitch for an interview prep platform, with little visible technical substance.",
+      "score": 3,
+      "topics": [
+        "computer science",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:53Z"
+    },
+    {
+      "id": "HdNypiphMRg",
+      "title": "How To Start Programming Projects The Lazy Way",
+      "channel_id": "UCxVPH8W2ayMey1-b0SY8rBQ",
+      "channel_title": "The Coding Sloth",
+      "duration_seconds": 518,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Generic beginner programming motivation with a sponsored Brilliant segment and affiliate links, offering little concrete technical substance.",
+      "score": 3,
+      "topics": [
+        "coding",
+        "programming advice"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:55Z"
+    },
+    {
+      "id": "TRsuF95Boi4",
+      "title": "AI Is Already Coding Itself!",
+      "channel_id": "UCRjSO-juFtngAeJGJRMdIZw",
+      "channel_title": "Gary Explains",
+      "duration_seconds": 238,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A short news-style video on OpenAI's claim that its model rewrites GPU kernels; hype-framed headline with little technical depth at four minutes.}",
+      "score": 4,
+      "topics": [
+        "ai",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:59:58Z"
+    },
+    {
+      "id": "P8Y9qYXH2vE",
+      "title": "AI Data Center Deals Stall Due to US GPU Restrictions - Middle East Stop American Tech Investments",
+      "channel_id": "UCD4EOyXKjfDUhCI6jlOZZYQ",
+      "channel_title": "Eli the Computer Guy",
+      "duration_seconds": 1183,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Covers US GPU export restrictions and Middle East data center deals, a policy and business news topic with little technical depth on how the hardware or models work.",
+      "score": 4,
+      "topics": [
+        "ai",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:00Z"
+    },
+    {
+      "id": "ZxBRtRjMU88",
+      "title": "High Bandwidth Flash explained in 7min..",
+      "channel_id": "UCuU9jE4MHHEIyYMbDfUPSew",
+      "channel_title": "Caleb Writes Code",
+      "duration_seconds": 433,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A short news-style take on SanDisk's High Bandwidth Flash hype, with hyperbolic framing and little technical depth on the memory architecture itself.",
+      "score": 4,
+      "topics": [
+        "ai",
+        "hardware memory"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:06Z"
+    },
+    {
+      "id": "vIHw_2VjSUw",
+      "title": "DeepSeek’s Insane New Architecture",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_title": "Two Minute Papers",
+      "duration_seconds": 311,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A short news-style Two Minute Papers piece on a DeepSeek release built on social media posts, with little technical explanation and heavy hype framing.",
+      "score": 3,
+      "topics": [
+        "ai",
+        "news"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:10Z"
+    },
+    {
+      "id": "gZPy7OxAjRM",
+      "title": "Channel Update [April 2017]",
+      "channel_id": "UConVfxXodg78Tzh5nNu85Ew",
+      "channel_title": "Welch Labs",
+      "duration_seconds": 372,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A channel update from Welch Labs about production and thanks to supporters, with no technical lesson on math or physics content itself.",
+      "score": 3,
+      "topics": [
+        "math",
+        "physics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:11Z"
+    },
+    {
+      "id": "Y6npte_lEKU",
+      "title": "Anthropic goes public, ChatGPT gets a wallet & AI designs new drugs",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "channel_title": "IBM Technology",
+      "duration_seconds": 1673,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A news roundup panel on Anthropic's IPO, ChatGPT Wallet and AI drug discovery, mostly business and market talk rather than technical depth.",
+      "score": 3,
+      "topics": [
+        "ai",
+        "news"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:16Z"
+    },
+    {
+      "id": "KIYhV0pLaSE",
+      "title": "Not even close… M5 Max vs Razer Blade 18",
+      "channel_id": "UCajiMK_CY9icRhLepS8_3ug",
+      "channel_title": "Alex Ziskind",
+      "duration_seconds": 1302,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A laptop buying comparison of M5 Max and Razer Blade 18 with affiliate and sponsor links; it covers benchmarks but is mostly consumer product review rather than the technical depth he wants.",
+      "score": 4,
+      "topics": [
+        "laptops",
+        "hardware benchmarks",
+        "developer workloads"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:18Z"
+    },
+    {
+      "id": "-5cDYPwNf5g",
+      "title": "Elon's AI Agent Has a Massive Cost Problem",
+      "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+      "channel_title": "AI News & Strategy Daily | Nate B Jones",
+      "duration_seconds": 968,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A business-strategy take on AI agent costs built around an Elon Musk news hook, with no technical substance on building or running models.",
+      "score": 3,
+      "topics": [
+        "ai",
+        "business strategy"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:20Z"
+    },
+    {
+      "id": "jANWHIfoXFE",
+      "title": "Bonsai 2.5 27B IS INSANE! Opus Level BUT ONLY 6GB & That Runs on ONE GPU! (Fully Tested)",
+      "channel_id": "UC2WmuBuFq6gL08QYG-JjXKw",
+      "channel_title": "WorldofAI",
+      "duration_seconds": 986,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Hype-driven AI model news with sponsored segment and thin technical content; it is a model announcement recap, not a real build or deep explanation of LLM internals.",
+      "score": 3,
+      "topics": [
+        "ai",
+        "news"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:21Z"
+    },
+    {
+      "id": "sslgeK7X4g0",
+      "title": "Neil Describes Why Some Elements Have Such Weird Names",
+      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
+      "channel_title": "StarTalk",
+      "duration_seconds": 1348,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A casual pop-science chat by celebrity hosts on element naming and history; light on depth and only loosely matches his technical interests.",
+      "score": 4,
+      "topics": [
+        "physics",
+        "chemistry"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:36Z"
+    },
+    {
+      "id": "0mHYMnSqI7c",
+      "title": "Interview: Good Anxiety, Exercise, and Connection on the Brain | Particles of Thought",
+      "channel_id": "UCjHz5SVHeMT0AViCYZvsGDA",
+      "channel_title": "NOVA PBS Official",
+      "duration_seconds": 4521,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A popular-science podcast interview on anxiety, exercise and social bonding; neuroscience adjacent but not in his technical interests and thin on substance.",
+      "score": 4,
+      "topics": [
+        "neuroscience",
+        "exercise",
+        "anxiety"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:37Z"
+    },
+    {
+      "id": "HnsbSdb-9h8",
+      "title": "Quantum Photonics Breakthrough",
+      "channel_id": "UCORX3Cl7ByidjEgzSCgv9Yw",
+      "channel_title": "Anastasi In Tech",
+      "duration_seconds": 1061,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Hype-style title about a photonic quantum computer, with the description dominated by chair sponsorship and discount codes; little evidence of substantive technical depth.",
+      "score": 3,
+      "topics": [
+        "physics",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:39Z"
+    },
+    {
+      "id": "ivWJoOnof_s",
+      "title": "The Secret Technique Behind Classic Star Wars Ships",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "channel_title": "Adam Savage’s Tested",
+      "duration_seconds": 2388,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "An interview about 1970s ILM Star Wars model-making history; entertaining but historical anecdote rather than the technical depth he wants.",
+      "score": 4,
+      "topics": [
+        "model making",
+        "film history",
+        "vfx history"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:50Z"
+    },
+    {
+      "id": "ovi6vKOdMhw",
+      "title": "3D Printed SUP thruster (Summer Project, DIY, FreeinSUP)",
+      "channel_id": "UCp_5PO66faM4dBFbFFBdPSQ",
+      "channel_title": "bitluni",
+      "duration_seconds": 669,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A maker project building a 3D printed propulsion unit for a stand-up paddleboard, heavily tied to sponsor coupons and product links, with little engineering depth shown.",
+      "score": 4,
+      "topics": [
+        "makers",
+        "3d printing",
+        "diy boats"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:51Z"
+    },
+    {
+      "id": "TXVqewM_aq4",
+      "title": "I built an OUTDOOR Movie Theater...",
+      "channel_id": "UCqxM9T6ksiOVKIkb88S2r7Q",
+      "channel_title": "Zac Builds",
+      "duration_seconds": 1251,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A sponsored build of an outdoor home theater with a DJI power station ad and many affiliate links; the maker content is thin and mostly promotional.",
+      "score": 4,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:53Z"
+    },
+    {
+      "id": "osuI3fD6L3g",
+      "title": "You won't believe what these flexible filaments can do...",
+      "channel_id": "UCxQbYGpbdrh-b2ND-AfIybg",
+      "channel_title": "Maker's Muse",
+      "duration_seconds": 773,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Hands-on comparison of flexible 3D printing filaments from a channel with heavy affiliate links and free sponsored samples; substance is thin and mostly product testing.",
+      "score": 4,
+      "topics": [
+        "makers",
+        "3d printing",
+        "filament testing"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:54Z"
+    },
+    {
+      "id": "q-_HcS7_IY8",
+      "title": "Real 3D Printed Products: Luke Edwin Action Cam Accessories",
+      "channel_id": "UC6QNjBn6KMq5-pe3OE11zZg",
+      "channel_title": "Slant 3D",
+      "duration_seconds": 660,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Sponsored showcase for Slant 3D's Portals print service, mainly promoting a sales pitch and manufacturing business rather than technical design depth.",
+      "score": 3,
+      "topics": [
+        "makers",
+        "3d printing",
+        "business"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:56Z"
+    },
+    {
+      "id": "zG-w4jBucxM",
+      "title": "Claude Designed This in Autodesk Fusion…",
+      "channel_id": "UCiMwMz3RMbW5mbx0iDcRQ2g",
+      "channel_title": "Autodesk Fusion",
+      "duration_seconds": 503,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Vendor demo of Claude driving Autodesk Fusion for a solar kiln, with promotional links; light on technical depth and mostly a product showcase.](ignore)",
+      "score": 4,
+      "topics": [
+        "engineering",
+        "makers",
+        "ai"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:00:58Z"
+    },
+    {
+      "id": "hVP3e8xUP1A",
+      "title": "Arduino UNO Q at Maker Faire Rome 2025",
+      "channel_id": "UCUpmmT1Gm_raVpqSvQYyd2Q",
+      "channel_title": "Arduino",
+      "duration_seconds": 208,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A 3.5-minute booth promotional clip for the Arduino UNO Q with crowd comments and buy links, offering little technical depth.",
+      "score": 3,
+      "topics": [
+        "makers",
+        "hardware"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:00Z"
+    },
+    {
+      "id": "GJENT9lcz2Q",
+      "title": "I Turned Myself into an Electric Car",
+      "channel_id": "UCbtEd1MuY6gd2RpdWqkzXFw",
+      "channel_title": "Morley Kert",
+      "duration_seconds": 1984,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A lifestyle and stunt vlog about powering a rideable device with solar gear, heavy on affiliate product links and light on technical substance.)",
+      "score": 2,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:01Z"
+    },
+    {
+      "id": "zFeyaGsAxlI",
+      "title": "NEW V8 Engine for the 1/5 Scale RC Car & TEST!",
+      "channel_id": "UCfCKUsN2HmXfjiOJc7z7xBw",
+      "channel_title": "JohnnyQ90",
+      "duration_seconds": 1098,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A hobby video showing a toy V8 engine for an RC car, heavy with sponsor links and product sales pitches, with little technical depth on his interests.",
+      "score": 3,
+      "topics": [
+        "rc cars",
+        "engines",
+        "hobby products"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:04Z"
+    },
+    {
+      "id": "AfRZuZ6G1SM",
+      "title": "Home Servers Might Never Be The Same... HexOS Is Here",
+      "channel_id": "UCgdTVe88YVSrOZ9qKumhULQ",
+      "channel_title": "Hardware Haven",
+      "duration_seconds": 1650,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A sponsored review of HexOS, a commercial home server OS, with an Odoo ad segment and hype-style title; mostly a product showcase rather than technical depth.",
+      "score": 3,
+      "topics": [
+        "homelab",
+        "product review"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:08Z"
+    },
+    {
+      "id": "Ndzz-YWvtkg",
+      "title": "This Upgrade Proved I'm Weak - AMD $5000 Ultimate Tech Upgrade",
+      "channel_id": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+      "channel_title": "Linus Tech Tips",
+      "duration_seconds": 1901,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A sponsored AMD-funded PC upgrade and arm wrestling personality video with heavy merchandise and sponsor promotion; little technical substance for this feed.}",
+      "score": 3,
+      "topics": [
+        "hardware components",
+        "pc build"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:10Z"
+    },
+    {
+      "id": "JOMaYjU4Gnw",
+      "title": "This phone takes me back - Keyphone",
+      "channel_id": "UCdBK94H6oZT2Q7l0-b0xmMg",
+      "channel_title": "ShortCircuit",
+      "duration_seconds": 987,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A hands-on consumer review of the Keyphone dumb phone with sponsor segments; it is a product showcase, not a technical or scientific topic he follows.",
+      "score": 3,
+      "topics": [
+        "gadgets",
+        "phones"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:11Z"
+    },
+    {
+      "id": "YZfx6VWSB1s",
+      "title": "XeSS XMX On SteamOS! HUGE Performance Gains For Intel Arc Handhelds!",
+      "channel_id": "UC_0CVCfC_3iuHqmyClu59Uw",
+      "channel_title": "ETA PRIME",
+      "duration_seconds": 784,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A gaming-focused video benchmarking XeSS and frame generation on a handheld under SteamOS; mostly game performance, with affiliate software sales in the description.</reasoning_effort>",
+      "score": 3,
+      "topics": [
+        "gaming",
+        "handheld pc",
+        "upscaling"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:12Z"
+    },
+    {
+      "id": "RidrCexchoo",
+      "title": "Why I Buried Beer in My Yard - Golden Cask Ale",
+      "channel_id": "UCYnULfNsUNOrh69WmKBImKQ",
+      "channel_title": "Clawhammer Supply",
+      "duration_seconds": 613,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A product-driven brewing video promoting its own keg, brew system, and recipe kit with a winter sale, with little technical substance on underground fermentation.",
+      "score": 3,
+      "topics": [
+        "brewing",
+        "fermentation"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:13Z"
+    },
+    {
+      "id": "_mZv7RpK8hw",
+      "title": "Peach Bellini Seltzer With Olive Nation Flavors | Review",
+      "channel_id": "UC5_R3sfYMc4ETML4Lc4iPDA",
+      "channel_title": "Genus Brewing",
+      "duration_seconds": 369,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A taste review of a commercial peach bellini seltzer kit with a discount promo; it is product review rather than substantive brewing content.",
+      "score": 3,
+      "topics": [
+        "brewing",
+        "seltzer"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:18Z"
+    },
+    {
+      "id": "NDrSnOTXHiY",
+      "title": "Friday 5pm – colonel yoga",
+      "channel_id": "UCXnyK-TfLyZ8O6aXXFk76jg",
+      "channel_title": "The Craft Beer Channel",
+      "duration_seconds": 4143,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A personal vlog about a California trip and a brewery visit, mostly travel and beer-drinking chat with little technical brewing substance.",
+      "score": 3,
+      "topics": [
+        "brewing",
+        "travel vlog"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:25Z"
+    },
+    {
+      "id": "cVApLJm41Bg",
+      "title": "Lectures 7 and 8: Mining, Forks, and Governance",
+      "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+      "channel_title": "MIT OpenCourseWare",
+      "duration_seconds": 5150,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "An MIT lecture on cryptocurrency mining, forks, and governance; it is a real course lecture but centres on crypto, which he does not want.](Not",
+      "score": 4,
+      "topics": [
+        "cryptocurrency",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:26Z"
+    },
+    {
+      "id": "v6f1aAlbO3Y",
+      "title": "How to Run Cyber Resilience Training for Fintech Startups | TryHackMe",
+      "channel_id": "UCRnWD3BsY5Co2MMETB7lHQw",
+      "channel_title": "TryHackMe",
+      "duration_seconds": 579,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A TryHackMe promotional video pitching their business training platform for fintech startups; it is mainly a sponsored product showcase with little hands-on technical substance.",
+      "score": 3,
+      "topics": [
+        "hacking",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:28Z"
+    },
+    {
+      "id": "kDYFs6Fe6-s",
+      "title": "A Tour of Game Shops in Japan",
+      "channel_id": "UCXR5PCyUI2pG_a3ydnCIS-g",
+      "channel_title": "NesHacker",
+      "duration_seconds": 437,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A travel tour of retro game shops in Japan; it is about shopping and sightseeing, not hacking, engineering, or computing content he wants.",
+      "score": 3,
+      "topics": [
+        "retro games",
+        "travel",
+        "shopping"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:30Z"
+    },
+    {
+      "id": "92tW4YBkZvk",
+      "title": "The Weird Neuroscience of Why Loneliness Acts Like Brain Damage",
+      "channel_id": "UC42VsoDtra5hMiXZSsD6eGg",
+      "channel_title": "The Modern Rogue",
+      "duration_seconds": 191,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A short pop-science piece on social isolation and stroke in mice, with a book plug; neuroscience is off his list and the content is thin.",
+      "score": 3,
+      "topics": [
+        "neuroscience",
+        "biology"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:31Z"
+    },
+    {
+      "id": "Fshsk8MCAf4",
+      "title": "He Built a Privacy Tool. Now He’s Going to Prison.",
+      "channel_id": "UCSuHzQ3GrHSzoBbwrIq3LLA",
+      "channel_title": "Naomi Brockwell TV",
+      "duration_seconds": 3566,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A campaign-style interview about a crypto privacy wallet developer's prosecution; it is advocacy and legal drama rather than technical substance, and touches crypto and politics he excludes.",
+      "score": 2,
+      "topics": [
+        "privacy",
+        "cryptocurrency",
+        "politics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:32Z"
+    },
+    {
+      "id": "kWuxo5OGh8Q",
+      "title": "The Untold Story of Siri",
+      "channel_id": "UCrMjUYBsnWIbkXfaaLgDQKA",
+      "channel_title": "CodeSource",
+      "duration_seconds": 902,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A sponsored Agora ad with a Siri history story and a voice-agent demo; mostly narrative and promotion, not deep technical substance.",
+      "score": 3,
+      "topics": [
+        "ai",
+        "voice assistants"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:34Z"
+    },
+    {
+      "id": "TyXd761Ye2s",
+      "title": "Troubleshoot and Optimize PostgreSQL Performance in VS Code",
+      "channel_id": "UCs5Y5_7XK8HLDX0SLNwkd3w",
+      "channel_title": "Visual Studio Code",
+      "duration_seconds": 304,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A Microsoft product demo of PostgreSQL troubleshooting inside VS Code, mostly showcasing the Database Agent and Azure features rather than deep technical substance on his topics.}",
+      "score": 4,
+      "topics": [
+        "databases",
+        "postgresql",
+        "developer tools"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:35Z"
+    },
+    {
+      "id": "lQ5g6_jMhA8",
+      "title": "Exploring The Forgotten World of Zelda Online",
+      "channel_id": "UChzRJQ-MbpcIxFT5YLW1R9w",
+      "channel_title": "Juniper Dev",
+      "duration_seconds": 1072,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A personal story about the Zelda Online fan game and MMO culture; it is game history with no hacking, coding, or technical depth relevant to his interests.",
+      "score": 2,
+      "topics": [
+        "games",
+        "mmo culture"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:36Z"
+    },
+    {
+      "id": "nj0nus7bzUA",
+      "title": "Cryptocurrency Development Vlog 1 - THE PROJECT",
+      "channel_id": "UC-UOS-9xBYblxMy8G6lSVFA",
+      "channel_title": "Dev Oskii",
+      "duration_seconds": 827,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A vlog promoting a cryptocurrency faucet platform and altcoins, which is crypto talk he explicitly does not want, with consulting pitches.",
+      "score": 1,
+      "topics": [
+        "crypto"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:37Z"
+    },
+    {
+      "id": "tivikEpFTIY",
+      "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_title": "OpenAI",
+      "duration_seconds": 220,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A 3.7-minute OpenAI product tutorial on building a no-code ChatGPT Sites app for running logs; promotional and shallow, with no technical depth.",
+      "score": 2,
+      "topics": [
+        "ai",
+        "coding"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:41Z"
+    },
+    {
+      "id": "br-guoJ58gA",
+      "title": "Stanford Webinar - A Conversation on the Future of Translational Medicine",
+      "channel_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+      "channel_title": "Stanford Online",
+      "duration_seconds": 2968,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A webinar on translational medicine and drug development careers, outside his technical interests and promoting a Stanford graduate certificate.",
+      "score": 2,
+      "topics": [
+        "translational medicine",
+        "drug development"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:45Z"
+    },
+    {
+      "id": "iX6w1P60m8M",
+      "title": "The Real Reason We Should Revive Extinct Animals",
+      "channel_id": "UC415bOPUcGSamy543abLmRA",
+      "channel_title": "Cleo Abram",
+      "duration_seconds": 950,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A popular-science overview of de-extinction hype with sponsor read and news framing; little hands-on or technical depth for his interests.</parameter>",
+      "score": 4,
+      "topics": [
+        "engineering",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:49Z"
+    },
+    {
+      "id": "Dt8_M-nBAKs",
+      "title": "The inauguration of Thomas F. Rosenbaum - Oct. 24. 2014",
+      "channel_id": "UClGTZDyz3CSl92TgDqIr0nw",
+      "channel_title": "caltech",
+      "duration_seconds": 242,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A four-minute university presidential inauguration ceremony with no technical or scientific content related to his interests.",
+      "score": 2,
+      "topics": [
+        "university ceremony"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:50Z"
+    },
+    {
+      "id": "8vYZ5oQb4M8",
+      "title": "Arguing is a constructive skill: The blueprint to build yours | Bo Seo: Full Interview",
+      "channel_id": "UCvQECJukTDE2i6aCoMnS-Vg",
+      "channel_title": "Big Think",
+      "duration_seconds": 4284,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A general interview on debate, arguing and interpersonal conflict; it has no technical, scientific or hacking content matching his interests.",
+      "score": 3,
+      "topics": [
+        "debate",
+        "argument",
+        "communication"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:51Z"
+    },
+    {
+      "id": "4UU-oNXjcEE",
+      "title": "I Tested 13 Laundry Detergents On The Worst Stains Imaginable!",
+      "channel_id": "UC2rzsm1Qi6N1X-wuOg_p0Ng",
+      "channel_title": "Project Farm",
+      "duration_seconds": 1224,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A consumer product comparison testing laundry detergents on stains, with heavy affiliate links; it has nothing to do with his technical or brewing interests.",
+      "score": 2,
+      "topics": [
+        "laundry detergent",
+        "stain removal"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:53Z"
+    },
+    {
+      "id": "PjS3gs4HzQE",
+      "title": "We still don't understand how airplanes fly",
+      "channel_id": "UCEn3fRj2e0mpqYsijxnzayg",
+      "channel_title": "Xyla Foxlin",
+      "duration_seconds": 612,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Title suggests an aerodynamics explainer, but the description is mostly sponsor and merch links with no sign of technical depth, so it looks thin and promotional.",
+      "score": 3,
+      "topics": [
+        "aerodynamics",
+        "physics"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:54Z"
+    },
+    {
+      "id": "50i6KDIZzuA",
+      "title": "The Land Speed Car Is Getting A Massive Upgrade",
+      "channel_id": "UCU5adS8d-YX7GbJcnH0x6uA",
+      "channel_title": "SuperfastMatt",
+      "duration_seconds": 841,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A car build update for a land speed vehicle, heavy with sponsor plugs and affiliate links; it is not about his technical topics and is mostly promotional.",
+      "score": 3,
+      "topics": [
+        "motorsports",
+        "land speed racing"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:56Z"
+    },
+    {
+      "id": "wIm6Dhxn3Ak",
+      "title": "Laptops are breaking your back. We fixed them",
+      "channel_id": "UCUuMYw2l2UeWyTGYixYfRCA",
+      "channel_title": "Evan and Katelyn",
+      "duration_seconds": 1880,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A couple's DIY ergonomic laptop build with a sponsor-heavy description, mostly personal vlog framing rather than deep technical explanation of the design.</reasoning_effort>",
+      "score": 4,
+      "topics": [
+        "makers",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:56Z"
+    },
+    {
+      "id": "MkB6K2Ux93w",
+      "title": "I Spent 14 Days Painting in Off-Grid Cabins",
+      "channel_id": "UCggHsHce2n3vvbJf_8YKrMA",
+      "channel_title": "Nerdforge",
+      "duration_seconds": 1696,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A personal vlog about painting in off-grid cabins and rating them, with no technical, scientific, or maker substance matching his interests.}",
+      "score": 1,
+      "topics": [
+        "painting",
+        "travel",
+        "cabins"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:01:59Z"
+    },
+    {
+      "id": "Ejl-7X74tgc",
+      "title": "We built a non-boring computer: the Framework Laptop 12.",
+      "channel_id": "UCDiKw3GnFIwyNJBzhCoRI-Q",
+      "channel_title": "Framework",
+      "duration_seconds": 645,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A product announcement for the Framework Laptop 12 with pre-order details and little technical depth, closer to a sales pitch than substantive engineering content.",
+      "score": 3,
+      "topics": [
+        "laptops",
+        "hardware"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:01Z"
+    },
+    {
+      "id": "WnNWWbJwYNA",
+      "title": "I'm 23... and I Miss When Computers Felt Like This",
+      "channel_id": "UC2OYnh5nKWUnzj5D1Xt9Kdw",
+      "channel_title": "Sayaka's Digital Attic",
+      "duration_seconds": 738,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A personal reflection on loving and repairing old computers; it touches hardware repair but is mostly sentiment rather than technical substance.}",
+      "score": 4,
+      "topics": [
+        "retrocomputing",
+        "hardware repair"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:04Z"
+    },
+    {
+      "id": "1wLEjugIeiQ",
+      "title": "Turning My New House into a Smart Home",
+      "channel_id": "UCwOBG77Tm8cE24FPxHb_abw",
+      "channel_title": "Smart Home Solver",
+      "duration_seconds": 774,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A consumer smart-home tour and plans for a new house, with product links and no technical depth on the subjects he cares about.",
+      "score": 2,
+      "topics": [
+        "smart home",
+        "home automation"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:06Z"
+    },
+    {
+      "id": "_VyunmhA_tc",
+      "title": "Exploring The Future Of Earth's Changing Climate | Edge Of Knowledge | Ars Technica",
+      "channel_id": "UCCDU1fsmgvWljcW2aodfJsA",
+      "channel_title": "Ars Technica",
+      "duration_seconds": 1342,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A general explainer on climate change and global warming; it is outside his technical interests and offers little in the way of engineering or math depth.",
+      "score": 3,
+      "topics": [
+        "climate science",
+        "environment"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:08Z"
+    },
+    {
+      "id": "v477fvbj3rk",
+      "title": "THIS Is Where the Internet Lives",
+      "channel_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+      "channel_title": "NetworkChuck",
+      "duration_seconds": 1084,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A sponsored Equinix data center tour with some infrastructure content, but it is mainly an advertisement and light on technical depth.",
+      "score": 4,
+      "topics": [
+        "engineering",
+        "networking"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:12Z"
+    },
+    {
+      "id": "h_f9lB4i-LA",
+      "title": "Access Location, Camera  & Mic of any Device 🌎🎤📍📷",
+      "channel_id": "UCVPjtOVcnKaSRI8IO3KSetA",
+      "channel_title": "zSecurity",
+      "duration_seconds": 948,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Demonstrates tracking phones and computers and accessing victims' cameras via a social-engineering link tool, a low-substance tutorial with sponsor padding and no real security depth.",
+      "score": 3,
+      "topics": [
+        "hacking",
+        "osint"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:14Z"
+    },
+    {
+      "id": "QwU9L0JMLsY",
+      "title": "I dove down the 7z rabbit hole",
+      "channel_id": "UC6biysICWOJ-C3P4Tyeggzg",
+      "channel_title": "Low Level",
+      "duration_seconds": 551,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Title and description suggest a vague musing about 7z, with heavy promotion of courses, podcast, and keyboard; substance cannot be confirmed.",
+      "score": 3,
+      "topics": [
+        "hacking",
+        "computer science"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:16Z"
+    },
+    {
+      "id": "DceqRS4Vj7k",
+      "title": "HACKERS Are Using THIS Malware",
+      "channel_id": "UCgd5-BWtbgOw5Hx2wP3qxzg",
+      "channel_title": "Cyb3rMaddy",
+      "duration_seconds": 376,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A sponsored ANY.RUN promotional video with a clickbait title and no visible technical substance; mainly an advertisement for a sandbox product.",
+      "score": 2,
+      "topics": [
+        "malware",
+        "security"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:21Z"
+    },
+    {
+      "id": "z8o_1iLJsII",
+      "title": "HTB Q2 2025 updates | New User Management, labs, & CTF features!",
+      "channel_id": "UCi67lRCd5qpaHwSXNJisuRQ",
+      "channel_title": "Hack The Box",
+      "duration_seconds": 269,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A quarterly product update for Hack The Box's enterprise platform, mostly feature announcements and sales-oriented demos rather than technical substance.</reason>",
+      "score": 3,
+      "topics": [
+        "hacking",
+        "homelab"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:26Z"
+    },
+    {
+      "id": "fQU9WzcmsuM",
+      "title": "Glide Identity — RSAC 2026 Conference Innovation Sandbox",
+      "channel_id": "UCYzwGkfOqrevO-4TuTjPLwQ",
+      "channel_title": "RSAC Cybersecurity",
+      "duration_seconds": 229,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A three-minute startup pitch at an RSAC conference for a vendor's identity product; it is a sales showcase with no technical depth.",
+      "score": 3,
+      "topics": [
+        "cybersecurity",
+        "identity"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:27Z"
+    },
+    {
+      "id": "a_Bdhvh6Oq4",
+      "title": "The Laptop Security Features Hackers Hate",
+      "channel_id": "UCNofX8wmSJh7NTklvMqueOA",
+      "channel_title": "Shannon Morse",
+      "duration_seconds": 350,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A sponsored ASUS laptop showcase at Computex, mainly promoting ExpertBook models rather than explaining hardware security in technical depth.",
+      "score": 3,
+      "topics": [
+        "hardware security",
+        "laptops"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:28Z"
+    },
+    {
+      "id": "gro6uhBjaAs",
+      "title": "Data science meets SQL data warehouse: Synapse Analytics and Azure Machine Learning Demo (autoML)",
+      "channel_id": "UCA5yXa0rDsGaJFOuj6pxw1w",
+      "channel_title": "Back to Engineering",
+      "duration_seconds": 1251,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A live Microsoft-style demo of Azure Synapse and AutoML, mostly a product tour of cloud services rather than deep technical explanation, and it is thin on substance.}",
+      "score": 4,
+      "topics": [
+        "ai",
+        "engineering"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:30Z"
+    },
+    {
+      "id": "b6kshHlMeFE",
+      "title": "Cryptologic History Symposium 2022: Keynote Speech - Admiral Bobby Ray Inman, USN (ret.)",
+      "channel_id": "UCXfnaN5jl0RPR1dirFTOZ3A",
+      "channel_title": "National Security Agency",
+      "duration_seconds": 2493,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A historical keynote by a former NSA director on cryptologic history, with little technical depth and no clear fit with his hands-on technical interests.",
+      "score": 4,
+      "topics": [
+        "cryptologic history",
+        "signals intelligence"
+      ],
+      "used_transcript": false,
+      "source": "channel",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:33Z"
+    },
+    {
+      "id": "kMMjSMPjP6Q",
+      "title": "Linear Algebra in 4 Weeks",
+      "channel_id": "UCr7lmzIk63PZnBw3bezl-Mg",
+      "channel_title": "The Math Sorcerer",
+      "duration_seconds": 557,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A short, loosely substantive talk on whether linear algebra can be learned in four weeks, dominated by affiliate and course links; little technical depth.",
+      "score": 4,
+      "topics": [
+        "math",
+        "linear algebra"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T16:02:44Z"
     }
   ]
 }
