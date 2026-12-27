@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:02:44Z",
+  "updated": "2026-12-27T16:46:03Z",
   "channels": {
     "UC-UOS-9xBYblxMy8G6lSVFA": {
       "title": "Dev Oskii",
@@ -1335,6 +1335,21 @@
       "title": "Math with Professor V",
       "icon": "https://yt3.ggpht.com/jdlv2iVbReM-yKnBSro0RN4VQFptSvhQcfPjFiAgk-ZJ0_JU1n6vhUzz-kC7LF77NDlXq7SjAg=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2026-12-26"
+    },
+    "UC9rTsvTxJnx1DNrDA3Rqa6A": {
+      "title": "Dr. Trefor Bazett",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_lAOi_1eAO-NKrsecIaYKpj05qQlLen6MFoxZv0kp-NWw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-27"
+    },
+    "UCeCIa93CUPmiNg3WfEvbKtA": {
+      "title": "Cache Lack Math & Stats Lectures",
+      "icon": "https://yt3.ggpht.com/xKH_PAnTyGUOxffUrqETJEELDY9-COingteG3jIPEvsSogqNa-GQdPe5nSwYeRouLGvuoiLb=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-27"
+    },
+    "UCs1k4oRD7t95L7jjba1p0KQ": {
+      "title": "Probability and Stochastics for finance",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_kUE80LxpENd35y7KfW0x36YluL1zBhyw_9Mx1OzA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-27"
     }
   }
 }
