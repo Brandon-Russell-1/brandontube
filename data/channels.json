@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:41:18Z",
+  "updated": "2026-12-30T20:09:51Z",
   "channels": {
     "UC-UOS-9xBYblxMy8G6lSVFA": {
       "title": "Dev Oskii",
@@ -1380,6 +1380,16 @@
       "title": "Learn Coding",
       "icon": "https://yt3.ggpht.com/ytc/AIdro_mn9umLrs-t0NhhxsU_5qBaStKYUVQYzVdKsyawKVoh7w=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2026-12-29"
+    },
+    "UC0ZTPkdxlAKf-V33tqXwi3Q": {
+      "title": "HackerSploit",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_k_J7wNcT5Rol4WmhPhxxZVp838zcB1tDhWH2ywfnIZp-o=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-30"
+    },
+    "UCnlOiyTSg6trhaJIyF1uLfg": {
+      "title": "H4KingZ",
+      "icon": "https://yt3.ggpht.com/BKGZmOiGXYRZ5dH8YZtcFLedhG5MozTvMjK4YZ_8C4AH1fAPlR5K8fvLLTcrJZgZmX2WbjVdWw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-30"
     }
   }
 }
