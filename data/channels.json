@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:39:33Z",
+  "updated": "2027-01-01T17:51:50Z",
   "channels": {
     "UC-UOS-9xBYblxMy8G6lSVFA": {
       "title": "Dev Oskii",
@@ -1400,6 +1400,16 @@
       "title": "RSAC Cybersecurity",
       "icon": "https://yt3.ggpht.com/szjziHspUR4h6Kz2CiTaQTOi3zenzD7DKgZXeeM6cREMHwScvBoJvO5tIpD-Gor_DQAk9JYrkQ=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2026-12-31"
+    },
+    "UCbqyGrj890xiJ322SGou4WA": {
+      "title": "w3th4nds",
+      "icon": "https://yt3.ggpht.com/ufyqnAAyqXhr6KVe31HQaUbjcK6LN42pFeaZqcbvWfQdIX_Idv7IwnncXnM285A-71VYAvXxSnU=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2027-01-01"
+    },
+    "UCfbJ-YoO2xQItKaQVd1b6eg": {
+      "title": "Tyler",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_m-BQ9cHAlq1jZsVv0311NimqUYlE4g7_EsWTQQtm7eQuBVngvypJrk2Wkalb5TxAxiCQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2027-01-01"
     }
   }
 }
