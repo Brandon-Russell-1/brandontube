@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:51:50Z",
+  "updated": "2027-01-02T16:43:50Z",
   "channels": {
     "UC-UOS-9xBYblxMy8G6lSVFA": {
       "title": "Dev Oskii",
@@ -1410,6 +1410,21 @@
       "title": "Tyler",
       "icon": "https://yt3.ggpht.com/ytc/AIdro_m-BQ9cHAlq1jZsVv0311NimqUYlE4g7_EsWTQQtm7eQuBVngvypJrk2Wkalb5TxAxiCQ=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2027-01-01"
+    },
+    "UCCAChYI7aXJeydoW-I48yIg": {
+      "title": "The Malt Miller - Home Brewing Channel",
+      "icon": "https://yt3.ggpht.com/hLgyxfjQ8vo3j7LivMOgnvtuqf2vOdy0jCY3eHARq-28fd7PAxc1bMa9ZCb4dn3i6covmL1tV04=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2027-01-02"
+    },
+    "UCKCYTMZtc6G7Ijn-SYDbaHA": {
+      "title": "supercarbuilder",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_mR1mDEB7l-QYSmFfiCHZTvFKOBvBcdFL8AKUwMv8AnzA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2027-01-02"
+    },
+    "UCYvaNKhLVT7kulYXGHOTpJg": {
+      "title": "BrewTube",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_m8sqmw63PmWgvOQf6nYWLQX286fuuHzxEc1Ywp-E2RmuQ=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2027-01-02"
     }
   }
 }
